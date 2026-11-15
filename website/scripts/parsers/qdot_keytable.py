@@ -191,7 +191,9 @@ def _parse_key(doc: pymupdf.Document, key_page: int, key_y: float):
     return answers, problems
 
 
-def parse(doc: pymupdf.Document, raster: PageRaster) -> ParseResult:
+def parse(
+    doc: pymupdf.Document, raster: PageRaster, options: dict | None = None
+) -> ParseResult:
     result = ParseResult(questions=[], answers={})
 
     key_page, key_y = _find_key(doc)

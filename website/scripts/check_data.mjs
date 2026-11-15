@@ -58,7 +58,15 @@ function checkPaper(entry) {
 
   for (const q of questions) {
     if (!SUBJECTS.includes(q.subject)) fail(`Q${q.number} has no subject`)
-    if (!validAnswer(q.correct)) fail(`Q${q.number} has no usable answer`)
+    if (q.correct === null) {
+      if (!q.note) fail(`Q${q.number} has no answer and no reason`)
+      else
+        warnings.push(
+          `${entry.id}: Q${q.number} has no valid answer (${q.note})`
+        )
+    } else if (!validAnswer(q.correct)) {
+      fail(`Q${q.number} has no usable answer`)
+    }
     if (!(q.width > 0 && q.height > 0)) fail(`Q${q.number} has no image size`)
     if (!q.image || !fs.existsSync(path.join(publicDir, q.image))) {
       fail(`Q${q.number} image not found: ${q.image}`)

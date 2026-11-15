@@ -1,0 +1,27 @@
+{
+  "2016-phase-2": {
+    "55": {
+      "answer": 4,
+      "box": [
+        28,
+        46,
+        66,
+        571,
+        141
+      ],
+      "reason": "The source marks the answer with a tick in a second copy of the options; the crop ends above it and the answer is read from that tick"
+    }
+  },
+  "2010-pre": {
+    "31": {
+      "box": [
+        16,
+        46.4,
+        652,
+        571,
+        704.5
+      ],
+      "reason": "The fraction 1/2 in the first line sits above the line box; box set by hand so the 1 is not cut"
+    }
+  }
+}

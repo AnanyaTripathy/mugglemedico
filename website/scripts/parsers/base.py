@@ -20,10 +20,14 @@ Answer = int | list[int] | None
 
 @dataclass
 class Piece:
-    """One rectangular part of a question, in PDF points on one page."""
+    """One rectangular part of a question, in PDF points on one page.
+
+    masks are areas inside rect that are painted white, for text of the
+    previous question that sits beside a figure of this one."""
 
     page: int
     rect: pymupdf.Rect
+    masks: list[pymupdf.Rect] = field(default_factory=list)
 
 
 @dataclass
@@ -88,14 +92,38 @@ class PageRaster:
             for row in range(strip.height)
         ]
 
+    def row_counts(self, page: int, x0: float, x1: float) -> list[int]:
+        """For each pixel row of the page: how many ink pixels between x0 and x1."""
+        image = self.gray(page)
+        left = max(0, self.to_px(x0))
+        right = min(image.width, self.to_px(x1))
+        strip = image.crop((left, 0, right, image.height))
+        width = strip.width
+        data = strip.tobytes()
+        return [
+            sum(1 for value in data[row * width : (row + 1) * width] if value < INK_THRESHOLD)
+            for row in range(strip.height)
+        ]
+
     def ink_box(
-        self, page: int, rect: pymupdf.Rect
+        self, page: int, rect: pymupdf.Rect, masks=()
     ) -> tuple[int, int, int, int] | None:
         """Tight pixel box around the ink inside rect, or None if it is blank."""
         box = self.px_box(page, rect)
         if box[2] <= box[0] or box[3] <= box[1]:
             return None
         region = self.gray(page).crop(box)
+        for mask in masks:
+            mx0, my0, mx1, my1 = self.px_box(page, mask)
+            region.paste(
+                255,
+                (
+                    max(0, mx0 - box[0]),
+                    max(0, my0 - box[1]),
+                    max(0, min(region.width, mx1 - box[0])),
+                    max(0, min(region.height, my1 - box[1])),
+                ),
+            )
         mask = region.point(lambda value: 255 if value < INK_THRESHOLD else 0)
         found = mask.getbbox()
         if not found:
