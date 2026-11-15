@@ -1,15 +1,58 @@
-import { sampleIndex, samplePaper } from "@/data/sample"
-import type { Paper, PaperAnswerKey, PaperIndexEntry } from "@/lib/types"
+import fs from "node:fs"
+import path from "node:path"
+
+import type {
+  Paper,
+  PaperAnswerKey,
+  PaperFile,
+  PaperIndexEntry,
+  Question,
+} from "@/lib/types"
+
+// Read at build time only; the site is a static export.
+const DATA_DIR = path.join(process.cwd(), "data", "papers")
+
+function readJson<T>(file: string): T {
+  return JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")) as T
+}
 
 // Only papers that actually exist are returned, so no page can link to a
 // paper that has not been added yet.
 export function getAvailablePapers(): PaperIndexEntry[] {
-  return sampleIndex.filter((paper) => paper.available)
+  return readJson<PaperIndexEntry[]>("index.json")
+    .filter((paper) => paper.available)
+    .sort((a, b) => b.year - a.year || a.id.localeCompare(b.id))
 }
 
 export function getPaper(id: string): Paper | null {
   const entry = getAvailablePapers().find((paper) => paper.id === id)
-  return entry ? samplePaper(entry) : null
+  if (!entry) return null
+
+  const file = readJson<PaperFile>(`${id}.json`)
+  // a question that is known to be missing keeps its place in the paper and
+  // shows the reason, so the numbering never skips without explanation
+  const placeholders: Question[] = (file.missing ?? []).map((gap) => ({
+    id: `${file.id}-q${gap.number}`,
+    year: file.year,
+    exam: file.exam,
+    subject: gap.subject,
+    number: gap.number,
+    image: "",
+    width: 0,
+    height: 0,
+    correct: null,
+    unavailable: gap.reason,
+  }))
+
+  return {
+    id: file.id,
+    year: file.year,
+    exam: file.exam,
+    title: file.title,
+    questions: [...file.questions, ...placeholders].sort(
+      (a, b) => a.number - b.number
+    ),
+  }
 }
 
 export function getAnswerKeys(): PaperAnswerKey[] {
@@ -19,11 +62,9 @@ export function getAnswerKeys(): PaperAnswerKey[] {
     return {
       id: paper.id,
       title: paper.title,
-      questions: paper.questions.map(({ number, subject, correct }) => ({
-        number,
-        subject,
-        correct,
-      })),
+      questions: paper.questions
+        .filter((question) => !question.unavailable)
+        .map(({ number, subject, correct }) => ({ number, subject, correct })),
     }
   })
 }

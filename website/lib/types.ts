@@ -2,7 +2,7 @@ export type Exam = "NEET" | "AIPMT"
 
 export type Subject = "physics" | "chemistry" | "biology" | "botany" | "zoology"
 
-// one option, several accepted options, or null when the question was dropped
+// one option, several accepted options, or null when there is no answer
 export type CorrectOption = number | number[] | null
 
 export interface Question {
@@ -12,12 +12,17 @@ export interface Question {
   subject: Subject
   number: number
   image: string
-  width?: number
-  height?: number
+  width: number
+  height: number
   correct: CorrectOption
-  // only set on the temporary sample data
-  text?: string
-  options?: string[]
+  // set when the question could not be included; the reason is shown instead
+  unavailable?: string
+}
+
+export interface MissingQuestion {
+  number: number
+  subject: Subject
+  reason: string
 }
 
 export interface Paper {
@@ -26,6 +31,10 @@ export interface Paper {
   exam: Exam
   title: string
   questions: Question[]
+}
+
+export interface PaperFile extends Paper {
+  missing?: MissingQuestion[]
 }
 
 export interface PaperIndexEntry {

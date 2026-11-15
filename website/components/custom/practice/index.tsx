@@ -21,13 +21,20 @@ export function Practice({ paper }: { paper: Paper }) {
   const [filter, setFilter] = React.useState<SubjectFilter>("all")
   const [index, setIndex] = React.useState(0)
 
+  // questions that can be answered; known gaps keep their place but not a count
+  const answerable = React.useMemo(
+    () => paper.questions.filter((q) => !q.unavailable),
+    [paper.questions]
+  )
+  const lastNumber = paper.questions[paper.questions.length - 1].number
+
   const subjects = React.useMemo(
     () =>
       SUBJECT_ORDER.map((subject) => ({
         subject,
-        count: paper.questions.filter((q) => q.subject === subject).length,
+        count: answerable.filter((q) => q.subject === subject).length,
       })).filter((entry) => entry.count > 0),
-    [paper.questions]
+    [answerable]
   )
 
   const visible = React.useMemo(
@@ -53,6 +60,14 @@ export function Practice({ paper }: { paper: Paper }) {
     },
     [visible.length]
   )
+
+  // fetch the next question image ahead of time
+  const nextImage = visible[position + 1]?.image
+  React.useEffect(() => {
+    if (!nextImage) return
+    const image = new window.Image()
+    image.src = nextImage
+  }, [nextImage])
 
   React.useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -120,13 +135,13 @@ export function Practice({ paper }: { paper: Paper }) {
           {paper.title}
         </div>
         <div className="ml-auto text-[13px] text-ink-3">
-          {paper.questions.length} questions
+          {answerable.length} questions
         </div>
       </div>
 
       <SubjectTabs
         subjects={subjects}
-        total={paper.questions.length}
+        total={answerable.length}
         value={filter}
         onChange={changeFilter}
       />
@@ -143,7 +158,7 @@ export function Practice({ paper }: { paper: Paper }) {
       <QuestionCard
         key={question.id}
         question={question}
-        total={paper.questions.length}
+        total={lastNumber}
         picked={picks[question.number]}
         onPick={(option) => savePick(paper.id, question.number, option)}
       />
@@ -151,7 +166,7 @@ export function Practice({ paper }: { paper: Paper }) {
       <QuestionNav
         hasPrevious={position > 0}
         hasNext={position < visible.length - 1}
-        max={paper.questions.length}
+        max={lastNumber}
         onPrevious={() => goTo(position - 1, true)}
         onNext={() => goTo(position + 1, true)}
         onJump={selectNumber}

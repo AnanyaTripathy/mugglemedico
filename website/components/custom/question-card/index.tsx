@@ -34,54 +34,45 @@ export function QuestionCard({
         Question {question.number} of {total}
       </div>
 
-      {question.image ? (
-        // question crops are printed black on white, so the card stays white
-        <div className="mb-6 rounded-lg bg-white p-3">
-          <Image
-            src={question.image}
-            alt={`Question ${question.number}`}
-            width={question.width ?? 800}
-            height={question.height ?? 400}
-            className="h-auto w-full"
-            priority
-          />
+      {question.unavailable ? (
+        <div className="rounded-lg border border-border bg-surface-1 px-4 py-[14px] text-[14px] leading-[1.6] text-ink-2">
+          <div className="font-semibold text-ink">
+            Question {question.number} is not available
+          </div>
+          {question.unavailable}
         </div>
       ) : (
-        <div className="mb-6">
-          <div className="text-[15px] leading-[1.75] text-ink">
-            {question.text}
+        <>
+          {/* crops are printed black on white, so this stays white in dark mode;
+              on phones it widens into the card padding to keep the text readable */}
+          <div className="mb-6 rounded-lg bg-white p-2 max-[600px]:-mx-5 max-[600px]:p-1">
+            <Image
+              src={question.image}
+              alt={`Question ${question.number}`}
+              width={question.width}
+              height={question.height}
+              // never shown larger than it was cropped
+              style={{ maxWidth: question.width }}
+              className="h-auto w-full"
+              priority
+            />
           </div>
-          {question.options && (
-            <ol className="mt-3 flex flex-col gap-1 text-[14px] leading-[1.5] text-ink-2">
-              {question.options.map((option, index) => (
-                <li key={option}>
-                  ({index + 1}) {option}
-                </li>
-              ))}
-            </ol>
+
+          <OptionButtons
+            correct={question.correct}
+            picked={picked}
+            onPick={onPick}
+          />
+
+          {answered && (
+            <div
+              role="status"
+              className="mt-4 rounded-lg border border-ok bg-ok-soft px-4 py-[14px] text-[14px] font-medium text-ok-ink"
+            >
+              ✓ Correct answer: {answerLabel(question.correct)}
+            </div>
           )}
-        </div>
-      )}
-
-      <OptionButtons
-        correct={question.correct}
-        picked={picked}
-        onPick={onPick}
-      />
-
-      {question.correct === null && (
-        <div className="mt-4 rounded-lg border border-border bg-surface-1 px-4 py-[14px] text-[14px] font-medium text-ink-3">
-          This question was dropped from the official answer key.
-        </div>
-      )}
-
-      {answered && (
-        <div
-          role="status"
-          className="mt-4 rounded-lg border border-ok bg-ok-soft px-4 py-[14px] text-[14px] font-medium text-ok-ink"
-        >
-          ✓ Correct answer: {answerLabel(question.correct)}
-        </div>
+        </>
       )}
     </div>
   )

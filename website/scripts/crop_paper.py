@@ -277,7 +277,11 @@ def process(paper_id: str, source: dict, args) -> bool:
         "title": source["title"],
         "questions": questions,
         "missing": [
-            {"number": number, "reason": known_gaps[str(number)]}
+            {
+                "number": number,
+                "subject": subject_for(number, ranges),
+                "reason": known_gaps[str(number)],
+            }
             for number in accepted
         ],
     }
