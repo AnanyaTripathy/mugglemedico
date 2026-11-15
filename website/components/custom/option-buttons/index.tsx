@@ -34,13 +34,16 @@ export function OptionButtons({ correct, picked, onPick }: OptionButtonsProps) {
           <button
             key={option}
             type="button"
-            disabled={state !== "idle"}
+            aria-disabled={state !== "idle"}
             aria-label={`Option ${option}`}
-            onClick={() => onPick(option)}
+            onClick={() => {
+              if (state === "idle") onPick(option)
+            }}
             className={cn(
               "flex items-center justify-center rounded-lg border border-border bg-surface px-4 py-[13px] font-control leading-[normal] transition-all",
-              state === "idle" &&
-                "cursor-pointer hover:border-blue-mid hover:bg-blue-light",
+              state === "idle"
+                ? "cursor-pointer hover:border-blue-mid hover:bg-blue-light"
+                : "cursor-default",
               state === "correct" && "border-ok bg-ok-soft",
               state === "incorrect" && "border-bad bg-bad-soft"
             )}
