@@ -46,3 +46,6 @@ legacy
 /public/papers/
 /scripts/.venv/
 /scripts/.cache/
+
+# python
+__pycache__/

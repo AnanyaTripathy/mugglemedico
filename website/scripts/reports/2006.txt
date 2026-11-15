@@ -1,0 +1,21 @@
+Paper 2006: AIPMT 2006
+Source: aipmt-2006.pdf
+Parser: qdot_keytable
+  columns start at x = 52, 315 pt
+  answer key starts on page 16
+
+Questions expected : 200
+Questions found    : 199
+Missing numbers    : [149]
+  Q149 accepted as a known gap: Not printed in the source PDF: numbering goes from Q.148 straight to Q.150.
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 331-478, height 91-524, median height 167
+Image files        : 1.5 MB
+Split over columns : none
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

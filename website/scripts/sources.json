@@ -1,0 +1,58 @@
+{
+  "2000": {
+    "pdf": "aipmt-2000.pdf",
+    "exam": "AIPMT",
+    "year": 2000,
+    "title": "AIPMT 2000",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2001": {
+    "pdf": "aipmt-2001.pdf",
+    "exam": "AIPMT",
+    "year": 2001,
+    "title": "AIPMT 2001",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2002": {
+    "pdf": "aipmt-2002.pdf",
+    "exam": "AIPMT",
+    "year": 2002,
+    "title": "AIPMT 2002",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2003": {
+    "pdf": "aipmt-2003.pdf",
+    "exam": "AIPMT",
+    "year": 2003,
+    "title": "AIPMT 2003",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2004": {
+    "pdf": "aipmt-2004.pdf",
+    "exam": "AIPMT",
+    "year": 2004,
+    "title": "AIPMT 2004",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2005": {
+    "pdf": "aipmt-2005.pdf",
+    "exam": "AIPMT",
+    "year": 2005,
+    "title": "AIPMT 2005",
+    "parser": "qdot_keytable",
+    "questions": 200
+  },
+  "2006": {
+    "pdf": "aipmt-2006.pdf",
+    "exam": "AIPMT",
+    "year": 2006,
+    "title": "AIPMT 2006",
+    "parser": "qdot_keytable",
+    "questions": 200
+  }
+}

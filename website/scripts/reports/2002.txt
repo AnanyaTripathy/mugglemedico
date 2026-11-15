@@ -1,0 +1,20 @@
+Paper 2002: AIPMT 2002
+Source: aipmt-2002.pdf
+Parser: qdot_keytable
+  columns start at x = 52, 315 pt
+  answer key starts on page 14
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 307-478, height 93-381, median height 166
+Image files        : 1.3 MB
+Split over columns : [19]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

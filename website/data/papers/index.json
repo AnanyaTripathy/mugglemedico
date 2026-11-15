@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2006",
+    "year": 2006,
+    "exam": "AIPMT",
+    "title": "AIPMT 2006",
+    "questionCount": 199,
+    "available": true
+  },
+  {
+    "id": "2005",
+    "year": 2005,
+    "exam": "AIPMT",
+    "title": "AIPMT 2005",
+    "questionCount": 200,
+    "available": true
+  },
+  {
+    "id": "2004",
+    "year": 2004,
+    "exam": "AIPMT",
+    "title": "AIPMT 2004",
+    "questionCount": 200,
+    "available": true
+  },
+  {
+    "id": "2003",
+    "year": 2003,
+    "exam": "AIPMT",
+    "title": "AIPMT 2003",
+    "questionCount": 200,
+    "available": true
+  },
+  {
+    "id": "2002",
+    "year": 2002,
+    "exam": "AIPMT",
+    "title": "AIPMT 2002",
+    "questionCount": 200,
+    "available": true
+  },
+  {
+    "id": "2001",
+    "year": 2001,
+    "exam": "AIPMT",
+    "title": "AIPMT 2001",
+    "questionCount": 200,
+    "available": true
+  },
+  {
+    "id": "2000",
+    "year": 2000,
+    "exam": "AIPMT",
+    "title": "AIPMT 2000",
+    "questionCount": 200,
+    "available": true
+  }
+]
