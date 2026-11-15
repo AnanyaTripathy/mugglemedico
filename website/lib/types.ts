@@ -17,6 +17,8 @@ export interface Question {
   correct: CorrectOption
   // set when the question could not be included; the reason is shown instead
   unavailable?: string
+  // set when the official key has no valid answer (bonus, dropped)
+  note?: string
 }
 
 export interface MissingQuestion {
@@ -30,10 +32,13 @@ export interface Paper {
   year: number
   exam: Exam
   title: string
+  // how the paper prints its options, "1"-"4" unless set
+  optionLabels: string[]
   questions: Question[]
 }
 
-export interface PaperFile extends Paper {
+export interface PaperFile extends Omit<Paper, "optionLabels"> {
+  optionLabels?: string[]
   missing?: MissingQuestion[]
 }
 

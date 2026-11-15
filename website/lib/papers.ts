@@ -49,6 +49,7 @@ export function getPaper(id: string): Paper | null {
     year: file.year,
     exam: file.exam,
     title: file.title,
+    optionLabels: file.optionLabels ?? ["1", "2", "3", "4"],
     questions: [...file.questions, ...placeholders].sort(
       (a, b) => a.number - b.number
     ),
@@ -63,7 +64,9 @@ export function getAnswerKeys(): PaperAnswerKey[] {
       id: paper.id,
       title: paper.title,
       questions: paper.questions
-        .filter((question) => !question.unavailable)
+        .filter(
+          (question) => !question.unavailable && question.correct !== null
+        )
         .map(({ number, subject, correct }) => ({ number, subject, correct })),
     }
   })

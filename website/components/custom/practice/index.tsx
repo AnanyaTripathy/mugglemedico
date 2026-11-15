@@ -159,6 +159,7 @@ export function Practice({ paper }: { paper: Paper }) {
         key={question.id}
         question={question}
         total={lastNumber}
+        labels={paper.optionLabels}
         picked={picks[question.number]}
         onPick={(option) => savePick(paper.id, question.number, option)}
       />
