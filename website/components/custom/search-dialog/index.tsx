@@ -7,7 +7,6 @@ import { Dialog as DialogPrimitive } from "radix-ui"
 import {
   Dialog,
   DialogDescription,
-  DialogOverlay,
   DialogPortal,
   DialogTitle,
 } from "@/components/ui/dialog"
@@ -61,7 +60,8 @@ export function SearchDialog({ papers }: { papers: PaperIndexEntry[] }) {
   const results = trimmed ? filterPapers(papers, trimmed) : recentPapers(papers)
 
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
+    // not modal: the page behind keeps its scrollbar, as on the original page
+    <Dialog open={open} onOpenChange={onOpenChange} modal={false}>
       <DialogPrimitive.Trigger asChild>
         <div
           role="button"
@@ -85,13 +85,12 @@ export function SearchDialog({ papers }: { papers: PaperIndexEntry[] }) {
         </div>
       </DialogPrimitive.Trigger>
       <DialogPortal>
-        <DialogOverlay className="z-[999] bg-[rgba(15,23,42,0.6)] backdrop-blur-[4px] duration-0 supports-backdrop-filter:backdrop-blur-[4px] data-open:animate-none data-closed:animate-none" />
         <DialogPrimitive.Content
           aria-label="Search papers"
           onClick={(event) => {
             if (event.target === event.currentTarget) onOpenChange(false)
           }}
-          className="fixed inset-0 z-[999] flex items-start justify-center pt-20 outline-none max-[600px]:px-3 max-[600px]:pt-10"
+          className="fixed inset-0 z-[999] flex items-start justify-center bg-[rgba(15,23,42,0.6)] pt-20 backdrop-blur-[4px] outline-none max-[600px]:px-3 max-[600px]:pt-10"
         >
           <DialogTitle className="sr-only">Search papers</DialogTitle>
           <DialogDescription className="sr-only">

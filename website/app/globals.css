@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+/* hover styles apply on touch screens too, as on the original page */
+@custom-variant hover (&:hover);
 
 @theme {
   --radius-card: 16px;
@@ -50,7 +52,6 @@
   --color-ok-ink: #065f46;
   --color-bad: #ef4444;
   --color-bad-soft: #fef2f2;
-  --color-bad-ink: #991b1b;
 
   --shadow-sm: var(--shadow-sm);
   --shadow-md: var(--shadow-md);

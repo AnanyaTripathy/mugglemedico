@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import Link from "next/link"
+import { useRouter } from "next/navigation"
 
 import { QuestionCard } from "@/components/custom/question-card"
 import { QuestionDots } from "@/components/custom/question-dots"
@@ -16,6 +16,7 @@ import { SUBJECT_ORDER, type Paper } from "@/lib/types"
 import { usePaperPicks } from "./use-paper-picks"
 
 export function Practice({ paper }: { paper: Paper }) {
+  const router = useRouter()
   const picks = usePaperPicks(paper.id)
   const [filter, setFilter] = React.useState<SubjectFilter>("all")
   const [index, setIndex] = React.useState(0)
@@ -97,9 +98,10 @@ export function Practice({ paper }: { paper: Paper }) {
   return (
     <div className="mx-auto max-w-[760px] px-6 py-10">
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <Link
-          href="/"
-          className="flex cursor-pointer items-center gap-[6px] rounded-[7px] px-[10px] py-[6px] font-control text-[13px] leading-[normal] font-medium text-ink-2 no-underline transition-all hover:bg-surface-1 hover:text-blue"
+        <button
+          type="button"
+          onClick={() => router.push("/")}
+          className="flex cursor-pointer items-center gap-[6px] rounded-[7px] border-none bg-transparent px-[10px] py-[6px] font-control text-[13px] leading-[normal] font-medium text-ink-2 transition-all hover:bg-surface-1 hover:text-blue"
         >
           <svg
             width="16"
@@ -113,7 +115,7 @@ export function Practice({ paper }: { paper: Paper }) {
             <path d="M19 12H5M12 5l-7 7 7 7" />
           </svg>
           All papers
-        </Link>
+        </button>
         <div className="text-[20px] font-bold tracking-[-0.3px] text-ink">
           {paper.title}
         </div>

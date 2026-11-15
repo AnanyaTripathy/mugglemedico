@@ -3,8 +3,6 @@
 import Image from "next/image"
 
 import { OptionButtons } from "@/components/custom/option-buttons"
-import { isCorrect } from "@/lib/progress"
-import { cn } from "@/lib/utils"
 import type { CorrectOption, Question } from "@/lib/types"
 
 interface QuestionCardProps {
@@ -26,12 +24,11 @@ export function QuestionCard({
   onPick,
 }: QuestionCardProps) {
   const answered = picked !== undefined
-  const right = answered && isCorrect(question.correct, picked)
 
   return (
     <div
       id="question-card"
-      className="mb-5 scroll-mt-[76px] rounded-card border border-border bg-surface p-8 shadow-sm"
+      className="mb-5 rounded-card border border-border bg-surface p-8 shadow-sm"
     >
       <div className="mb-4 text-[11px] font-semibold tracking-[0.5px] text-ink-4 uppercase">
         Question {question.number} of {total}
@@ -81,16 +78,9 @@ export function QuestionCard({
       {answered && (
         <div
           role="status"
-          className={cn(
-            "mt-4 rounded-lg border px-4 py-[14px] text-[14px] font-medium",
-            right
-              ? "border-ok bg-ok-soft text-ok-ink"
-              : "border-bad bg-bad-soft text-bad-ink"
-          )}
+          className="mt-4 rounded-lg border border-ok bg-ok-soft px-4 py-[14px] text-[14px] font-medium text-ok-ink"
         >
-          {right
-            ? `✓ Correct answer: ${answerLabel(question.correct)}`
-            : `✗ Wrong. Correct answer: ${answerLabel(question.correct)}`}
+          ✓ Correct answer: {answerLabel(question.correct)}
         </div>
       )}
     </div>
