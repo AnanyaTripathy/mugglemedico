@@ -1,0 +1,25 @@
+Paper 2014: AIPMT 2014
+Source: aipmt-2014.pdf
+Watermark: 560 item(s) removed
+Override: Q61 answer None (Marked bonus or 'no answer' in the source key, so there is no answer to pick)
+Override: Q85 answer None (Marked bonus or 'no answer' in the source key, so there is no answer to pick)
+Parser: numbered_inline
+  columns start at x = 38, 307 pt
+  Q61: marked as having no valid answer
+  Q85: marked as having no valid answer
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 357-521, height 114-1131, median height 212
+Image files        : 1.9 MB
+Split over columns : none
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q29: no blank gap above it on page 9
+
+Result: OK

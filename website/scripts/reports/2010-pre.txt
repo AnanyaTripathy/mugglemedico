@@ -1,0 +1,21 @@
+Paper 2010-pre: AIPMT 2010 — Preliminary
+Source: aipmt-2010-pre.pdf
+Override: Q31 box page 16 (The fraction 1/2 in the first line sits above the line box; box set by hand so the 1 is not cut)
+Parser: numbered_inline
+  columns start at x = 50 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 597-1009, height 68-618, median height 100
+Image files        : 1.7 MB
+Split over columns : none
+No (1)-(4) in text : [16]  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q31: no blank gap above it on page 16
+
+Result: OK

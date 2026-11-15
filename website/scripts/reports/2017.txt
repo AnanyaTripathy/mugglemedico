@@ -1,0 +1,21 @@
+Paper 2017: NEET 2017
+Source: neet-2017.pdf
+Watermark: 558 item(s) removed
+Parser: numbered_inline
+  columns start at x = 47, 315 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 329-522, height 100-835, median height 218
+Image files        : 1.6 MB
+Split over columns : [27]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q124: no blank gap above it on page 18
+
+Result: OK

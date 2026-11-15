@@ -1,0 +1,22 @@
+Paper 2008: AIPMT 2008
+Source: aipmt-2008.pdf
+Override: Q76 answer 4 (Not printed in the source PDF; answer added by hand and confirmed (Fe3+ from the E values))
+Override: Q134 answer 2 (Source key corrected by hand and confirmed: key says 3; vessels and tracheid differentiation)
+Parser: numbered_inline
+  columns start at x = 88 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 220-866, height 147-628, median height 175
+Image files        : 2.2 MB
+Split over columns : [4, 16, 23, 28, 31, 34, 40, 52, 57, 67, 69, 73, 77, 88, 97, 98, 102, 122, 126, 149, 156, 161, 177, 188, 193]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q74: no blank gap above it on page 27
+
+Result: OK

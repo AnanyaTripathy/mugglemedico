@@ -1,0 +1,23 @@
+Paper 2015: AIPMT 2015
+Source: aipmt-2015.pdf
+Watermark: 26 item(s) removed
+Parser: numbered_inline
+  columns start at x = 49, 305 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 288-509, height 69-814, median height 194
+Image files        : 1.7 MB
+Split over columns : [36]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (3)
+  - Q124: no blank gap above it on page 14
+  - Q154: no blank gap above it on page 19
+  - Q158: no blank gap above it on page 20
+
+Result: OK

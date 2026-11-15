@@ -1,0 +1,20 @@
+Paper 2013: NEET 2013
+Source: neet-2013.pdf
+Watermark: 51 item(s) removed
+Parser: numbered_inline
+  columns start at x = 56 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 372-998, height 64-541, median height 134
+Image files        : 1.8 MB
+Split over columns : none
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

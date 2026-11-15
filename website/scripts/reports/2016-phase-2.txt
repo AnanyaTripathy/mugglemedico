@@ -1,0 +1,24 @@
+Paper 2016-phase-2: NEET 2016 — Phase 2
+Source: neet-ii-2016.pdf
+Watermark: 37947 item(s) removed
+Override: Q55 answer 4 (The source marks the answer with a tick in a second copy of the options; the crop ends above it and the answer is read from that tick)
+Override: Q55 box page 28 (The source marks the answer with a tick in a second copy of the options; the crop ends above it and the answer is read from that tick)
+Override: Q35 answer None (Marked bonus or 'no answer' in the source key, so there is no answer to pick)
+Parser: numbered_inline
+  columns start at x = 50 pt
+  Q35: marked as having no valid answer
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 249-1011, height 118-1150, median height 278
+Image files        : 3.0 MB
+Split over columns : [9, 11, 42, 44, 45, 75, 99, 110, 113, 115]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

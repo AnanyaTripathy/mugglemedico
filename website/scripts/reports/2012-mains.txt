@@ -1,0 +1,23 @@
+Paper 2012-mains: AIPMT 2012 — Mains
+Source: aipmt-2012-mains.pdf
+Watermark: 1080 item(s) removed
+Override: Q1 answer None (Marked bonus or 'no answer' in the source key, so there is no answer to pick)
+Override: Q27 answer [1, 2] (Source key corrected by hand and confirmed: key says 2; 2-hydroxypropane also gives the iodoform test)
+Parser: numbered_inline
+  columns start at x = 64 pt
+  Q1: marked as having no valid answer
+
+Questions expected : 120
+Questions found    : 120
+Missing numbers    : none
+Answers in key     : 120
+Answers not mapped : none
+Image size (px)    : width 592-957, height 71-984, median height 149
+Image files        : 1.6 MB
+Split over columns : [51, 85]
+No (1)-(4) in text : [69]  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

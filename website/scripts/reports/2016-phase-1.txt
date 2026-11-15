@@ -1,0 +1,22 @@
+Paper 2016-phase-1: NEET 2016 — Phase 1
+Source: neet-1-2016.pdf
+Watermark: 1087 item(s) removed
+Override: Q161 answer None (Marked bonus or 'no answer' in the source key, so there is no answer to pick)
+Parser: numbered_inline
+  columns start at x = 73 pt
+  Q161: marked as having no valid answer
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 382-962, height 110-1009, median height 288
+Image files        : 2.8 MB
+Split over columns : [4, 9, 19, 45, 51, 53, 64, 75, 77, 81, 83, 85, 96, 97, 142, 149, 151, 155, 172, 179]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

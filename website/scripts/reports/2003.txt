@@ -12,7 +12,7 @@ Answers not mapped : none
 Image size (px)    : width 330-478, height 65-656, median height 182
 Image files        : 1.6 MB
 Split over columns : [70]
-No (1)-(4) in text : [163]  (check these by eye)
+No (1)-(4) in text : none  (check these by eye)
 
 Errors (0)
 Warnings (0)

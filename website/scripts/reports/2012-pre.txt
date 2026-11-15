@@ -1,0 +1,22 @@
+Paper 2012-pre: AIPMT 2012 — Preliminary
+Source: aipmt-2012-pre.pdf
+Watermark: 33 item(s) removed
+Override: Q178 answer 3 (Source key corrected by hand and confirmed: key says 2; at a geomagnetic pole the needle stays in any position)
+Parser: numbered_inline
+  columns start at x = 64 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 526-957, height 67-557, median height 112
+Image files        : 1.9 MB
+Split over columns : [6]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q190: no blank gap above it on page 31
+
+Result: OK

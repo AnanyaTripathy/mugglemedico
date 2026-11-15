@@ -1,0 +1,24 @@
+Paper 2011-mains: AIPMT 2011 — Mains
+Source: aipmt-2011-main.pdf
+Watermark: 850 item(s) removed
+Parser: numbered_inline
+  columns start at x = 50 pt
+
+Questions expected : 120
+Questions found    : 120
+Missing numbers    : none
+Answers in key     : 120
+Answers not mapped : none
+Image size (px)    : width 595-1009, height 63-677, median height 133
+Image files        : 1.3 MB
+Split over columns : none
+No (1)-(4) in text : [50]  (check these by eye)
+
+Errors (0)
+Warnings (4)
+  - Q33: no blank gap above it on page 12
+  - Q38: no blank gap above it on page 13
+  - Q59: no blank gap above it on page 16
+  - Q92: no blank gap above it on page 23
+
+Result: OK

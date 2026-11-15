@@ -1,0 +1,21 @@
+Paper 2018: NEET 2018
+Source: NEET 2018 PAPER.pdf
+Watermark: 176 item(s) removed
+Parser: numbered_inline
+  columns start at x = 16 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 292-533, height 150-960, median height 239
+Image files        : 1.7 MB
+Split over columns : none
+No (1)-(4) in text : [116, 173, 177, 179]  (check these by eye)
+
+Errors (0)
+Warnings (1)
+  - Q110: no blank gap above it on page 23
+
+Result: OK

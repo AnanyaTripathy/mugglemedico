@@ -1,0 +1,28 @@
+Paper 2011-pre: AIPMT 2011 — Preliminary
+Source: aipmt-2011-pre.pdf
+Watermark: 879 item(s) removed
+Override: Q147 answer 2 (Source gives only a hint ('first - rice'); confirmed)
+Parser: numbered_inline
+  columns start at x = 50 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 589-1009, height 63-713, median height 94
+Image files        : 1.7 MB
+Split over columns : none
+No (1)-(4) in text : [80, 118, 125, 128, 145, 150]  (check these by eye)
+
+Errors (0)
+Warnings (7)
+  - Q50: no blank gap above it on page 12
+  - Q69: no blank gap above it on page 14
+  - Q77: no blank gap above it on page 15
+  - Q112: no blank gap above it on page 19
+  - Q121: no blank gap above it on page 20
+  - Q185: no blank gap above it on page 32
+  - Q194: no blank gap above it on page 34
+
+Result: OK

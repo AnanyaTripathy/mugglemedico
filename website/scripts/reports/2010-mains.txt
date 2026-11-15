@@ -1,0 +1,20 @@
+Paper 2010-mains: AIPMT 2010 — Mains
+Source: aipmt-2010-main.pdf
+Override: Q91 answer 4 (Not printed in the source PDF; answer added by hand and confirmed (ABO: four phenotypes))
+Parser: numbered_inline
+  columns start at x = 50 pt
+
+Questions expected : 120
+Questions found    : 120
+Missing numbers    : none
+Answers in key     : 120
+Answers not mapped : none
+Image size (px)    : width 549-1009, height 68-888, median height 160
+Image files        : 1.5 MB
+Split over columns : [67, 100, 104, 110, 114]
+No (1)-(4) in text : [32, 65, 71, 94, 102, 104, 106, 108, 110, 114, 120]  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

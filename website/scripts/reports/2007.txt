@@ -1,0 +1,26 @@
+Paper 2007: AIPMT 2007
+Source: aipmt-2007.pdf
+Watermark: 12480 item(s) removed
+Override: Q28 answer 2 (Not printed in the source PDF; answer added by hand and confirmed (Homo neanderthalensis, 1300-1600 cc))
+Override: Q91 answer 4 (Not printed in the source PDF; answer added by hand and confirmed (magnesium is needed for chlorophyll))
+Override: Q120 answer 1 (Answer only shown as a picture in the source: BrO3- and XeO3 are both pyramidal)
+Override: Q146 answer 3 (Answer only shown as a picture in the source, labelled (3))
+Override: Q189 answer 2 (Not printed in the source PDF; answer added by hand and confirmed (photoelectrons fall with 1/r^2, a factor of 4))
+Override: Q199 answer 2 (Not printed in the source PDF; answer added by hand and confirmed (the circuit works as AND, table (ii)))
+Parser: numbered_inline
+  columns start at x = 90 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 396-920, height 151-1218, median height 209
+Image files        : 2.1 MB
+Split over columns : [4, 9, 22, 27, 31, 44, 53, 62, 71, 80, 84, 88, 92, 101, 104, 106, 111, 118, 133, 142, 146, 151, 156, 159, 164, 167, 173, 175, 194, 197, 199]
+No (1)-(4) in text : [174, 199]  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

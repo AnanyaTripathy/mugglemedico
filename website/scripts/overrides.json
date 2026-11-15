@@ -10,6 +10,10 @@
         141
       ],
       "reason": "The source marks the answer with a tick in a second copy of the options; the crop ends above it and the answer is read from that tick"
+    },
+    "35": {
+      "answer": null,
+      "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
     }
   },
   "2010-pre": {
@@ -22,6 +26,89 @@
         704.5
       ],
       "reason": "The fraction 1/2 in the first line sits above the line box; box set by hand so the 1 is not cut"
+    }
+  },
+  "2007": {
+    "28": {
+      "answer": 2,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (Homo neanderthalensis, 1300-1600 cc)"
+    },
+    "91": {
+      "answer": 4,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (magnesium is needed for chlorophyll)"
+    },
+    "120": {
+      "answer": 1,
+      "reason": "Answer only shown as a picture in the source: BrO3- and XeO3 are both pyramidal"
+    },
+    "146": {
+      "answer": 3,
+      "reason": "Answer only shown as a picture in the source, labelled (3)"
+    },
+    "189": {
+      "answer": 2,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (photoelectrons fall with 1/r^2, a factor of 4)"
+    },
+    "199": {
+      "answer": 2,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (the circuit works as AND, table (ii))"
+    }
+  },
+  "2008": {
+    "76": {
+      "answer": 4,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (Fe3+ from the E values)"
+    },
+    "134": {
+      "answer": 2,
+      "reason": "Source key corrected by hand and confirmed: key says 3; vessels and tracheid differentiation"
+    }
+  },
+  "2010-mains": {
+    "91": {
+      "answer": 4,
+      "reason": "Not printed in the source PDF; answer added by hand and confirmed (ABO: four phenotypes)"
+    }
+  },
+  "2011-pre": {
+    "147": {
+      "answer": 2,
+      "reason": "Source gives only a hint ('first - rice'); confirmed"
+    }
+  },
+  "2012-pre": {
+    "178": {
+      "answer": 3,
+      "reason": "Source key corrected by hand and confirmed: key says 2; at a geomagnetic pole the needle stays in any position"
+    }
+  },
+  "2012-mains": {
+    "1": {
+      "answer": null,
+      "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
+    },
+    "27": {
+      "answer": [
+        1,
+        2
+      ],
+      "reason": "Source key corrected by hand and confirmed: key says 2; 2-hydroxypropane also gives the iodoform test"
+    }
+  },
+  "2014": {
+    "61": {
+      "answer": null,
+      "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
+    },
+    "85": {
+      "answer": null,
+      "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
+    }
+  },
+  "2016-phase-1": {
+    "161": {
+      "answer": null,
+      "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
     }
   }
 }

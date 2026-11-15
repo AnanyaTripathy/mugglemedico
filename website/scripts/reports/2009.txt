@@ -1,0 +1,20 @@
+Paper 2009: AIPMT 2009
+Source: aipmt-2009.pdf
+Watermark: 38 item(s) removed
+Parser: numbered_inline
+  columns start at x = 68 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 268-954, height 76-761, median height 205
+Image files        : 2.1 MB
+Split over columns : [5, 9, 15, 19, 23, 32, 43, 53, 59, 65, 72, 79, 103, 108, 114, 121, 128, 134, 147, 153, 159, 163, 169, 175, 179, 185, 189, 194, 198]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK
