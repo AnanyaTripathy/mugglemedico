@@ -49,3 +49,5 @@ legacy
 
 # python
 __pycache__/
+
+/notes/
