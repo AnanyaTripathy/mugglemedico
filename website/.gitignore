@@ -40,3 +40,9 @@ next-env.d.ts
 
 legacy
 /source-papers/
+# source material and generated assets
+/source-papers/
+/legacy/
+/public/papers/
+/scripts/.venv/
+/scripts/.cache/
