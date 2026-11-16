@@ -4535,7 +4535,7 @@
           {
             "t": "text",
             "v": "Yukawa π - meson theory",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -4579,7 +4579,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "38": {
       "status": "text",
@@ -4699,7 +4699,7 @@
         {
           "t": "text",
           "v": "resistance 5 × 10$^{-2}$ Ω, receives a current of 60 Å",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -4802,7 +4802,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "40": {
       "status": "text",
@@ -4842,7 +4842,7 @@
           {
             "t": "text",
             "v": "R$_{40}$ < R$_{100}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -4859,7 +4859,7 @@
           {
             "t": "text",
             "v": "R$_{40}$ > R$_{100}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -4876,7 +4876,7 @@
           {
             "t": "text",
             "v": "R$_{40}$ = R$_{100}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -4905,7 +4905,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "41": {
       "status": "text",
@@ -4945,7 +4945,7 @@
           {
             "t": "text",
             "v": "m ∝ I$^{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -4963,7 +4963,7 @@
           {
             "t": "text",
             "v": "m ∝ Q",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -4980,7 +4980,7 @@
           {
             "t": "text",
             "v": "m ∝ Q$^{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -5010,7 +5010,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "42": {
       "status": "text",
@@ -5337,7 +5337,7 @@
         {
           "t": "text",
           "v": "The correct relation for α, β for a transistor :",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -5360,7 +5360,7 @@
             "h": 78,
             "em": 2.686,
             "drop": 1.036,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -5382,7 +5382,7 @@
             "h": 78,
             "em": 2.686,
             "drop": 1.036,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -5404,7 +5404,7 @@
             "h": 78,
             "em": 2.693,
             "drop": 1.024,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -5426,7 +5426,7 @@
             "h": 39,
             "em": 1.311,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -5441,7 +5441,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "46": {
       "status": "text",
@@ -5729,7 +5729,7 @@
         {
           "t": "text",
           "v": "A bubble in glass slab (μ = 1.5) when viewed",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -5831,7 +5831,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "50": {
       "status": "text",
@@ -5953,7 +5953,7 @@
         "src": "/papers/2000/parts/q51-fig.webp",
         "w": 400,
         "h": 273,
-        "r": false,
+        "r": true,
         "box": [
           3,
           348.1,
@@ -5971,7 +5971,7 @@
             "h": 35,
             "em": 1.197,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -5992,7 +5992,7 @@
             "h": 35,
             "em": 1.197,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -6036,7 +6036,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "52": {
       "status": "text",
@@ -6164,7 +6164,7 @@
             "h": 63,
             "em": 2.155,
             "drop": 0.411,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "small script",
@@ -6188,7 +6188,7 @@
             "h": 62,
             "em": 2.155,
             "drop": 0.415,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "small script",
@@ -6212,7 +6212,7 @@
             "h": 62,
             "em": 2.146,
             "drop": 0.409,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "small script",
@@ -6236,7 +6236,7 @@
             "h": 63,
             "em": 2.146,
             "drop": 0.417,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "small script",
@@ -6253,7 +6253,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "54": {
       "status": "image",
@@ -6280,7 +6280,7 @@
         {
           "t": "text",
           "v": "and NH$_{2}$NH$_{2}$ : -",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -6299,7 +6299,7 @@
           {
             "t": "text",
             "v": "RCH = NNH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6331,7 +6331,7 @@
           {
             "t": "text",
             "v": "RCH$_{2}$NH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6348,7 +6348,7 @@
           {
             "t": "text",
             "v": "RCON$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6362,7 +6362,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "56": {
       "status": "text",
@@ -6402,7 +6402,7 @@
           {
             "t": "text",
             "v": "C$_{6}$H$_{6}$ + CH$_{3}$Cl",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6419,7 +6419,7 @@
           {
             "t": "text",
             "v": "C$_{6}$H$_{5}$Cl + CH$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6436,7 +6436,7 @@
           {
             "t": "text",
             "v": "C$_{6}$H$_{6}$ + CH$_{2}$Cl$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6453,7 +6453,7 @@
           {
             "t": "text",
             "v": "C$_{6}$H$_{6}$ + CH$_{3}$COCl",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6467,7 +6467,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "57": {
       "status": "text",
@@ -6494,7 +6494,7 @@
           {
             "t": "text",
             "v": "H$_{2}$O, H$_{2}$SO$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6511,7 +6511,7 @@
           {
             "t": "text",
             "v": "B$_{2}$H$_{6}$, H$_{2}$O$_{2}$, OH$^{-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6528,7 +6528,7 @@
           {
             "t": "text",
             "v": "Hg(OAc)$_{2}$, NaBH$_{4}$/H$_{2}$O",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -6557,7 +6557,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "58": {
       "status": "text",
@@ -6567,7 +6567,7 @@
         {
           "t": "text",
           "v": "Reduction by LiAlH$_{4}$ of hydrolysed product of",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -6656,7 +6656,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "59": {
       "status": "text",
@@ -6666,7 +6666,7 @@
         {
           "t": "text",
           "v": "α-D-glucose and β-D-glucose are :",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -6742,7 +6742,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "60": {
       "status": "text",
@@ -6752,7 +6752,7 @@
         {
           "t": "text",
           "v": "CF$_{2}$ = CF$_{2}$ is monomer of :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -6828,7 +6828,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "61": {
       "status": "text",
@@ -7023,7 +7023,7 @@
           {
             "t": "text",
             "v": "0°",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -7040,7 +7040,7 @@
           {
             "t": "text",
             "v": "120°",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -7057,7 +7057,7 @@
           {
             "t": "text",
             "v": "60°",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -7074,7 +7074,7 @@
           {
             "t": "text",
             "v": "180°",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -7088,7 +7088,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "64": {
       "status": "text",
@@ -7195,7 +7195,7 @@
         {
           "t": "text",
           "v": "Average molar kinetic energy of CO and N$_{2}$ at",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -7227,7 +7227,7 @@
           {
             "t": "text",
             "v": "KE$_{1}$ = KE$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7244,7 +7244,7 @@
           {
             "t": "text",
             "v": "KE$_{1}$ > KE$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7261,7 +7261,7 @@
           {
             "t": "text",
             "v": "KE$_{1}$ < KE$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7303,7 +7303,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "66": {
       "status": "text",
@@ -7326,7 +7326,7 @@
         {
           "t": "text",
           "v": "be E = 3.03 × 10$^{-19}$Joules (h = 6.6 × 10$^{-34}$ J x",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -7341,7 +7341,7 @@
         {
           "t": "text",
           "v": "sec., C = 3 × 10$^{8}$ m/sec.)",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -7417,7 +7417,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "67": {
       "status": "inline",
@@ -7444,7 +7444,7 @@
           "h": 35,
           "em": 1.204,
           "drop": 0.296,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line",
             "script"
@@ -7464,7 +7464,7 @@
           {
             "t": "text",
             "v": "Kp = P$_{\\mathrm{C}\\mathrm{O}2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7485,7 +7485,7 @@
             "h": 92,
             "em": 3.186,
             "drop": 1.344,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -7508,7 +7508,7 @@
             "h": 92,
             "em": 3.186,
             "drop": 1.344,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -7531,7 +7531,7 @@
             "h": 88,
             "em": 3.076,
             "drop": 0.551,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -7547,7 +7547,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "68": {
       "status": "inline",
@@ -7587,7 +7587,7 @@
           {
             "t": "text",
             "v": "Ka$_{1}$ = Ka$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7604,7 +7604,7 @@
           {
             "t": "text",
             "v": "Ka$_{1}$ > Ka$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7625,7 +7625,7 @@
             "h": 36,
             "em": 1.213,
             "drop": 0.297,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -7647,7 +7647,7 @@
             "h": 80,
             "em": 2.755,
             "drop": 1.205,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -7662,7 +7662,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "69": {
       "status": "text",
@@ -7840,7 +7840,7 @@
           {
             "t": "text",
             "v": "AB$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7857,7 +7857,7 @@
           {
             "t": "text",
             "v": "A$_{2}$B$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7874,7 +7874,7 @@
           {
             "t": "text",
             "v": "A$_{2}$B$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7888,7 +7888,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "71": {
       "status": "text",
@@ -7911,7 +7911,7 @@
         {
           "t": "text",
           "v": "H$_{2}$S gas is passed in acidic medium for ppt.",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -7926,7 +7926,7 @@
         {
           "t": "text",
           "v": "When Cu$^{+2}$ and Cd$^{+2}$ react with KCN, than in",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -7971,7 +7971,7 @@
           {
             "t": "text",
             "v": "K$_{2}$[Cu(CN)$_{4}$] – More stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -7986,7 +7986,7 @@
           {
             "t": "text",
             "v": "K$_{2}$[Cd(CN)$_{4}$] – Less stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8003,7 +8003,7 @@
           {
             "t": "text",
             "v": "K$_{2}$[Cu(CN)$_{4}$] – Less stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8018,7 +8018,7 @@
           {
             "t": "text",
             "v": "K$_{2}$[Cd(CN)$_{4}$] – More stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8035,7 +8035,7 @@
           {
             "t": "text",
             "v": "K$_{3}$[Cu(CN)$_{4}$] – More stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8050,7 +8050,7 @@
           {
             "t": "text",
             "v": "K$_{2}$[Cd(CN)$_{4}$] – Less stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8067,7 +8067,7 @@
           {
             "t": "text",
             "v": "K$_{3}$[Cu(CN)$_{4}$] – Less stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8082,7 +8082,7 @@
           {
             "t": "text",
             "v": "K$_{3}$[Cd(CN)$_{4}$] – More stable",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8096,7 +8096,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "72": {
       "status": "text",
@@ -8106,7 +8106,7 @@
         {
           "t": "text",
           "v": "Conjugate acid of NH$_{2}$$^{-}$ :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -8125,7 +8125,7 @@
           {
             "t": "text",
             "v": "NH$_{4}$OH",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8142,7 +8142,7 @@
           {
             "t": "text",
             "v": "NH$_{4}$$^{+}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8159,7 +8159,7 @@
           {
             "t": "text",
             "v": "NH$^{-2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8176,7 +8176,7 @@
           {
             "t": "text",
             "v": "NH$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8190,7 +8190,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "73": {
       "status": "inline",
@@ -8204,7 +8204,7 @@
           "h": 39,
           "em": 1.332,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line",
             "script"
@@ -8239,7 +8239,7 @@
           {
             "t": "text",
             "v": "Adding 1N, 1N sol$^{\\mathrm{n}}$ of CH$_{3}$COOH and NaOH",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8269,7 +8269,7 @@
           {
             "t": "text",
             "v": "pH of dilute and hot H$_{2}$SO$_{4}$ is more than",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8284,7 +8284,7 @@
           {
             "t": "text",
             "v": "concentrate and cold H$_{2}$SO$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8301,7 +8301,7 @@
           {
             "t": "text",
             "v": "Mixing solution of CH$_{3}$COOH and HCl, pH",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8328,7 +8328,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "74": {
       "status": "text",
@@ -8465,7 +8465,7 @@
           {
             "t": "text",
             "v": "BeCl$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8482,7 +8482,7 @@
           {
             "t": "text",
             "v": "BCl$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8499,7 +8499,7 @@
           {
             "t": "text",
             "v": "CCl$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8516,7 +8516,7 @@
           {
             "t": "text",
             "v": "PCl$_{5}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8530,7 +8530,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "76": {
       "status": "text",
@@ -8540,7 +8540,7 @@
         {
           "t": "text",
           "v": "dπ - pπ bond present in :",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -8559,7 +8559,7 @@
           {
             "t": "text",
             "v": "CO$_{3}$$^{2-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8576,7 +8576,7 @@
           {
             "t": "text",
             "v": "PO$_{4}$$^{-3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8593,7 +8593,7 @@
           {
             "t": "text",
             "v": "NO$_{3}$$^{-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8610,7 +8610,7 @@
           {
             "t": "text",
             "v": "NO$_{2}$$^{-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8624,7 +8624,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "77": {
       "status": "text",
@@ -8651,7 +8651,7 @@
           {
             "t": "text",
             "v": "Bond energy of F$_{2}$ > Cl$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8710,7 +8710,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "78": {
       "status": "text",
@@ -8750,7 +8750,7 @@
           {
             "t": "text",
             "v": "H$_{2}$O",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8767,7 +8767,7 @@
           {
             "t": "text",
             "v": "NH$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8811,7 +8811,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "79": {
       "status": "text",
@@ -8821,7 +8821,7 @@
         {
           "t": "text",
           "v": "Shape of Fe(CO)$_{5}$ is :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -8897,7 +8897,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "80": {
       "status": "text",
@@ -8907,7 +8907,7 @@
         {
           "t": "text",
           "v": "Correct order of dissociation energy of N$_{2}$ and",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -8922,7 +8922,7 @@
         {
           "t": "text",
           "v": "N$_{2}$$^{+}$ is :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -8941,7 +8941,7 @@
           {
             "t": "text",
             "v": "N$_{2}$ > N$_{2}$$^{+}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8958,7 +8958,7 @@
           {
             "t": "text",
             "v": "N$_{2}$ = N$_{2}$$^{+}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -8975,7 +8975,7 @@
           {
             "t": "text",
             "v": "N$_{2}$$^{+}$ > N$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9004,7 +9004,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "81": {
       "status": "text",
@@ -9031,7 +9031,7 @@
           {
             "t": "text",
             "v": "CO, CN$^{-}$, NO$^{+}$, C$_{2}$$^{2-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9048,7 +9048,7 @@
           {
             "t": "text",
             "v": "CO$^{-}$, CN, NO, C$_{2}$$^{-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9065,7 +9065,7 @@
           {
             "t": "text",
             "v": "CO$^{+}$, CN$^{+}$,NO$^{-}$, C$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9082,7 +9082,7 @@
           {
             "t": "text",
             "v": "CO, CN, NO, C$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9096,7 +9096,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "82": {
       "status": "text",
@@ -9123,7 +9123,7 @@
           {
             "t": "text",
             "v": "Cr$^{+4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9140,7 +9140,7 @@
           {
             "t": "text",
             "v": "Sc$^{+3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9157,7 +9157,7 @@
           {
             "t": "text",
             "v": "Ti$^{+3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9174,7 +9174,7 @@
           {
             "t": "text",
             "v": "V$^{+3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9188,7 +9188,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "83": {
       "status": "text",
@@ -9422,7 +9422,7 @@
           {
             "t": "text",
             "v": "Delocalisation of π-electrons in phenoxide ion",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -9469,7 +9469,7 @@
           {
             "t": "text",
             "v": "Localisation of π-electrons in phenoxide ion",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -9483,7 +9483,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "86": {
       "status": "text",
@@ -9510,7 +9510,7 @@
           {
             "t": "text",
             "v": "XeF$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9527,7 +9527,7 @@
           {
             "t": "text",
             "v": "XeOF$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9544,7 +9544,7 @@
           {
             "t": "text",
             "v": "XeO$_{2}$F$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9561,7 +9561,7 @@
           {
             "t": "text",
             "v": "XeO$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9575,7 +9575,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "87": {
       "status": "text",
@@ -9615,7 +9615,7 @@
           {
             "t": "text",
             "v": "[Fe(en)$_{3}$]Cl$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9632,7 +9632,7 @@
           {
             "t": "text",
             "v": "[Co(en)$_{2}$Cl$_{2}$]Cl",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9649,7 +9649,7 @@
           {
             "t": "text",
             "v": "[Fe(PPh$_{3}$)$_{3}$NH$_{3}$ClBr]Cl",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9666,7 +9666,7 @@
           {
             "t": "text",
             "v": "[Co(PPh$_{3}$)$_{3}$Cl]Cl$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9680,7 +9680,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "88": {
       "status": "text",
@@ -9707,7 +9707,7 @@
           {
             "t": "text",
             "v": "N$_{2}$$^{+}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9724,7 +9724,7 @@
           {
             "t": "text",
             "v": "O$_{2}$$^{-}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -9768,7 +9768,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "89": {
       "status": "text",
@@ -9791,7 +9791,7 @@
         {
           "t": "text",
           "v": "2 Cu$^{+}$ → Cu$^{+2}$ + Cu, E° is : - (Given E° for",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -9807,7 +9807,7 @@
         {
           "t": "text",
           "v": "Cu$^{+2}$/Cu is 0.34 V & E° for Cu$^{+2}$/Cu$^{+}$ is 0.15 V :",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -9884,7 +9884,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "90": {
       "status": "text",
@@ -9911,7 +9911,7 @@
           {
             "t": "text",
             "v": "ΔG° is negative",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -9928,7 +9928,7 @@
           {
             "t": "text",
             "v": "ΔG° is positive",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -9945,7 +9945,7 @@
           {
             "t": "text",
             "v": "ΔE$^{°}$$_{\\mathrm{R}\\mathrm{e}\\mathrm{d}}$ is positive",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -9963,7 +9963,7 @@
           {
             "t": "text",
             "v": "ΔE$^{°}$$_{\\mathrm{R}\\mathrm{e}\\mathrm{d}}$ is negative",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -9978,7 +9978,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "91": {
       "status": "text",
@@ -10001,7 +10001,7 @@
         {
           "t": "text",
           "v": "Ba$^{+2}$ & Cl$^{-}$ ions are 127 & 76ohm$^{-1}$cm$^{-1}$ eq$^{-1}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -10016,7 +10016,7 @@
         {
           "t": "text",
           "v": "respectively. Equivalent conductance of BaCl$_{2}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -10105,7 +10105,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "92": {
       "status": "text",
@@ -10130,7 +10130,7 @@
           ],
           "header": false,
           "grid": false,
-          "r": false,
+          "r": true,
           "why": [
             "table",
             "script",
@@ -10147,7 +10147,7 @@
         {
           "t": "text",
           "v": "ΔG° for the following reaction is :",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -10162,7 +10162,7 @@
         {
           "t": "text",
           "v": "2ZnS + 3O$_{2}$ → 2ZnO + 2SO$_{2}$",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -10239,7 +10239,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "93": {
       "status": "text",
@@ -10249,7 +10249,7 @@
         {
           "t": "text",
           "v": "At 27°C latent heat of fusion of a compound is",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -10338,7 +10338,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "94": {
       "status": "text",
@@ -10348,7 +10348,7 @@
         {
           "t": "text",
           "v": "For the reaction C$_{2}$H$_{5}$OH(ℓ) + 3O$_{2}$(g) →",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -10364,7 +10364,7 @@
         {
           "t": "text",
           "v": "2CO$_{2}$(g) + 3H$_{2}$O(ℓ) which one is true :",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -10384,7 +10384,7 @@
           {
             "t": "text",
             "v": "ΔH = ΔE – RT",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -10401,7 +10401,7 @@
           {
             "t": "text",
             "v": "ΔH = ΔE + RT",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -10418,7 +10418,7 @@
           {
             "t": "text",
             "v": "ΔH = ΔE + 2RT",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -10435,7 +10435,7 @@
           {
             "t": "text",
             "v": "ΔH = ΔE – 2RT",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -10449,7 +10449,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "95": {
       "status": "inline",
@@ -10459,7 +10459,7 @@
         {
           "t": "text",
           "v": "For the reaction H$^{+}$ + BrO$_{3}$$^{-}$ + 3Br$^{-}$ → 5Br$_{2}$ +",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -10475,7 +10475,7 @@
         {
           "t": "text",
           "v": "H$_{2}$O which of the following relation correctly",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -10524,7 +10524,7 @@
             "h": 79,
             "em": 2.753,
             "drop": 1.656,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -10546,7 +10546,7 @@
             "h": 79,
             "em": 2.761,
             "drop": 1.659,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -10568,7 +10568,7 @@
             "h": 80,
             "em": 2.766,
             "drop": 1.671,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -10590,7 +10590,7 @@
             "h": 80,
             "em": 2.76,
             "drop": 1.666,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -10605,7 +10605,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "96": {
       "status": "text",
@@ -10822,7 +10822,7 @@
         {
           "t": "text",
           "v": "Volume of CO$_{2}$ obtained by the complete",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -10837,7 +10837,7 @@
         {
           "t": "text",
           "v": "decomposition of 9.85 gm. BaCO$_{3}$ is :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -10913,7 +10913,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "99": {
       "status": "text",
@@ -10953,7 +10953,7 @@
           {
             "t": "text",
             "v": "A$_{2}$(BC$_{2}$)$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -10970,7 +10970,7 @@
           {
             "t": "text",
             "v": "A$_{3}$(BC$_{4}$)$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -10987,7 +10987,7 @@
           {
             "t": "text",
             "v": "A$_{2}$(BC$_{3}$)$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11004,7 +11004,7 @@
           {
             "t": "text",
             "v": "A$_{3}$(B$_{2}$C)$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11018,7 +11018,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "100": {
       "status": "text",
@@ -11446,7 +11446,7 @@
           {
             "t": "text",
             "v": "ZnSO$_{4}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11463,7 +11463,7 @@
           {
             "t": "text",
             "v": "Zn$^{++}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11507,7 +11507,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "105": {
       "status": "text",
@@ -11614,7 +11614,7 @@
         {
           "t": "text",
           "v": "For assimilation of one CO$_{2}$ molecule; the",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -11629,7 +11629,7 @@
         {
           "t": "text",
           "v": "energy required in form of ATP & NADPH$_{2}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -11648,7 +11648,7 @@
           {
             "t": "text",
             "v": "2 ATP & 2 NADPH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11665,7 +11665,7 @@
           {
             "t": "text",
             "v": "5 ATP & 3 NADPH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11682,7 +11682,7 @@
           {
             "t": "text",
             "v": "3 ATP & 2 NADPH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11699,7 +11699,7 @@
           {
             "t": "text",
             "v": "18 ATP & 12 NADPH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -11713,7 +11713,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "107": {
       "status": "text",
@@ -11723,7 +11723,7 @@
         {
           "t": "text",
           "v": "Which is the first CO$_{2}$ Acceptor enzyme in C$_{4}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -11812,7 +11812,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "108": {
       "status": "text",
@@ -14800,7 +14800,7 @@
           {
             "t": "text",
             "v": "Rh$^{-}$ female & Rh$^{+}$ male",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14817,7 +14817,7 @@
           {
             "t": "text",
             "v": "Rh$^{+}$ female & Rh$^{-}$ male",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14834,7 +14834,7 @@
           {
             "t": "text",
             "v": "Rh$^{+}$ female & Rh$^{+}$ male",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14851,7 +14851,7 @@
           {
             "t": "text",
             "v": "Rh$^{-}$ female & Rh$^{-}$ male",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14865,7 +14865,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "141": {
       "status": "text",
@@ -14905,7 +14905,7 @@
           {
             "t": "text",
             "v": "Equal amount of Na$^{+}$ & K$^{+}$ move out across",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14935,7 +14935,7 @@
           {
             "t": "text",
             "v": "Na$^{+}$ move inside and K$^{+}$ move more out side",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14952,7 +14952,7 @@
           {
             "t": "text",
             "v": "More Na$^{+}$ outside",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -14981,7 +14981,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "142": {
       "status": "text",
@@ -17911,7 +17911,7 @@
           {
             "t": "text",
             "v": "Na$^{+}$ prevents water loss from body",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -17970,7 +17970,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "174": {
       "status": "text",
@@ -18452,7 +18452,7 @@
         {
           "t": "text",
           "v": "Mangolian idiots are due to trisomy in 21$^{\\mathrm{s}\\mathrm{t}}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -18541,7 +18541,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "180": {
       "status": "text",
@@ -19332,7 +19332,7 @@
           {
             "t": "text",
             "v": "G$_{1}$ - phase",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -19364,7 +19364,7 @@
           {
             "t": "text",
             "v": "G$_{2}$ - phase",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -19393,7 +19393,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "187": {
       "status": "text",
@@ -20228,7 +20228,7 @@
           {
             "t": "text",
             "v": "Formation of ATP and NADPH$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -20287,7 +20287,7 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "197": {
       "status": "text",
