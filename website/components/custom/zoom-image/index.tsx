@@ -16,10 +16,13 @@ interface ZoomImageProps {
   alt: string
   width: number
   height: number
+  // what to tap; the original image, or a "View original" button
   children: React.ReactNode
+  triggerLabel: string
+  triggerClassName?: string
 }
 
-// Tap the question to see it full screen; on a phone it can then be
+// Shows the original question crop full screen; on a phone it can then be
 // scrolled sideways and pinched like any picture.
 export function ZoomImage({
   src,
@@ -27,14 +30,19 @@ export function ZoomImage({
   width,
   height,
   children,
+  triggerLabel,
+  triggerClassName,
 }: ZoomImageProps) {
   return (
     <Dialog>
       <DialogPrimitive.Trigger asChild>
         <button
           type="button"
-          aria-label={`${alt}, enlarge`}
-          className="block w-full cursor-zoom-in border-none bg-transparent p-0"
+          aria-label={triggerLabel}
+          className={
+            triggerClassName ??
+            "block w-full cursor-zoom-in border-none bg-transparent p-0"
+          }
         >
           {children}
         </button>
@@ -43,7 +51,7 @@ export function ZoomImage({
         <DialogPrimitive.Content className="fixed inset-0 z-[999] flex flex-col bg-white outline-none">
           <DialogTitle className="sr-only">{alt}</DialogTitle>
           <DialogDescription className="sr-only">
-            The question at full size. Close to go back.
+            The question as printed in the paper. Close to go back.
           </DialogDescription>
           <div className="flex justify-end border-b border-[#e2e8f0] px-3 py-2">
             <DialogPrimitive.Close asChild>

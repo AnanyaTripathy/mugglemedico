@@ -62,3 +62,27 @@ are shared.
 
 To add a layout, add a module with a `NAME` and a `parse(doc, raster)` function
 and register it in `PARSERS` in `crop_paper.py`.
+
+## Questions as text
+
+```bash
+scripts/.venv/bin/python scripts/extract_text.py 2000
+scripts/.venv/bin/python scripts/review_server.py   # then open http://127.0.0.1:4320/?paper=2000
+```
+
+`extract_text.py` reads the text layer inside each question's crop box and
+writes `data/text/<id>.json`: the stem, an optional figure and the four
+options, each made of parts. A line it cannot read with certainty (a fraction,
+a root, a vector arrow, an unknown character) becomes a small image of that
+line in `public/papers/<id>/parts/`. A question it cannot split stays the
+full crop.
+
+A part is approved automatically only when it is plain text: no sub or
+superscript, no character from a symbol font, and not cut out of a longer
+line. The review page shows the rest next to the original; keys A (approve),
+I (turn the selected part into an image), X (keep the full crop).
+
+The site shows a question as text only when every part is approved;
+otherwise it shows the crop as before. `TEXT_PREVIEW=1 npm run build` shows
+unreviewed questions as text too, for checking locally. Never deploy that
+build.

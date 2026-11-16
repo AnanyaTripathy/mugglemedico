@@ -1,8 +1,9 @@
 "use client"
 
+import { ContentParts } from "@/components/custom/content-parts"
 import { isCorrect } from "@/lib/progress"
 import { cn } from "@/lib/utils"
-import type { CorrectOption } from "@/lib/types"
+import type { ContentPart, CorrectOption } from "@/lib/types"
 
 const OPTIONS = [1, 2, 3, 4]
 
@@ -11,6 +12,8 @@ interface OptionButtonsProps {
   correct: CorrectOption
   picked: number | undefined
   onPick: (option: number) => void
+  // option text, when the question is shown as text
+  contents?: ContentPart[][]
 }
 
 type OptionState = "idle" | "locked" | "correct" | "incorrect"
@@ -31,11 +34,17 @@ export function OptionButtons({
   correct,
   picked,
   onPick,
+  contents,
 }: OptionButtonsProps) {
   return (
-    <div className="grid grid-cols-4 gap-[10px]">
+    <div
+      className={cn(
+        contents ? "flex flex-col gap-[10px]" : "grid grid-cols-4 gap-[10px]"
+      )}
+    >
       {OPTIONS.map((option) => {
         const state = stateFor(option, correct, picked)
+        const text = contents?.[option - 1]
         return (
           <button
             key={option}
@@ -46,7 +55,10 @@ export function OptionButtons({
               if (state === "idle") onPick(option)
             }}
             className={cn(
-              "flex items-center justify-center rounded-lg border border-border bg-surface px-4 py-[13px] font-control leading-[normal] transition-all",
+              "flex rounded-lg border border-border bg-surface px-4 py-[13px] font-control leading-[normal] transition-all",
+              text
+                ? "items-start gap-3 text-left"
+                : "items-center justify-center",
               state === "idle"
                 ? "cursor-pointer hover:border-blue-mid hover:bg-blue-light"
                 : "cursor-default",
@@ -63,6 +75,12 @@ export function OptionButtons({
             >
               {labels[option - 1]}
             </span>
+            {text && (
+              <ContentParts
+                parts={text}
+                className="min-w-0 pt-[3px] font-sans text-[14px] leading-[1.5] break-words text-ink-2"
+              />
+            )}
           </button>
         )
       })}

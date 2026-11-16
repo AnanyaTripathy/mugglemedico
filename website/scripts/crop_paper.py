@@ -222,6 +222,24 @@ def write_sheet(paper_id: str, title: str, numbers: list[int], total: int):
     (SHEET_DIR / f"{paper_id}.html").write_text(page, encoding="utf-8")
 
 
+def parse_paper(paper_id: str, source: dict):
+    """Open a paper (the cleaned copy when it has a watermark) and find its
+    questions, with hand fixes applied. Returns (doc, raster, result), or
+    (None, None, None) when the PDF is not there."""
+    pdf_path = SOURCE_DIR / source["pdf"]
+    if paper_id in load_json(SCRIPTS / "watermarks.json", {}):
+        pdf_path = CLEAN_DIR / f"{paper_id}.pdf"
+    parser = PARSERS.get(source["parser"])
+    if not pdf_path.exists() or parser is None:
+        return None, None, None
+    doc = pymupdf.open(pdf_path)
+    raster = PageRaster(doc, SCALE)
+    result = parser.parse(doc, raster, source.get("options", {}))
+    overrides = load_json(SCRIPTS / "overrides.json", {}).get(paper_id, {})
+    apply_overrides(result, overrides)
+    return doc, raster, result
+
+
 def process(paper_id: str, source: dict, args) -> bool:
     lines: list[str] = []
     errors: list[str] = []

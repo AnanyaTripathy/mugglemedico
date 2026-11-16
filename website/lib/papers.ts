@@ -1,6 +1,7 @@
 import fs from "node:fs"
 import path from "node:path"
 
+import { getQuestionContent } from "@/lib/question-text"
 import type {
   Paper,
   PaperAnswerKey,
@@ -50,9 +51,16 @@ export function getPaper(id: string): Paper | null {
     exam: file.exam,
     title: file.title,
     optionLabels: file.optionLabels ?? ["1", "2", "3", "4"],
-    questions: [...file.questions, ...placeholders].sort(
-      (a, b) => a.number - b.number
-    ),
+    questions: [
+      ...file.questions.map((question) => ({
+        ...question,
+        content:
+          question.correct === null
+            ? null
+            : getQuestionContent(file.id, question.number),
+      })),
+      ...placeholders,
+    ].sort((a, b) => a.number - b.number),
   }
 }
 

@@ -19,6 +19,57 @@ export interface Question {
   unavailable?: string
   // set when the official key has no valid answer (bonus, dropped)
   note?: string
+  // the question as text, when it has been checked; otherwise the image is shown
+  content?: QuestionContent | null
+}
+
+// Scale the part images were cropped at, in pixels per PDF point.
+export const PART_SCALE = 3
+
+// The printed papers use Times, which looks smaller than the site font at the
+// same size; line images and figures are enlarged by this much to match.
+export const PRINT_TO_SITE = 1.18
+
+export type ContentPart =
+  | { t: "text"; html: string }
+  | {
+      t: "img"
+      src: string
+      width: number
+      height: number
+      // height in ems of the question text, and how far it sits below the line
+      em: number
+      drop: number
+    }
+
+export interface QuestionContent {
+  // font size of the printed question, in points
+  size: number
+  stem: ContentPart[]
+  figure: { src: string; width: number; height: number } | null
+  options: ContentPart[][]
+}
+
+// As written by scripts/extract_text.py
+export type StoredPart =
+  | { t: "text"; v: string; r: boolean }
+  | {
+      t: "img"
+      src: string
+      w: number
+      h: number
+      em: number
+      drop: number
+      r: boolean
+    }
+
+export interface StoredContent {
+  status: "text" | "inline" | "figure" | "image"
+  size: number
+  stem: StoredPart[]
+  figure: { src: string; w: number; h: number; r: boolean } | null
+  options: StoredPart[][] | null
+  reviewed: boolean
 }
 
 export interface MissingQuestion {

@@ -1,6 +1,8 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 
+import "katex/dist/katex.min.css"
+
 import { Practice } from "@/components/custom/practice"
 import { getAvailablePapers, getPaper } from "@/lib/papers"
 
