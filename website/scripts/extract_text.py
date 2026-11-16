@@ -71,6 +71,8 @@ TEXT_FONTS = (
     "New Century Schoolbook",
 )
 SYMBOL_FONTS = ("SymbolMT", "Symbol")
+# Hindi text; only the English is shown as text
+DROP_FONTS = ("Narad",)
 # characters from symbol and math fonts that are safe to write as text
 SYMBOL_MAP = {
     "∆": "Δ",
@@ -118,6 +120,8 @@ def read_chars(page: pymupdf.Page, rect: pymupdf.Rect, masks) -> list[Char]:
     for block in page.get_text("rawdict", clip=rect)["blocks"]:
         for line in block.get("lines", []):
             for span in line["spans"]:
+                if span["font"].startswith(DROP_FONTS):
+                    continue
                 for raw in span["chars"]:
                     x0, y0, x1, y1 = raw["bbox"]
                     middle = pymupdf.Point((x0 + x1) / 2, (y0 + y1) / 2)
@@ -134,6 +138,69 @@ def main_size(chars: list[Char]) -> float:
     return sizes.most_common(1)[0][0] if sizes else 10.0
 
 
+# fonts whose text in this paper reads as ordinary English; set per paper
+TRUSTED_FONTS: set[str] = set()
+READABLE_ASCII = 0.98  # share of characters that must be plain ASCII
+READABLE_WORDS = 0.85  # share of words of 3+ letters that must be real words
+READABLE_MIN_WORDS = 5  # fewer words than this: every word must be a real one
+_vocabulary: set[str] | None = None
+
+
+def vocabulary() -> set[str]:
+    """English words: the system word list when there is one, plus every word
+    already read from fonts that are trusted by name in the papers."""
+    global _vocabulary
+    if _vocabulary is None:
+        words: set[str] = set()
+        dictionary = Path("/usr/share/dict/words")
+        if dictionary.exists():
+            words |= {w.strip().lower() for w in dictionary.read_text(errors="ignore").split()}
+        for file in TEXT_DIR.glob("*.json"):
+            try:
+                questions = json.loads(file.read_text(encoding="utf-8"))["questions"]
+            except (OSError, ValueError, KeyError):
+                continue
+            for question in questions.values():
+                for part in question.get("stem", []):
+                    if part.get("t") == "text" and part.get("r"):
+                        words |= {w.lower() for w in re.findall(r"[A-Za-z]{3,}", part["v"])}
+        _vocabulary = words
+    return _vocabulary
+
+
+def readable_fonts(doc: pymupdf.Document, pieces) -> set[str]:
+    """Fonts, not trusted by name, whose text in this paper is readable:
+    almost all plain ASCII, no private-use characters, and real words."""
+    spans: dict[str, list[str]] = {}
+    for page_number, rect in pieces:
+        for block in doc[page_number].get_text("rawdict", clip=rect)["blocks"]:
+            for line in block.get("lines", []):
+                for span in line["spans"]:
+                    font = span["font"]
+                    if font.startswith(TEXT_FONTS + SYMBOL_FONTS + DROP_FONTS + ("MT-Extra",)):
+                        continue
+                    spans.setdefault(font, []).append("".join(c["c"] for c in span["chars"]))
+    words = vocabulary()
+    trusted = set()
+    for font, texts in spans.items():
+        text = "".join(texts)
+        ink = [c for c in text if c.strip()]
+        if not ink:
+            continue
+        if any(0xE000 <= ord(c) <= 0xF8FF or c == "\ufffd" for c in ink):
+            continue
+        if sum(1 for c in ink if 0x20 <= ord(c) <= 0x7E) / len(ink) < READABLE_ASCII:
+            continue
+        tokens = [t.lower() for t in re.findall(r"[A-Za-z]{3,}", " ".join(texts))]
+        real = sum(1 for t in tokens if t in words)
+        if len(tokens) >= READABLE_MIN_WORDS:
+            if real / len(tokens) >= READABLE_WORDS:
+                trusted.add(font)
+        elif real == len(tokens):
+            trusted.add(font)
+    return trusted
+
+
 def map_char(char: Char) -> tuple[str, str]:
     """Returns (text, reason). reason is '' for plain text, 'symbol' for a
     mapped character, or 'unsure' when the character cannot be trusted."""
@@ -147,7 +214,7 @@ def map_char(char: Char) -> tuple[str, str]:
         return (MATH_EXTRA[c], "symbol") if c in MATH_EXTRA else (c, "unsure")
     if font.startswith(SYMBOL_FONTS):
         return SYMBOL_MAP.get(c, c), "symbol"
-    if not font.startswith(TEXT_FONTS):
+    if not font.startswith(TEXT_FONTS) and font not in TRUSTED_FONTS:
         return c, "unsure"
     if c in SYMBOL_MAP:
         return SYMBOL_MAP[c], "symbol"
@@ -370,13 +437,25 @@ def split_options(rows: list[Row], marks: list[str]):
         for number, mark in enumerate(marks):
             for match in re.finditer(re.escape(mark), text):
                 index = squeezed[match.start()][0]
-                if not mark.startswith("("):
+                if mark.endswith(")") and not mark.startswith("("):
+                    # "1)" style: only at the start of the line
+                    if match.start() != 0:
+                        continue
+                elif not mark.startswith("("):
                     before = row.chars[index - 1].c if index > 0 else " "
                     if before.strip():
                         continue
                 found.append((r, index, number))
     found.sort()
-    if [n for _, _, n in found] != [0, 1, 2, 3]:
+    numbers = [n for _, _, n in found]
+    cut = None
+    if numbers[:4] == [0, 1, 2, 3] and len(numbers) > 4 and numbers[4] == 0:
+        # English options come first; markers that start again are the Hindi
+        # copy, whose text was dropped. Everything from there on is ignored.
+        cut = (found[4][0], found[4][1])
+        found = found[:4]
+        numbers = numbers[:4]
+    if numbers != [0, 1, 2, 3]:
         return None
 
     first_row, first_char, _ = found[0]
@@ -392,10 +471,16 @@ def split_options(rows: list[Row], marks: list[str]):
     current = None
     for r in range(first_row, len(rows)):
         row = rows[r]
+        row_end = len(row.chars)
+        if cut is not None:
+            if r > cut[0] or (r == cut[0] and cut[1] == 0):
+                break
+            if r == cut[0]:
+                row_end = cut[1]
         if r in marks_by_row:
             spots = sorted(marks_by_row[r])
             for k, (i, n) in enumerate(spots):
-                end = spots[k + 1][0] if k + 1 < len(spots) else len(row.chars)
+                end = spots[k + 1][0] if k + 1 < len(spots) else row_end
                 options[n].append((r, i, end))
                 starts[n] = row.chars[i].x0
                 current = n
@@ -405,7 +490,7 @@ def split_options(rows: list[Row], marks: list[str]):
             candidates = [n for n, start in starts.items() if start <= x + 2]
             # the latest option that starts in this column owns the line
             owner = max(candidates, key=lambda n: (round(starts[n]), n)) if candidates else current
-            options[owner].append((r, 0, len(row.chars)))
+            options[owner].append((r, 0, row_end))
     return stem, options
 
 
@@ -416,7 +501,10 @@ def has_mark(row: Row, marks: list[str]) -> bool:
     for mark in marks:
         for match in re.finditer(re.escape(mark), text):
             index = ink[match.start()][0]
-            if mark.startswith("(") or index == 0 or not row.chars[index - 1].c.strip():
+            if mark.endswith(")") and not mark.startswith("("):
+                if match.start() == 0:
+                    return True
+            elif mark.startswith("(") or index == 0 or not row.chars[index - 1].c.strip():
                 return True
     return False
 
@@ -713,7 +801,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
     # the question number at the start of the first row is not content
     first = rows[0]
     number_text = "".join(c.c for c in first.chars[:8]).replace(" ", "")
-    match = re.match(r"\*?(?:Q\.?)?\d{1,3}\.?", number_text)
+    match = re.match(r"\*?(?:Q\.?\d{1,3}\.?|\d{1,3}\.)", number_text)
     if match:
         consumed, count = 0, 0
         for i, char in enumerate(first.chars):
@@ -838,7 +926,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
                 s += cut
                 while s < e and not row.chars[s].c.strip():
                     s += 1
-            if s >= e:
+            if s >= e or not any(c.c.strip() for c in row.chars[s:e]):
                 continue
             if header_row is not None and len(segments) == 1:
                 cells = cells_of(row, size, s, e)
@@ -930,6 +1018,12 @@ def process(paper_id: str) -> int:
         return 1
     marks = option_marks(source)
     raster = PageRaster(doc, SCALE)
+    TRUSTED_FONTS.clear()
+    TRUSTED_FONTS.update(
+        readable_fonts(doc, [(piece.page, piece.rect) for q in result.questions for piece in q.pieces])
+    )
+    if TRUSTED_FONTS:
+        print(f"{paper_id}: fonts trusted by their text: {sorted(TRUSTED_FONTS)}")
 
     parts_dir = IMAGE_DIR / paper_id / "parts"
     if parts_dir.exists():
