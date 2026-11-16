@@ -52,6 +52,7 @@ ROW_GAP = 1.0  # points; baselines this close are one row
 STACK_GAP = 1.05  # of the main size; rows closer than this are stacked (a fraction)
 SPACE_GAP = 0.22  # of the size; a gap this wide between letters is a space
 TABLE_GAP = 2.5  # of the size; a gap this wide inside a row looks like a table
+BACKGROUND_SHARE = 0.5  # images covering more than this share of the page are backgrounds
 FIGURE_MIN = 18  # points; drawings at least this big in both directions are figures
 FIGURE_JOIN = 8  # points; figure pieces closer than this are one figure
 LABEL_REACH = 14  # points above and below a figure where text counts as its labels
@@ -73,6 +74,8 @@ TEXT_FONTS = (
 SYMBOL_FONTS = ("SymbolMT", "Symbol")
 # Hindi text; only the English is shown as text
 DROP_FONTS = ("Narad",)
+# papers where no question is approved automatically
+NEVER_AUTO_APPROVE = {"2016-phase-1", "2016-phase-2"}
 # characters from symbol and math fonts that are safe to write as text
 SYMBOL_MAP = {
     "∆": "Δ",
@@ -119,9 +122,11 @@ def read_chars(page: pymupdf.Page, rect: pymupdf.Rect, masks) -> list[Char]:
     chars = []
     for block in page.get_text("rawdict", clip=rect)["blocks"]:
         for line in block.get("lines", []):
+            # a line with any Hindi span is Hindi: the Latin letters and
+            # numbers set next to it belong to it, so the whole line goes
+            if any(span["font"].startswith(DROP_FONTS) for span in line["spans"]):
+                continue
             for span in line["spans"]:
-                if span["font"].startswith(DROP_FONTS):
-                    continue
                 for raw in span["chars"]:
                     x0, y0, x1, y1 = raw["bbox"]
                     middle = pymupdf.Point((x0 + x1) / 2, (y0 + y1) / 2)
@@ -327,7 +332,10 @@ def find_figures(page: pymupdf.Page, rect: pymupdf.Rect, size: float, raster: Pa
     """Returns (figures, small decorations) inside rect."""
     boxes = []
     for info in page.get_image_info():
-        box = pymupdf.Rect(info["bbox"]) & rect
+        whole = pymupdf.Rect(info["bbox"])
+        if whole.get_area() > BACKGROUND_SHARE * page.rect.get_area():
+            continue  # a background under the text, not a picture
+        box = whole & rect
         if box.width > 10 and box.height > 10 and has_ink(raster, page.number, box, chars):
             boxes.append(box)
     small = []
@@ -335,6 +343,8 @@ def find_figures(page: pymupdf.Page, rect: pymupdf.Rect, size: float, raster: Pa
         box = drawing["rect"]
         if not rect.intersects(box):
             continue
+        if box.get_area() > BACKGROUND_SHARE * page.rect.get_area():
+            continue  # a page-sized fill or frame, not a drawing
         box = box & rect
         if box.width >= FIGURE_MIN and box.height >= FIGURE_MIN:
             boxes.append(box)
@@ -895,6 +905,9 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
                          ("split",) if e < len(rows[r].chars) else ())
         stem.append(part)
 
+    if not stem:
+        return {"status": "image", "why": "empty stem"}
+
     options = []
     for n, segments in enumerate(option_segments):
         if option_boxes is not None:
@@ -1036,7 +1049,15 @@ def process(paper_id: str) -> int:
         if not question.pieces:
             continue
         entry = extract_question(doc, raster, paper_id, question, marks)
-        questions[str(question.number)] = keep_reviews(old.get(str(question.number)), entry)
+        entry = keep_reviews(old.get(str(question.number)), entry)
+        if paper_id in NEVER_AUTO_APPROVE and not entry.get("manual") and entry.get("status") != "image":
+            # bilingual papers: every question goes to review
+            for part in entry["stem"] + [x for option in entry["options"] for x in option]:
+                part["r"] = False
+            if entry.get("figure"):
+                entry["figure"]["r"] = False
+            entry["reviewed"] = False
+        questions[str(question.number)] = entry
 
     cp.write_json(target, {"id": paper_id, "questions": questions})
     counts = Counter(q["status"] for q in questions.values())
