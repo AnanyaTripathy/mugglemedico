@@ -1,0 +1,6499 @@
+{
+  "id": "2016-phase-2",
+  "questions": {
+    "1": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "2": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "3": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "4": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "5": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "6": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The compound that will react most readily with gaseous bromine has the formula :",
+          "r": true,
+          "why": [],
+          "box": [
+            4,
+            85.6,
+            554.6,
+            449.02,
+            565.4
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q6-s1.webp",
+          "w": 1013,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            4,
+            85.6,
+            572.81,
+            422.87,
+            584.81
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "C$_{2}$H$_{4}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              4,
+              100.71,
+              593.5,
+              123.92,
+              604.41
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "C$_{3}$H$_{6}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              4,
+              208.71,
+              593.5,
+              231.92,
+              604.41
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "C$_{2}$H$_{2}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              4,
+              316.71,
+              593.5,
+              339.92,
+              604.41
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "C$_{4}$H$_{10}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              4,
+              424.71,
+              593.5,
+              451.52,
+              604.41
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "7": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "8": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "9": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "10": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "11": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "12": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "13": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q13-s0.webp",
+          "w": 1371,
+          "h": 34,
+          "em": 1.091,
+          "drop": 0.291,
+          "r": false,
+          "why": [
+            "drawing over the line",
+            "script"
+          ],
+          "box": [
+            7,
+            85.6,
+            508.3,
+            542.31,
+            519.21
+          ]
+        },
+        {
+          "t": "text",
+          "v": "is given by",
+          "r": true,
+          "why": [],
+          "box": [
+            7,
+            85.6,
+            525.8,
+            134.72,
+            536.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q13-s2.webp",
+          "w": 1240,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            7,
+            85.6,
+            543.77,
+            498.42,
+            555.77
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q13-o1-0.webp",
+            "w": 196,
+            "h": 84,
+            "em": 2.756,
+            "drop": 1.292,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              7,
+              102.4,
+              567.47,
+              167.61,
+              595.02
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q13-o2-0.webp",
+            "w": 195,
+            "h": 84,
+            "em": 2.756,
+            "drop": 1.292,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              7,
+              318.4,
+              567.47,
+              383.13,
+              595.02
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q13-o3-0.webp",
+            "w": 195,
+            "h": 83,
+            "em": 2.756,
+            "drop": 1.29,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              7,
+              102.4,
+              606.35,
+              167.13,
+              633.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q13-o4-0.webp",
+            "w": 214,
+            "h": 83,
+            "em": 2.756,
+            "drop": 1.29,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              7,
+              318.4,
+              606.35,
+              389.37,
+              633.9
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "14": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The van't Hoff factor (i) for a dilute aqueous solution of the strong electrolyte barium hydroxide is",
+          "r": true,
+          "why": [],
+          "box": [
+            8,
+            85.6,
+            147.8,
+            512.96,
+            158.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q14-s1.webp",
+          "w": 1146,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            8,
+            85.6,
+            166.01,
+            467.08,
+            178.01
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "3",
+            "r": true,
+            "why": [],
+            "box": [
+              8,
+              100.71,
+              187.0,
+              107.92,
+              197.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "0",
+            "r": true,
+            "why": [],
+            "box": [
+              8,
+              208.71,
+              187.0,
+              215.92,
+              197.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "1",
+            "r": true,
+            "why": [],
+            "box": [
+              8,
+              316.71,
+              187.0,
+              323.92,
+              197.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "2",
+            "r": true,
+            "why": [],
+            "box": [
+              8,
+              424.71,
+              187.0,
+              431.92,
+              197.8
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "15": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "16": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "17": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "If the E$^{0}$$_{\\mathrm{C}\\mathrm{e}\\mathrm{l}\\mathrm{l}}$ for a given reaction has a negative value, which of the following gives the correct",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            9,
+            85.6,
+            129.25,
+            545.76,
+            142.26
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q17-s1.webp",
+          "w": 602,
+          "h": 36,
+          "em": 1.167,
+          "drop": 0.291,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            9,
+            85.6,
+            151.14,
+            285.76,
+            162.81
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q17-s2.webp",
+          "w": 1336,
+          "h": 40,
+          "em": 1.301,
+          "drop": 0.394,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            9,
+            85.6,
+            170.53,
+            530.49,
+            183.54
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q17-o1-0.webp",
+            "w": 233,
+            "h": 36,
+            "em": 1.167,
+            "drop": 0.287,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              9,
+              102.4,
+              194.1,
+              179.67,
+              205.77
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q17-o2-0.webp",
+            "w": 225,
+            "h": 36,
+            "em": 1.167,
+            "drop": 0.287,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              9,
+              318.4,
+              194.1,
+              393.03,
+              205.77
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q17-o3-0.webp",
+            "w": 225,
+            "h": 36,
+            "em": 1.167,
+            "drop": 0.285,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              9,
+              102.4,
+              213.78,
+              177.03,
+              225.45
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q17-o4-0.webp",
+            "w": 225,
+            "h": 36,
+            "em": 1.167,
+            "drop": 0.285,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              9,
+              318.4,
+              213.78,
+              393.03,
+              225.45
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "18": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q18-s0.webp",
+          "w": 762,
+          "h": 34,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            9,
+            85.6,
+            356.9,
+            339.02,
+            367.7
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q18-s1.webp",
+          "w": 678,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            9,
+            85.6,
+            375.05,
+            311.22,
+            387.05
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q18-o1.webp",
+            "w": 613,
+            "h": 254,
+            "em": 8.45,
+            "drop": 3.58,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              9,
+              98.63,
+              356.0,
+              302.4,
+              440.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q18-o2.webp",
+            "w": 797,
+            "h": 254,
+            "em": 8.45,
+            "drop": 3.58,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              9,
+              306.5,
+              356.0,
+              572.0,
+              440.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q18-o3.webp",
+            "w": 613,
+            "h": 76,
+            "em": 2.51,
+            "drop": 1.51,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              9,
+              98.63,
+              415.4,
+              302.4,
+              440.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q18-o4.webp",
+            "w": 773,
+            "h": 76,
+            "em": 2.51,
+            "drop": 1.51,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              9,
+              314.63,
+              415.4,
+              572.0,
+              440.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "19": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "20": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Suppose the elements X and Y combine to form two compounds XY$_{2}$ and X$_{3}$Y$_{2}$. When 0.1 mole of XY$_{2}$",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            10,
+            85.6,
+            126.7,
+            538.64,
+            137.61
+          ]
+        },
+        {
+          "t": "text",
+          "v": "and XY$_{2}$ weights 10 g and 0.05 mole of X$_{3}$Y$_{2}$ weights 9 g, the atomic weights of X and Y are",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            10,
+            85.6,
+            144.2,
+            491.86,
+            155.13
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q20-s2.webp",
+          "w": 1349,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            10,
+            85.6,
+            162.17,
+            534.88,
+            174.17
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q20-s3.webp",
+          "w": 704,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            10,
+            85.6,
+            183.53,
+            319.74,
+            195.53
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "30, 20",
+            "r": true,
+            "why": [],
+            "box": [
+              10,
+              100.71,
+              204.5,
+              130.23,
+              215.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "40, 30",
+            "r": true,
+            "why": [],
+            "box": [
+              10,
+              316.72,
+              204.5,
+              346.24,
+              215.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "60, 40",
+            "r": true,
+            "why": [],
+            "box": [
+              10,
+              100.71,
+              221.5,
+              130.23,
+              232.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "20, 30",
+            "r": true,
+            "why": [],
+            "box": [
+              10,
+              316.71,
+              221.5,
+              346.23,
+              232.3
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "21": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The number of electrons delivered at the cathode during electrolysis by a current of 1 ampere in",
+          "r": true,
+          "why": [],
+          "box": [
+            10,
+            85.6,
+            544.8,
+            546.17,
+            555.6
+          ]
+        },
+        {
+          "t": "text",
+          "v": "60 seconds is (charge on electron = 1.60 × 10$^{-19}$C)",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            10,
+            85.6,
+            560.25,
+            314.0,
+            573.1
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q21-s2.webp",
+          "w": 1382,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            10,
+            85.6,
+            580.25,
+            545.73,
+            592.25
+          ]
+        },
+        {
+          "t": "text",
+          "v": "= 1.60 × 10$^{-19}$C)",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            10,
+            85.6,
+            598.89,
+            161.12,
+            611.8
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "7.48 × 10$^{23}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              10,
+              100.71,
+              616.17,
+              151.52,
+              629.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "6 × 10$^{23}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              10,
+              316.72,
+              616.17,
+              353.6,
+              629.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "6 × 10$^{20}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              10,
+              100.71,
+              633.45,
+              137.6,
+              646.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "3.75 × 10$^{20}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              10,
+              316.71,
+              633.45,
+              367.52,
+              646.3
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "22": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "23": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "24": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "25": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "26": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "27": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Which of the following fluoro-compounds is most likely to behave as a Lewis base ?",
+          "r": true,
+          "why": [],
+          "box": [
+            14,
+            85.6,
+            74.9,
+            456.16,
+            85.7
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q27-s1.webp",
+          "w": 1055,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            14,
+            85.6,
+            93.05,
+            436.85,
+            105.05
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "SiF$_{4}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              14,
+              100.71,
+              114.0,
+              121.04,
+              124.89
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "BF$_{3}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              14,
+              316.72,
+              114.0,
+              334.88,
+              124.89
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "PF$_{3}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              14,
+              100.71,
+              131.3,
+              118.88,
+              142.17
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "CF$_{4}$",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              14,
+              316.72,
+              131.3,
+              335.36,
+              142.17
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "28": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "29": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "30": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Hot concentrated sulphuric acid is a moderately strong oxidizing agent. Which of the following reactions",
+          "r": true,
+          "why": [],
+          "box": [
+            15,
+            85.6,
+            146.2,
+            544.4,
+            157.0
+          ]
+        },
+        {
+          "t": "text",
+          "v": "does not show oxidizing behaviour ?",
+          "r": true,
+          "why": [],
+          "box": [
+            15,
+            85.6,
+            163.7,
+            248.56,
+            174.5
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q30-s2.webp",
+          "w": 1354,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            15,
+            85.6,
+            181.61,
+            536.62,
+            193.61
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q30-s3.webp",
+          "w": 137,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            15,
+            85.6,
+            202.97,
+            130.98,
+            214.97
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q30-o1.webp",
+            "w": 613,
+            "h": 75,
+            "em": 2.46,
+            "drop": 1.46,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              15,
+              98.63,
+              225.5,
+              302.4,
+              250.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q30-o2.webp",
+            "w": 773,
+            "h": 75,
+            "em": 2.46,
+            "drop": 1.46,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              15,
+              314.63,
+              225.5,
+              572.0,
+              250.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q30-o3.webp",
+            "w": 613,
+            "h": 122,
+            "em": 4.062,
+            "drop": 1.34,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              15,
+              98.63,
+              230.38,
+              302.4,
+              271.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q30-o4.webp",
+            "w": 797,
+            "h": 122,
+            "em": 4.062,
+            "drop": 1.34,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              15,
+              306.5,
+              230.38,
+              572.0,
+              271.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "31": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "32": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "33": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "34": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "35": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "36": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "37": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "38": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q38-s0.webp",
+          "w": 805,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            18,
+            85.6,
+            212.4,
+            353.41,
+            223.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q38-s1.webp",
+          "w": 591,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            18,
+            85.6,
+            230.57,
+            282.18,
+            242.57
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q38-o1.webp",
+            "w": 613,
+            "h": 461,
+            "em": 15.362,
+            "drop": 8.49,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              98.63,
+              230.38,
+              302.4,
+              384.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q38-o2.webp",
+            "w": 797,
+            "h": 461,
+            "em": 15.362,
+            "drop": 8.49,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              306.5,
+              230.38,
+              572.0,
+              384.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q38-o3.webp",
+            "w": 613,
+            "h": 104,
+            "em": 3.44,
+            "drop": 2.44,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              98.63,
+              349.6,
+              302.4,
+              384.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q38-o4.webp",
+            "w": 773,
+            "h": 104,
+            "em": 3.44,
+            "drop": 2.44,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              314.63,
+              349.6,
+              572.0,
+              384.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "39": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q39-s0.webp",
+          "w": 1096,
+          "h": 33,
+          "em": 1.1,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "drawing over the line"
+          ],
+          "box": [
+            18,
+            85.6,
+            512.0,
+            450.46,
+            523.0
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q39-s1.webp",
+          "w": 847,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            18,
+            85.6,
+            524.57,
+            367.36,
+            536.57
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q39-o1.webp",
+            "w": 613,
+            "h": 266,
+            "em": 8.86,
+            "drop": 7.86,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              98.63,
+              551.7,
+              302.4,
+              640.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q39-o2.webp",
+            "w": 773,
+            "h": 317,
+            "em": 10.544,
+            "drop": 8.282,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              314.63,
+              539.08,
+              572.0,
+              644.52
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q39-o3.webp",
+            "w": 613,
+            "h": 207,
+            "em": 6.876,
+            "drop": 3.42,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              98.63,
+              613.24,
+              302.4,
+              682.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q39-o4.webp",
+            "w": 773,
+            "h": 133,
+            "em": 4.42,
+            "drop": 3.42,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              18,
+              314.63,
+              637.8,
+              572.0,
+              682.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "40": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "41": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "42": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Which one of the following nitro-compounds does not react with nitrous acid",
+          "r": true,
+          "why": [],
+          "box": [
+            20,
+            85.6,
+            550.6,
+            422.06,
+            561.4
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q42-s1.webp",
+          "w": 870,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            20,
+            85.6,
+            568.73,
+            375.06,
+            580.73
+          ]
+        },
+        {
+          "t": "text",
+          "v": "CH$_{3}$",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            20,
+            139.36,
+            589.0,
+            158.95,
+            600.09
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q42-o1.webp",
+            "w": 613,
+            "h": 224,
+            "em": 7.46,
+            "drop": 6.46,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              98.63,
+              607.4,
+              302.4,
+              682.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q42-o2.webp",
+            "w": 773,
+            "h": 239,
+            "em": 7.935,
+            "drop": 6.46,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              314.63,
+              602.65,
+              572.0,
+              682.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q42-o3.webp",
+            "w": 613,
+            "h": 165,
+            "em": 5.461,
+            "drop": 2.84,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              21,
+              98.63,
+              56.89,
+              302.4,
+              111.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q42-o4.webp",
+            "w": 773,
+            "h": 116,
+            "em": 3.84,
+            "drop": 2.84,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              21,
+              314.63,
+              73.1,
+              572.0,
+              111.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "43": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "44": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "45": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q45-s0.webp",
+          "w": 277,
+          "h": 34,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            22,
+            85.6,
+            442.3,
+            177.5,
+            453.1
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q45-s1.webp",
+          "w": 216,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            22,
+            85.6,
+            503.0,
+            157.01,
+            513.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q45-s2.webp",
+          "w": 205,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            22,
+            85.6,
+            520.73,
+            153.65,
+            532.73
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q45-s3.webp",
+          "w": 303,
+          "h": 51,
+          "em": 1.657,
+          "drop": 0.61,
+          "r": false,
+          "why": [
+            "script",
+            "symbol",
+            "unsure",
+            "wide gap"
+          ],
+          "box": [
+            22,
+            121.36,
+            552.43,
+            222.24,
+            569.0
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q45-s4.webp",
+          "w": 162,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            22,
+            85.6,
+            585.53,
+            139.19,
+            597.53
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q45-fig.webp",
+        "w": 1102,
+        "h": 413,
+        "r": false,
+        "box": [
+          22,
+          85.6,
+          440.5,
+          452.46,
+          577.84
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q45-o1.webp",
+            "w": 613,
+            "h": 248,
+            "em": 8.23,
+            "drop": 5.9,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              98.63,
+              81.4,
+              302.4,
+              163.7
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q45-o2.webp",
+            "w": 773,
+            "h": 253,
+            "em": 8.398,
+            "drop": 5.9,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              314.63,
+              79.72,
+              572.0,
+              163.7
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q45-o3.webp",
+            "w": 613,
+            "h": 212,
+            "em": 7.03,
+            "drop": 4.53,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              98.63,
+              146.2,
+              302.4,
+              216.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q45-o4.webp",
+            "w": 773,
+            "h": 212,
+            "em": 7.03,
+            "drop": 4.53,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              314.63,
+              146.2,
+              572.0,
+              216.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "46": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "47": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "48": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "49": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "50": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "51": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "52": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "53": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "54": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "55": {
+      "status": "text",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Red List contains data or information on",
+          "r": true,
+          "why": [],
+          "box": [
+            27,
+            85.62,
+            71.27,
+            263.76,
+            83.1
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "marine vertebrates only",
+            "r": true,
+            "why": [],
+            "box": [
+              27,
+              100.49,
+              85.69,
+              206.72,
+              97.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "all economically important plants",
+            "r": true,
+            "why": [],
+            "box": [
+              27,
+              100.59,
+              100.09,
+              246.4,
+              111.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "plants whose products are in international trade",
+            "r": true,
+            "why": [],
+            "box": [
+              27,
+              100.59,
+              114.49,
+              312.12,
+              126.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "threatened species",
+            "r": true,
+            "why": [],
+            "box": [
+              27,
+              100.59,
+              128.89,
+              186.57,
+              140.7
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
+    },
+    "56": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "57": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "58": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "59": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "60": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "61": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "62": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "63": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "64": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "65": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "66": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "67": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "68": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "69": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "70": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "71": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "72": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "73": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "74": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "75": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "76": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "77": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "78": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "79": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "80": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "81": {
+      "status": "figure",
+      "tables": 1,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Match Column-I with Column-II and select the correct option using the codes given below :",
+          "r": true,
+          "why": [],
+          "box": [
+            36,
+            85.62,
+            354.4,
+            492.39,
+            366.2
+          ]
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              "Column-I",
+              "Column-II"
+            ],
+            [
+              "a. Pistils fused together",
+              "(i) Gametogenesis"
+            ],
+            [
+              "b. Formation of gametes",
+              "(ii) Pistillate"
+            ],
+            [
+              "c. Hyphae of higher Ascomycetes",
+              "(iii) Syncarpous"
+            ]
+          ],
+          "header": true,
+          "grid": false,
+          "r": false,
+          "why": [
+            "table"
+          ],
+          "box": [
+            36,
+            85.62,
+            370.48,
+            348.73,
+            430.8
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q81-fig.webp",
+        "w": 1208,
+        "h": 452,
+        "r": false,
+        "box": [
+          36,
+          84.42,
+          450.47,
+          486.75,
+          600.8
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q81-o1-0.webp",
+            "w": 363,
+            "h": 37,
+            "em": 1.18,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              36,
+              121.62,
+              603.9,
+              242.24,
+              615.7
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iv) (iii) (i) (ii)",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              121.62,
+              619.98,
+              242.24,
+              631.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(ii) (i) (iv) (iii)",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              121.62,
+              636.09,
+              244.4,
+              647.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(i) (ii) (iv) (iii)",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              121.62,
+              652.17,
+              244.4,
+              664.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "82": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "83": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "84": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "85": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "86": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "87": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "88": {
+      "status": "text",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "A true breeding plant is",
+          "r": true,
+          "why": [],
+          "box": [
+            39,
+            85.62,
+            74.15,
+            189.82,
+            86.0
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "Always homozygous recessive in its genetic constitution",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              91.45,
+              349.78,
+              103.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "One that is able to bred on its own",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              108.73,
+              253.77,
+              120.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Produced due to cross pollination among unrelated plants",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              126.01,
+              357.09,
+              137.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "near homozygous and produces offsspiring of its kind",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              143.29,
+              338.45,
+              155.1
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
+    },
+    "89": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q89-s0.webp",
+          "w": 1124,
+          "h": 36,
+          "em": 1.176,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            39,
+            85.62,
+            319.84,
+            459.78,
+            331.6
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q89-fig.webp",
+        "w": 1312,
+        "h": 59,
+        "r": false,
+        "box": [
+          39,
+          84.42,
+          336.57,
+          521.53,
+          355.82
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q89-o1-0.webp",
+            "w": 144,
+            "h": 36,
+            "em": 1.178,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              39,
+              100.59,
+              358.72,
+              148.17,
+              370.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "5S rRNA",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              375.88,
+              141.6,
+              387.7
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "18 S rRNA",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              393.16,
+              149.85,
+              405.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "23S rRNA",
+            "r": true,
+            "why": [],
+            "box": [
+              39,
+              100.59,
+              410.44,
+              147.1,
+              422.2
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "90": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "91": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "92": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "93": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "94": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "95": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "96": {
+      "status": "figure",
+      "tables": 1,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Match Column-I with Column-II and select the correct option using the codes given below:",
+          "r": true,
+          "why": [],
+          "box": [
+            42,
+            85.62,
+            292.48,
+            483.86,
+            304.3
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q96-t1.webp",
+          "w": 721,
+          "h": 753,
+          "em": 24.872,
+          "drop": 0.0,
+          "block": true,
+          "r": false,
+          "why": [
+            "table",
+            "cell across columns"
+          ],
+          "box": [
+            42,
+            85.62,
+            309.88,
+            323.37,
+            558.6
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q96-fig.webp",
+        "w": 1267,
+        "h": 439,
+        "r": false,
+        "box": [
+          42,
+          84.42,
+          395.61,
+          506.55,
+          541.35
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "(iii) (iv) (i) (ii)",
+            "r": true,
+            "why": [],
+            "box": [
+              42,
+              121.62,
+              564.06,
+              242.24,
+              575.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iii) (i) (ii) (iv)",
+            "r": true,
+            "why": [],
+            "box": [
+              42,
+              121.62,
+              581.34,
+              244.99,
+              593.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iii) (i) (iv) (ii)",
+            "r": true,
+            "why": [],
+            "box": [
+              42,
+              121.62,
+              598.62,
+              242.24,
+              610.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(i) (iv) (ii) (iii)",
+            "r": true,
+            "why": [],
+            "box": [
+              42,
+              121.62,
+              615.78,
+              244.4,
+              627.6
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "97": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "98": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "99": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "100": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "101": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "102": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "103": {
+      "status": "figure",
+      "tables": 1,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Match Column-I with Column-II for housefly classification and select the correct option using the codes",
+          "r": true,
+          "why": [],
+          "box": [
+            45,
+            85.62,
+            286.96,
+            545.33,
+            298.8
+          ]
+        },
+        {
+          "t": "text",
+          "v": "given below :",
+          "r": true,
+          "why": [],
+          "box": [
+            45,
+            85.62,
+            304.36,
+            145.43,
+            316.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q103-t2.webp",
+          "w": 742,
+          "h": 818,
+          "em": 27.036,
+          "drop": 0.0,
+          "block": true,
+          "r": false,
+          "why": [
+            "table",
+            "cell across columns"
+          ],
+          "box": [
+            45,
+            85.62,
+            321.64,
+            330.47,
+            592.0
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q103-fig.webp",
+        "w": 1415,
+        "h": 502,
+        "r": false,
+        "box": [
+          45,
+          84.42,
+          407.37,
+          555.86,
+          574.59
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "(iv) (ii) (i) (iii)",
+            "r": true,
+            "why": [],
+            "box": [
+              45,
+              121.62,
+              597.42,
+              244.4,
+              609.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iii) (i) (iv) (ii)",
+            "r": true,
+            "why": [],
+            "box": [
+              45,
+              121.62,
+              614.58,
+              242.24,
+              626.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iii) (ii) (iv) (i)",
+            "r": true,
+            "why": [],
+            "box": [
+              45,
+              121.62,
+              631.89,
+              240.07,
+              643.7
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "(iv) (iii) (ii) (i)",
+            "r": true,
+            "why": [],
+            "box": [
+              45,
+              121.62,
+              649.17,
+              240.07,
+              661.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "104": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "105": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "106": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "107": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "108": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "109": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "110": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "111": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "112": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "113": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "114": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "115": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "116": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "117": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "118": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "119": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "120": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "121": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "122": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "123": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "124": {
+      "status": "text",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The part of nephron involved in active reabsorption of sodium is",
+          "r": true,
+          "why": [],
+          "box": [
+            56,
+            85.62,
+            74.15,
+            368.38,
+            86.0
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "descending limb of Henle's loop",
+            "r": true,
+            "why": [],
+            "box": [
+              56,
+              100.59,
+              91.45,
+              242.88,
+              103.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "distal convoluted tubule",
+            "r": true,
+            "why": [],
+            "box": [
+              56,
+              100.59,
+              108.73,
+              206.53,
+              120.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "proximal convoluted tubule",
+            "r": true,
+            "why": [],
+            "box": [
+              56,
+              99.18,
+              126.01,
+              219.52,
+              137.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Bowman's capsule",
+            "r": true,
+            "why": [],
+            "box": [
+              56,
+              99.18,
+              143.29,
+              183.66,
+              155.1
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
+    },
+    "125": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "126": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "127": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "128": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "129": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "130": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "131": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "132": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "133": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "134": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "135": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "136": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "137": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "138": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q138-s0.webp",
+          "w": 1382,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            70,
+            85.6,
+            565.2,
+            545.74,
+            576.0
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q138-s1.webp",
+          "w": 531,
+          "h": 34,
+          "em": 1.087,
+          "drop": 0.287,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            70,
+            85.6,
+            581.3,
+            262.08,
+            592.17
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q138-s2.webp",
+          "w": 1375,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            70,
+            85.6,
+            596.81,
+            543.39,
+            608.81
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q138-s3.webp",
+          "w": 558,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            70,
+            85.6,
+            615.53,
+            271.26,
+            627.53
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q138-o1-0.webp",
+            "w": 184,
+            "h": 34,
+            "em": 1.089,
+            "drop": 0.289,
+            "r": false,
+            "why": [
+              "script",
+              "unsure",
+              "wide gap"
+            ],
+            "box": [
+              70,
+              100.72,
+              643.2,
+              161.72,
+              654.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q138-o2-0.webp",
+            "w": 160,
+            "h": 81,
+            "em": 2.64,
+            "drop": 1.016,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              70,
+              210.16,
+              634.96,
+              263.18,
+              661.36
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q138-o3-0.webp",
+            "w": 114,
+            "h": 75,
+            "em": 2.443,
+            "drop": 1.016,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              70,
+              318.16,
+              636.94,
+              355.73,
+              661.36
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q138-o4-0.webp",
+            "w": 186,
+            "h": 84,
+            "em": 2.759,
+            "drop": 1.136,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              70,
+              426.16,
+              634.97,
+              487.8,
+              662.56
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "139": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "140": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s0.webp",
+          "w": 1382,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            414.0,
+            545.76,
+            424.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s1.webp",
+          "w": 1383,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            429.8,
+            546.12,
+            440.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s2.webp",
+          "w": 207,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            445.0,
+            154.08,
+            455.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s3.webp",
+          "w": 1311,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            460.49,
+            522.31,
+            472.49
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s4.webp",
+          "w": 1317,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            478.97,
+            524.16,
+            490.97
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q140-s5.webp",
+          "w": 71,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            71,
+            85.6,
+            497.69,
+            108.76,
+            509.69
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q140-fig.webp",
+        "w": 923,
+        "h": 322,
+        "r": false,
+        "box": [
+          71,
+          145.01,
+          412.0,
+          452.46,
+          519.3
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q140-o1-0.webp",
+            "w": 63,
+            "h": 74,
+            "em": 2.443,
+            "drop": 1.02,
+            "r": false,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              71,
+              102.64,
+              517.18,
+              123.18,
+              541.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q140-o2-0.webp",
+            "w": 63,
+            "h": 74,
+            "em": 2.443,
+            "drop": 1.02,
+            "r": false,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              71,
+              210.64,
+              517.18,
+              231.18,
+              541.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q140-o3-0.webp",
+            "w": 62,
+            "h": 74,
+            "em": 2.443,
+            "drop": 1.02,
+            "r": false,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              71,
+              318.16,
+              517.18,
+              338.46,
+              541.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q140-o4-0.webp",
+            "w": 62,
+            "h": 74,
+            "em": 2.444,
+            "drop": 1.021,
+            "r": false,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              71,
+              426.88,
+              517.17,
+              447.19,
+              541.61
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "141": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The half-life of a radioactive substance is 30 minutes. The time (in minutes) taken between 40% decay",
+          "r": true,
+          "why": [],
+          "box": [
+            72,
+            85.6,
+            68.4,
+            539.56,
+            79.2
+          ]
+        },
+        {
+          "t": "text",
+          "v": "and 85% decay of the same radioactive substance is :",
+          "r": true,
+          "why": [],
+          "box": [
+            72,
+            85.6,
+            83.5,
+            326.15,
+            94.3
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q141-s2.webp",
+          "w": 1353,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            72,
+            85.6,
+            99.05,
+            536.18,
+            111.05
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q141-s3.webp",
+          "w": 334,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            72,
+            85.6,
+            117.53,
+            196.43,
+            129.53
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "60",
+            "r": true,
+            "why": [],
+            "box": [
+              72,
+              100.71,
+              135.8,
+              113.43,
+              146.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "15",
+            "r": true,
+            "why": [],
+            "box": [
+              72,
+              208.71,
+              135.8,
+              221.43,
+              146.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "30",
+            "r": true,
+            "why": [],
+            "box": [
+              72,
+              316.71,
+              135.8,
+              329.43,
+              146.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "45",
+            "r": true,
+            "why": [],
+            "box": [
+              72,
+              424.71,
+              135.8,
+              437.43,
+              146.6
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "142": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "143": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "144": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "145": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "146": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "147": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "148": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "149": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "150": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "151": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "152": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "153": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "154": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "A light rod of length l has two masses m$_{1}$ and m$_{2}$ attached to its two ends. The moment of inertia of the",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            77,
+            85.6,
+            545.5,
+            540.32,
+            556.41
+          ]
+        },
+        {
+          "t": "text",
+          "v": "system about an axis perpendicular to the rod and passing through the centre of mass is :",
+          "r": true,
+          "why": [],
+          "box": [
+            77,
+            85.6,
+            563.0,
+            483.59,
+            573.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q154-s2.webp",
+          "w": 1371,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            77,
+            85.6,
+            580.97,
+            542.05,
+            592.97
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q154-s3.webp",
+          "w": 1032,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            77,
+            85.6,
+            602.33,
+            429.12,
+            614.33
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q154-o1-0.webp",
+            "w": 124,
+            "h": 43,
+            "em": 1.4,
+            "drop": 0.396,
+            "r": false,
+            "why": [
+              "drawing over the line",
+              "script",
+              "unsure"
+            ],
+            "box": [
+              77,
+              103.53,
+              629.16,
+              144.36,
+              643.16
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q154-o2-0.webp",
+            "w": 145,
+            "h": 80,
+            "em": 2.613,
+            "drop": 1.189,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              77,
+              213.76,
+              624.96,
+              261.97,
+              651.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q154-o3-0.webp",
+            "w": 146,
+            "h": 80,
+            "em": 2.613,
+            "drop": 1.189,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              77,
+              318.88,
+              624.96,
+              367.09,
+              651.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q154-o4-0.webp",
+            "w": 156,
+            "h": 40,
+            "em": 1.296,
+            "drop": 0.289,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              77,
+              427.58,
+              629.13,
+              479.12,
+              642.09
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "155": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "156": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "157": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "158": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q158-s0.webp",
+          "w": 1360,
+          "h": 34,
+          "em": 1.089,
+          "drop": 0.289,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            80,
+            85.6,
+            75.6,
+            538.55,
+            86.49
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q158-s1.webp",
+          "w": 1229,
+          "h": 34,
+          "em": 1.091,
+          "drop": 0.291,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            80,
+            85.6,
+            94.3,
+            494.73,
+            105.21
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q158-s2.webp",
+          "w": 1302,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            80,
+            85.6,
+            112.49,
+            519.0,
+            124.49
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q158-s3.webp",
+          "w": 1315,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            80,
+            85.6,
+            134.09,
+            523.43,
+            146.09
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q158-s4.webp",
+          "w": 538,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            80,
+            85.6,
+            155.45,
+            264.66,
+            167.45
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q158-o1-0.webp",
+            "w": 268,
+            "h": 74,
+            "em": 2.431,
+            "drop": 1.015,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              80,
+              100.72,
+              177.94,
+              189.74,
+              202.25
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q158-o2-0.webp",
+            "w": 260,
+            "h": 74,
+            "em": 2.431,
+            "drop": 1.015,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              80,
+              319.36,
+              177.94,
+              405.76,
+              202.25
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q158-o3-0.webp",
+            "w": 267,
+            "h": 74,
+            "em": 2.431,
+            "drop": 1.017,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              80,
+              100.71,
+              211.06,
+              189.5,
+              235.37
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q158-o4-0.webp",
+            "w": 276,
+            "h": 74,
+            "em": 2.431,
+            "drop": 1.017,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              80,
+              322.24,
+              211.06,
+              413.72,
+              235.37
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "159": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "160": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "A body cools from a temperature 3T to 2T in 10 minutes. The room temperature is T. Assume that",
+          "r": true,
+          "why": [],
+          "box": [
+            81,
+            85.6,
+            71.5,
+            545.63,
+            82.3
+          ]
+        },
+        {
+          "t": "text",
+          "v": "Newton's law of cooling is applicable. The temperature of the body at the end of next 10 minutes will be",
+          "r": true,
+          "why": [],
+          "box": [
+            81,
+            85.6,
+            89.0,
+            543.53,
+            99.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q160-s2.webp",
+          "w": 1383,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            81,
+            85.6,
+            106.97,
+            546.09,
+            118.97
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q160-s3.webp",
+          "w": 1025,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            81,
+            85.6,
+            128.33,
+            426.83,
+            140.33
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q160-o1-0.webp",
+            "w": 24,
+            "h": 33,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              81,
+              100.71,
+              157.0,
+              108.46,
+              167.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q160-o2-0.webp",
+            "w": 49,
+            "h": 74,
+            "em": 2.444,
+            "drop": 1.013,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              81,
+              211.12,
+              150.69,
+              227.28,
+              175.13
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q160-o3-0.webp",
+            "w": 58,
+            "h": 74,
+            "em": 2.444,
+            "drop": 1.013,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              81,
+              319.12,
+              150.69,
+              338.15,
+              175.13
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q160-o4-0.webp",
+            "w": 49,
+            "h": 74,
+            "em": 2.443,
+            "drop": 1.012,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              81,
+              430.0,
+              150.7,
+              446.16,
+              175.12
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "161": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "162": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The temperature inside a refrigerator is t$_{2}$ °C and the room temperature is t$_{1}$ °C. The amount of heat",
+          "r": false,
+          "why": [
+            "script",
+            "symbol"
+          ],
+          "box": [
+            81,
+            85.6,
+            540.0,
+            545.77,
+            550.89
+          ]
+        },
+        {
+          "t": "text",
+          "v": "delivered to the room for each joule of electrical energy consumed ideally will be",
+          "r": true,
+          "why": [],
+          "box": [
+            81,
+            85.6,
+            557.3,
+            441.28,
+            568.1
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q162-s2.webp",
+          "w": 1365,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "script",
+            "symbol",
+            "unsure"
+          ],
+          "box": [
+            81,
+            85.6,
+            575.21,
+            540.32,
+            587.21
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q162-s3.webp",
+          "w": 771,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            81,
+            85.6,
+            596.81,
+            342.15,
+            608.81
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q162-o1-0.webp",
+            "w": 106,
+            "h": 80,
+            "em": 2.613,
+            "drop": 0.399,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              81,
+              103.36,
+              618.96,
+              138.38,
+              645.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q162-o2-0.webp",
+            "w": 80,
+            "h": 80,
+            "em": 2.613,
+            "drop": 0.399,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              81,
+              211.36,
+              618.96,
+              237.73,
+              645.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q162-o3-0.webp",
+            "w": 106,
+            "h": 80,
+            "em": 2.613,
+            "drop": 0.399,
+            "r": false,
+            "why": [
+              "script",
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              81,
+              319.36,
+              618.96,
+              354.38,
+              645.09
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q162-o4-0.webp",
+            "w": 111,
+            "h": 80,
+            "em": 2.613,
+            "drop": 0.399,
+            "r": false,
+            "why": [
+              "script",
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              81,
+              430.24,
+              618.96,
+              466.7,
+              645.09
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "163": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "A given sample of an ideal gas occupies a volume V at a pressure P and absolute temperature T. The",
+          "r": true,
+          "why": [],
+          "box": [
+            82,
+            85.6,
+            128.9,
+            545.92,
+            139.7
+          ]
+        },
+        {
+          "t": "text",
+          "v": "mass of each molecule of the gas is m. Which of the following gives the density of the gas ?",
+          "r": true,
+          "why": [],
+          "box": [
+            82,
+            85.6,
+            146.4,
+            492.32,
+            157.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q163-s2.webp",
+          "w": 1368,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            82,
+            85.6,
+            164.33,
+            541.03,
+            176.33
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q163-s3.webp",
+          "w": 295,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            82,
+            85.6,
+            185.93,
+            183.41,
+            197.93
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "mkT",
+            "r": true,
+            "why": [],
+            "box": [
+              82,
+              100.48,
+              206.6,
+              121.68,
+              217.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "P / (kT)",
+            "r": true,
+            "why": [],
+            "box": [
+              82,
+              208.71,
+              206.6,
+              243.17,
+              217.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Pm / (kT)",
+            "r": true,
+            "why": [],
+            "box": [
+              82,
+              316.71,
+              206.6,
+              359.57,
+              217.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "P / (kTV)",
+            "r": true,
+            "why": [],
+            "box": [
+              82,
+              430.22,
+              206.6,
+              471.41,
+              217.4
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "164": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "165": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The second overtone of an open organ pipe has the same frequency as the first overtone of a closed",
+          "r": true,
+          "why": [],
+          "box": [
+            83,
+            85.6,
+            67.4,
+            532.41,
+            78.2
+          ]
+        },
+        {
+          "t": "text",
+          "v": "pipe L meter long. The length of the open pipe will be",
+          "r": true,
+          "why": [],
+          "box": [
+            83,
+            85.6,
+            81.4,
+            322.46,
+            92.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q165-s2.webp",
+          "w": 1331,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            83,
+            85.6,
+            95.93,
+            528.87,
+            107.93
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q165-s3.webp",
+          "w": 462,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            83,
+            85.6,
+            112.97,
+            239.16,
+            124.97
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q165-o1-0.webp",
+            "w": 39,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              83,
+              100.71,
+              137.3,
+              113.43,
+              148.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q165-o2-0.webp",
+            "w": 22,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              83,
+              208.71,
+              137.3,
+              215.91,
+              148.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q165-o3-0.webp",
+            "w": 39,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              83,
+              316.71,
+              137.3,
+              329.43,
+              148.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q165-o4-0.webp",
+            "w": 23,
+            "h": 74,
+            "em": 2.444,
+            "drop": 1.015,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              83,
+              426.88,
+              131.01,
+              434.3,
+              155.45
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "166": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Three sound waves of equal amplitudes have frequencies (n –1), n, (n + 1). They superimpose to give",
+          "r": true,
+          "why": [],
+          "box": [
+            83,
+            85.6,
+            556.8,
+            537.96,
+            567.6
+          ]
+        },
+        {
+          "t": "text",
+          "v": "beats. The number of beats produced per second will be",
+          "r": true,
+          "why": [],
+          "box": [
+            83,
+            85.6,
+            574.1,
+            336.86,
+            584.9
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q166-s2.webp",
+          "w": 1362,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            83,
+            85.6,
+            592.01,
+            539.18,
+            604.01
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q166-s3.webp",
+          "w": 568,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            83,
+            85.6,
+            613.61,
+            274.49,
+            625.61
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "2",
+            "r": true,
+            "why": [],
+            "box": [
+              83,
+              100.71,
+              634.3,
+              107.91,
+              645.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "1",
+            "r": true,
+            "why": [],
+            "box": [
+              83,
+              208.71,
+              634.3,
+              215.91,
+              645.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "4",
+            "r": true,
+            "why": [],
+            "box": [
+              83,
+              316.71,
+              634.3,
+              323.91,
+              645.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "3",
+            "r": true,
+            "why": [],
+            "box": [
+              83,
+              430.45,
+              634.3,
+              437.65,
+              645.1
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "167": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "An electric dipole is placed at an angle of 30° with an electric field intensity 2 ×10$^{5}$ N/C. It experiences a",
+          "r": false,
+          "why": [
+            "script",
+            "symbol"
+          ],
+          "box": [
+            84,
+            85.6,
+            124.65,
+            543.97,
+            137.5
+          ]
+        },
+        {
+          "t": "text",
+          "v": "torque equal to 4 N m. The charge on the dipole, if the dipole length is 2cm, is",
+          "r": true,
+          "why": [],
+          "box": [
+            84,
+            85.6,
+            144.2,
+            431.06,
+            155.0
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q167-s2.webp",
+          "w": 1308,
+          "h": 42,
+          "em": 1.376,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "symbol",
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            160.41,
+            521.3,
+            174.17
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q167-s3.webp",
+          "w": 742,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            183.53,
+            332.47,
+            195.53
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q167-o1-0.webp",
+            "w": 70,
+            "h": 33,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              84,
+              100.71,
+              205.2,
+              123.76,
+              216.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "8 mC",
+            "r": true,
+            "why": [],
+            "box": [
+              84,
+              211.58,
+              205.2,
+              237.28,
+              216.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "2 mC",
+            "r": true,
+            "why": [],
+            "box": [
+              84,
+              316.71,
+              205.2,
+              342.4,
+              216.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "5 mC",
+            "r": true,
+            "why": [],
+            "box": [
+              84,
+              430.45,
+              205.2,
+              455.91,
+              216.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "168": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s0.webp",
+          "w": 1336,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            361.2,
+            530.41,
+            372.0
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s1.webp",
+          "w": 1344,
+          "h": 33,
+          "em": 1.091,
+          "drop": 0.291,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            378.7,
+            533.31,
+            389.61
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s2.webp",
+          "w": 1360,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            396.0,
+            538.63,
+            406.8
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s3.webp",
+          "w": 118,
+          "h": 34,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            413.3,
+            124.64,
+            424.1
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s4.webp",
+          "w": 1346,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            431.21,
+            533.67,
+            443.21
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s5.webp",
+          "w": 1375,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            452.57,
+            543.58,
+            464.57
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s6.webp",
+          "w": 1365,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            474.17,
+            540.14,
+            486.17
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q168-s7.webp",
+          "w": 572,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            84,
+            85.6,
+            495.53,
+            275.81,
+            507.53
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q168-fig.webp",
+        "w": 923,
+        "h": 649,
+        "r": false,
+        "box": [
+          84,
+          145.01,
+          359.0,
+          452.46,
+          575.02
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q168-o1-0.webp",
+            "w": 303,
+            "h": 79,
+            "em": 2.613,
+            "drop": 1.193,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              84,
+              102.88,
+              582.0,
+              203.65,
+              608.13
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q168-o2-0.webp",
+            "w": 278,
+            "h": 34,
+            "em": 1.093,
+            "drop": 0.293,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              84,
+              316.71,
+              588.2,
+              409.04,
+              599.13
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q168-o3-0.webp",
+            "w": 322,
+            "h": 74,
+            "em": 2.443,
+            "drop": 1.016,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              84,
+              100.71,
+              617.74,
+              207.92,
+              642.16
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q168-o4-0.webp",
+            "w": 274,
+            "h": 79,
+            "em": 2.613,
+            "drop": 1.189,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              84,
+              319.12,
+              617.76,
+              410.29,
+              643.89
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "169": {
+      "status": "inline",
+      "tables": 1,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The potential difference (V$_{\\mathrm{A}}$ – V$_{\\mathrm{B}}$) between the points A and B in the given figure is :",
+          "r": false,
+          "why": [
+            "script"
+          ],
+          "box": [
+            86,
+            85.6,
+            74.9,
+            456.71,
+            85.77
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q169-s1.webp",
+          "w": 849,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            86,
+            85.6,
+            93.05,
+            368.2,
+            105.05
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q169-t2.webp",
+          "w": 693,
+          "h": 92,
+          "em": 2.85,
+          "drop": 0.0,
+          "block": true,
+          "r": false,
+          "why": [
+            "table",
+            "unsure line in table"
+          ],
+          "box": [
+            86,
+            183.04,
+            114.5,
+            411.92,
+            143.0
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "+ 9 V",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              100.71,
+              149.5,
+              126.06,
+              160.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "– 3V",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              214.48,
+              149.5,
+              236.48,
+              160.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "+ 3 V",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              316.71,
+              149.5,
+              342.06,
+              160.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "+ 6 V",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              430.22,
+              149.5,
+              455.56,
+              160.3
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "170": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "171": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "A long wire carrying a steady current is bent into a circular loop of one turn. The magnetic field at the",
+          "r": true,
+          "why": [],
+          "box": [
+            86,
+            85.6,
+            522.0,
+            531.27,
+            532.8
+          ]
+        },
+        {
+          "t": "text",
+          "v": "centre of the loop is B. It is then bent into a circular coil of n turns. The magnetic field at the centre of",
+          "r": true,
+          "why": [],
+          "box": [
+            86,
+            85.6,
+            539.5,
+            530.63,
+            550.3
+          ]
+        },
+        {
+          "t": "text",
+          "v": "this coil of n turns will be :",
+          "r": true,
+          "why": [],
+          "box": [
+            86,
+            85.6,
+            556.8,
+            201.35,
+            567.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q171-s3.webp",
+          "w": 1370,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            86,
+            85.6,
+            574.73,
+            541.83,
+            586.73
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q171-s4.webp",
+          "w": 1354,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            86,
+            85.6,
+            596.09,
+            536.5,
+            608.09
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q171-s5.webp",
+          "w": 641,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            86,
+            85.6,
+            617.69,
+            298.97,
+            629.69
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "2n$^{2}$ B",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              86,
+              100.71,
+              636.33,
+              126.55,
+              649.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "nB",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              214.45,
+              638.4,
+              228.3,
+              649.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "n$^{2}$B",
+            "r": false,
+            "why": [
+              "script"
+            ],
+            "box": [
+              86,
+              316.71,
+              636.33,
+              334.16,
+              649.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "2nB",
+            "r": true,
+            "why": [],
+            "box": [
+              86,
+              427.58,
+              638.4,
+              446.95,
+              649.2
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "172": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "173": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q173-s0.webp",
+          "w": 1382,
+          "h": 34,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            87,
+            85.6,
+            490.3,
+            545.73,
+            501.1
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q173-s1.webp",
+          "w": 1308,
+          "h": 39,
+          "em": 1.291,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            87,
+            85.6,
+            501.69,
+            521.03,
+            514.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q173-s2.webp",
+          "w": 1383,
+          "h": 43,
+          "em": 1.376,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            87,
+            85.6,
+            515.61,
+            546.15,
+            529.37
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q173-s3.webp",
+          "w": 936,
+          "h": 42,
+          "em": 1.376,
+          "drop": 0.373,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            87,
+            85.6,
+            532.17,
+            397.12,
+            545.93
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q173-fig.webp",
+        "w": 923,
+        "h": 89,
+        "r": false,
+        "box": [
+          87,
+          145.01,
+          488.5,
+          452.46,
+          517.7
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "6.82 MHz",
+            "r": true,
+            "why": [],
+            "box": [
+              87,
+              100.71,
+              549.8,
+              145.26,
+              560.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "1 GHz",
+            "r": true,
+            "why": [],
+            "box": [
+              87,
+              208.71,
+              549.8,
+              238.86,
+              560.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "100 MHz",
+            "r": true,
+            "why": [],
+            "box": [
+              87,
+              316.71,
+              549.8,
+              358.39,
+              560.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "62.8 MHz",
+            "r": true,
+            "why": [],
+            "box": [
+              87,
+              424.71,
+              549.8,
+              469.26,
+              560.6
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "174": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Which of the following combinations should be selected for better tuning of an L-C-R circuit used for",
+          "r": true,
+          "why": [],
+          "box": [
+            88,
+            85.6,
+            71.5,
+            527.59,
+            82.3
+          ]
+        },
+        {
+          "t": "text",
+          "v": "communication?",
+          "r": true,
+          "why": [],
+          "box": [
+            88,
+            85.6,
+            85.4,
+            160.25,
+            96.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q174-s2.webp",
+          "w": 1383,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            88,
+            85.6,
+            100.01,
+            546.23,
+            112.01
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q174-s3.webp",
+          "w": 84,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            88,
+            85.6,
+            117.29,
+            113.22,
+            129.29
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q174-o1-0.webp",
+            "w": 415,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              88,
+              100.71,
+              134.6,
+              238.8,
+              145.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q174-o2-0.webp",
+            "w": 415,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              88,
+              316.71,
+              134.6,
+              454.8,
+              145.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q174-o3-0.webp",
+            "w": 415,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              88,
+              100.71,
+              149.3,
+              238.8,
+              160.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q174-o4-0.webp",
+            "w": 415,
+            "h": 34,
+            "em": 1.08,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              88,
+              316.71,
+              149.3,
+              454.8,
+              160.1
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "175": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "176": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The potential differences across the resistance, capacitance and inductance are 80 V, 40 V and 100 V",
+          "r": true,
+          "why": [],
+          "box": [
+            89,
+            85.6,
+            69.1,
+            538.84,
+            79.9
+          ]
+        },
+        {
+          "t": "text",
+          "v": "respectively in an L-C-R circuit. The power factor of this circuit is",
+          "r": true,
+          "why": [],
+          "box": [
+            89,
+            85.6,
+            80.9,
+            371.8,
+            91.7
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q176-s2.webp",
+          "w": 1341,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            89,
+            85.6,
+            93.05,
+            532.03,
+            105.05
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q176-s3.webp",
+          "w": 354,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            89,
+            85.6,
+            107.45,
+            203.14,
+            119.45
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "1.0",
+            "r": true,
+            "why": [],
+            "box": [
+              89,
+              100.71,
+              121.2,
+              116.31,
+              132.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "0.4",
+            "r": true,
+            "why": [],
+            "box": [
+              89,
+              208.71,
+              121.2,
+              224.31,
+              132.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "0.5",
+            "r": true,
+            "why": [],
+            "box": [
+              89,
+              316.71,
+              121.2,
+              332.31,
+              132.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "0.8",
+            "r": true,
+            "why": [],
+            "box": [
+              89,
+              424.71,
+              121.2,
+              440.31,
+              132.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "177": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q177-s0.webp",
+          "w": 1371,
+          "h": 34,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            89,
+            85.6,
+            190.3,
+            542.16,
+            201.1
+          ]
+        },
+        {
+          "t": "text",
+          "v": "When the capacitor is 50% charged, the peak value of the displacement current is",
+          "r": true,
+          "why": [],
+          "box": [
+            89,
+            85.6,
+            201.8,
+            449.09,
+            212.6
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q177-s2.webp",
+          "w": 1371,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            89,
+            85.6,
+            214.01,
+            542.08,
+            226.01
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q177-s3.webp",
+          "w": 735,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.371,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            89,
+            85.6,
+            228.41,
+            330.19,
+            240.41
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q177-o1.webp",
+            "w": 289,
+            "h": 46,
+            "em": 1.52,
+            "drop": 0.52,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              89,
+              98.63,
+              242.8,
+              194.4,
+              258.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q177-o2.webp",
+            "w": 470,
+            "h": 83,
+            "em": 2.762,
+            "drop": 0.52,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              89,
+              146.01,
+              230.38,
+              302.4,
+              258.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q177-o3.webp",
+            "w": 436,
+            "h": 83,
+            "em": 2.762,
+            "drop": 0.52,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              89,
+              306.5,
+              230.38,
+              451.46,
+              258.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q177-o4.webp",
+            "w": 449,
+            "h": 46,
+            "em": 1.52,
+            "drop": 0.52,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              89,
+              422.63,
+              242.8,
+              572.0,
+              258.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "178": {
+      "status": "image",
+      "why": "figure among the options"
+    },
+    "179": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "An air bubble in a glass slab with refractive index 1.5 (near normal incidence) is 5 cm deep when",
+          "r": true,
+          "why": [],
+          "box": [
+            90,
+            85.6,
+            71.5,
+            513.98,
+            82.3
+          ]
+        },
+        {
+          "t": "text",
+          "v": "viewed from one surface and 3 cm deep when viewed from the opposite face. The thickness (in cm) of",
+          "r": true,
+          "why": [],
+          "box": [
+            90,
+            85.6,
+            85.4,
+            538.98,
+            96.2
+          ]
+        },
+        {
+          "t": "text",
+          "v": "the slab is",
+          "r": true,
+          "why": [],
+          "box": [
+            90,
+            85.6,
+            99.4,
+            132.55,
+            110.2
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q179-s3.webp",
+          "w": 1308,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            113.69,
+            521.23,
+            125.69
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q179-s4.webp",
+          "w": 1305,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.367,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            130.97,
+            520.06,
+            142.97
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q179-s5.webp",
+          "w": 490,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.365,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            148.25,
+            248.48,
+            160.25
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "16",
+            "r": true,
+            "why": [],
+            "box": [
+              90,
+              100.71,
+              164.6,
+              113.43,
+              175.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "8",
+            "r": true,
+            "why": [],
+            "box": [
+              90,
+              208.71,
+              164.6,
+              215.91,
+              175.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "10",
+            "r": true,
+            "why": [],
+            "box": [
+              90,
+              316.71,
+              164.6,
+              329.43,
+              175.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "12",
+            "r": true,
+            "why": [],
+            "box": [
+              90,
+              424.71,
+              164.6,
+              437.43,
+              175.4
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "180": {
+      "status": "figure",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q180-s0.webp",
+          "w": 1234,
+          "h": 33,
+          "em": 1.08,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            426.7,
+            496.42,
+            437.5
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q180-s1.webp",
+          "w": 642,
+          "h": 80,
+          "em": 2.637,
+          "drop": 1.185,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            442.08,
+            299.2,
+            468.45
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q180-s2.webp",
+          "w": 1296,
+          "h": 37,
+          "em": 1.2,
+          "drop": 0.369,
+          "r": false,
+          "why": [
+            "unsure"
+          ],
+          "box": [
+            90,
+            85.6,
+            473.69,
+            517.2,
+            485.69
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/papers/2016-phase-2/parts/q180-s3.webp",
+          "w": 307,
+          "h": 80,
+          "em": 2.637,
+          "drop": 1.189,
+          "r": false,
+          "why": [
+            "script",
+            "unsure"
+          ],
+          "box": [
+            90,
+            88.0,
+            491.52,
+            190.13,
+            517.89
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2016-phase-2/parts/q180-fig.webp",
+        "w": 923,
+        "h": 285,
+        "r": false,
+        "box": [
+          90,
+          145.01,
+          424.5,
+          452.46,
+          519.3
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q180-o1-0.webp",
+            "w": 93,
+            "h": 78,
+            "em": 2.57,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              90,
+              102.64,
+              540.5,
+              133.32,
+              566.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q180-o2-0.webp",
+            "w": 66,
+            "h": 78,
+            "em": 2.573,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              90,
+              210.64,
+              540.47,
+              232.2,
+              566.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q180-o3-0.webp",
+            "w": 66,
+            "h": 78,
+            "em": 2.573,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "unsure"
+            ],
+            "box": [
+              90,
+              318.64,
+              540.47,
+              340.2,
+              566.2
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2016-phase-2/parts/q180-o4-0.webp",
+            "w": 93,
+            "h": 78,
+            "em": 2.57,
+            "drop": 0.28,
+            "r": false,
+            "why": [
+              "script",
+              "unsure"
+            ],
+            "box": [
+              90,
+              426.64,
+              540.5,
+              457.32,
+              566.2
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    }
+  }
+}

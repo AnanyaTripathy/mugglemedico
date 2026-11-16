@@ -713,7 +713,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
     # the question number at the start of the first row is not content
     first = rows[0]
     number_text = "".join(c.c for c in first.chars[:8]).replace(" ", "")
-    match = re.match(r"(?:Q\.?)?\d{1,3}\.?", number_text)
+    match = re.match(r"\*?(?:Q\.?)?\d{1,3}\.?", number_text)
     if match:
         consumed, count = 0, 0
         for i, char in enumerate(first.chars):

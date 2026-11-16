@@ -1,0 +1,1255 @@
+{
+  "id": "2009",
+  "questions": {
+    "1": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "2": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "3": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "4": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "5": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "6": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "7": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "8": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "9": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "10": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "11": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "12": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "13": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "14": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "15": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "16": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "17": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "18": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "19": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "20": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "21": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "22": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "23": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "24": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "25": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "26": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "27": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "28": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "29": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "30": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "31": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "32": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2009/parts/q32-s0.webp",
+          "w": 1525,
+          "h": 35,
+          "em": 1.162,
+          "drop": 0.28,
+          "r": false,
+          "why": [
+            "drawing over the line"
+          ],
+          "box": [
+            6,
+            63.57,
+            722.38,
+            571.5,
+            734.0
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q32-o1.webp",
+            "w": 1411,
+            "h": 58,
+            "em": 1.9,
+            "drop": 0.9,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              7,
+              102.37,
+              41.1,
+              572.5,
+              60.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q32-o2.webp",
+            "w": 1531,
+            "h": 398,
+            "em": 13.35,
+            "drop": 6.49,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              7,
+              62.57,
+              -1.0,
+              572.5,
+              132.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q32-o3.webp",
+            "w": 1411,
+            "h": 58,
+            "em": 1.9,
+            "drop": 0.9,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              7,
+              102.37,
+              74.9,
+              572.5,
+              93.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q32-o4.webp",
+            "w": 1411,
+            "h": 124,
+            "em": 4.11,
+            "drop": 3.11,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              7,
+              102.37,
+              91.4,
+              572.5,
+              132.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "33": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "34": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "35": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "36": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "37": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "38": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "39": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "40": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "41": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "42": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "43": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "44": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "45": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "46": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "47": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "48": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "49": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "50": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "51": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "52": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "53": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "54": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "55": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "56": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "57": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "58": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "59": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "60": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "61": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "62": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "63": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "64": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "65": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "66": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "67": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "68": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "69": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "70": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "71": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "72": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "73": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "74": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "75": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "76": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "77": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "78": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "79": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "80": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "81": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "82": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "83": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "84": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "85": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "86": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "87": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "88": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "89": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "90": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "91": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "92": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "93": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "94": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "95": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "96": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "97": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "98": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "99": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "100": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "101": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "102": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "103": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "104": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "105": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "106": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "107": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "108": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2009/parts/q108-s0.webp",
+          "w": 1525,
+          "h": 37,
+          "em": 1.187,
+          "drop": 0.3,
+          "r": false,
+          "why": [
+            "drawing over the line"
+          ],
+          "box": [
+            19,
+            63.57,
+            721.63,
+            571.5,
+            733.5
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q108-o1.webp",
+            "w": 1411,
+            "h": 60,
+            "em": 1.98,
+            "drop": 0.98,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              102.37,
+              23.8,
+              572.5,
+              43.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q108-o2.webp",
+            "w": 1531,
+            "h": 333,
+            "em": 11.2,
+            "drop": 5.99,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              62.57,
+              -1.0,
+              572.5,
+              111.0
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q108-o3.webp",
+            "w": 1411,
+            "h": 61,
+            "em": 1.98,
+            "drop": 0.98,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              102.37,
+              57.6,
+              572.5,
+              77.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q108-o4.webp",
+            "w": 1411,
+            "h": 109,
+            "em": 3.61,
+            "drop": 2.61,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              20,
+              102.37,
+              74.9,
+              572.5,
+              111.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "109": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "110": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "111": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "112": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "113": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "114": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "115": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "116": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "117": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "118": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "119": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "120": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "121": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "122": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "123": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "124": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "125": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "126": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "127": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "128": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Chipko movement was launched for the protection of:",
+          "r": true,
+          "why": [],
+          "box": [
+            22,
+            88.58,
+            715.6,
+            314.39,
+            727.2
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q128-o1.webp",
+            "w": 1411,
+            "h": 61,
+            "em": 1.98,
+            "drop": 0.98,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              102.37,
+              19.3,
+              572.5,
+              39.1
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q128-o2.webp",
+            "w": 1531,
+            "h": 320,
+            "em": 10.75,
+            "drop": 5.99,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              62.57,
+              -1.0,
+              572.5,
+              106.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q128-o3.webp",
+            "w": 1411,
+            "h": 60,
+            "em": 1.98,
+            "drop": 0.98,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              102.37,
+              53.1,
+              572.5,
+              72.9
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q128-o4.webp",
+            "w": 1411,
+            "h": 109,
+            "em": 3.61,
+            "drop": 2.61,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              23,
+              102.37,
+              70.4,
+              572.5,
+              106.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "129": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "130": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "131": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "132": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "133": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "134": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "135": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "136": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "137": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "138": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "139": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "140": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "141": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "142": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "143": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "144": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "145": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "146": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "147": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "148": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "149": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "150": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "151": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "152": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "153": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "154": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "155": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "156": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "157": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "158": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "159": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "160": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "161": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "162": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "163": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "164": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "165": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "166": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "167": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "168": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "169": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "170": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "171": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "172": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "173": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "174": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "175": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "176": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "177": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "178": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "179": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "180": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "181": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "182": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "183": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "184": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "185": {
+      "status": "inline",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "img",
+          "src": "/papers/2009/parts/q185-s0.webp",
+          "w": 1525,
+          "h": 43,
+          "em": 1.412,
+          "drop": 0.53,
+          "r": false,
+          "why": [
+            "drawing over the line"
+          ],
+          "box": [
+            32,
+            63.57,
+            719.38,
+            571.5,
+            733.5
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q185-o1.webp",
+            "w": 1411,
+            "h": 74,
+            "em": 2.43,
+            "drop": 1.43,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              33,
+              102.37,
+              21.5,
+              572.5,
+              45.8
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q185-o2.webp",
+            "w": 1531,
+            "h": 380,
+            "em": 12.75,
+            "drop": 7.32,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              33,
+              62.57,
+              -1.0,
+              572.5,
+              126.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q185-o3.webp",
+            "w": 1411,
+            "h": 73,
+            "em": 2.42,
+            "drop": 1.42,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              33,
+              102.37,
+              64.4,
+              572.5,
+              88.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2009/parts/q185-o4.webp",
+            "w": 1411,
+            "h": 122,
+            "em": 4.04,
+            "drop": 3.04,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              33,
+              102.37,
+              86.1,
+              572.5,
+              126.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
+    },
+    "186": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "187": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "188": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "189": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "190": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "191": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "192": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "193": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "194": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "195": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "196": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "197": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "198": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "199": {
+      "status": "image",
+      "why": "options not found"
+    },
+    "200": {
+      "status": "image",
+      "why": "options not found"
+    }
+  }
+}
