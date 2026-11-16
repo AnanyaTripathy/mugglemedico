@@ -47,7 +47,7 @@ IMAGE_DIR = cp.IMAGE_DIR
 SCALE = 3.0  # line and figure crops are drawn larger, they are small
 SMALL = 0.82  # chars smaller than this (of the main size) are scripts
 SCRIPT_SHIFT_MIN = 0.7  # points a script must sit above/below the baseline
-SCRIPT_SHIFT_MAX = 0.42  # of the main size; further away is a stacked layout
+SCRIPT_SHIFT_MAX = 0.55  # of the main size; further away is a stacked layout
 ROW_GAP = 1.0  # points; baselines this close are one row
 STACK_GAP = 1.05  # of the main size; rows closer than this are stacked (a fraction)
 SPACE_GAP = 0.22  # of the size; a gap this wide between letters is a space
@@ -58,7 +58,14 @@ LABEL_REACH = 14  # points above and below a figure where text counts as its lab
 LABEL_SIDE = 30  # points left and right of a figure
 DECOR_PAD = 3  # points above/below a row where small drawings belong to it
 
-TEXT_FONTS = ("TimesNewRoman", "Times-", "TimesNewRomanPS", "Arial", "Helvetica")
+TEXT_FONTS = (
+    "TimesNewRoman",
+    "Times New Roman",
+    "Times-",
+    "Arial",
+    "Helvetica",
+    "New Century Schoolbook",
+)
 SYMBOL_FONTS = ("SymbolMT", "Symbol")
 # characters from symbol and math fonts that are safe to write as text
 SYMBOL_MAP = {
@@ -85,8 +92,11 @@ def label_area(figure: pymupdf.Rect) -> pymupdf.Rect:
     )
 
 
-def option_marks(labels: list[str]) -> list[str]:
-    return [f"({label})" for label in labels]
+def option_marks(source: dict) -> list[str]:
+    """How the paper prints its option markers: "(1)" unless set."""
+    if source.get("option_marks"):
+        return source["option_marks"]
+    return [f"({label})" for label in source.get("option_labels", cp.DEFAULT_LABELS)]
 
 
 class Char:
@@ -354,7 +364,12 @@ def split_options(rows: list[Row], marks: list[str]):
         text = "".join(c for _, c in squeezed)
         for number, mark in enumerate(marks):
             for match in re.finditer(re.escape(mark), text):
-                found.append((r, squeezed[match.start()][0], number))
+                index = squeezed[match.start()][0]
+                if not mark.startswith("("):
+                    before = row.chars[index - 1].c if index > 0 else " "
+                    if before.strip():
+                        continue
+                found.append((r, index, number))
     found.sort()
     if [n for _, _, n in found] != [0, 1, 2, 3]:
         return None
@@ -458,8 +473,7 @@ def make_part(writer, page, row, start, end, size, name, next_start, extra_flags
     return {"t": "text", "v": text, "r": plain, "why": sorted(reasons), "box": record}
 
 
-def extract_question(doc, raster, paper_id, question: ParsedQuestion, labels):
-    marks = option_marks(labels)
+def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
     rows_all: list[tuple[int, Row]] = []
     figures_all: list[tuple[int, pymupdf.Rect]] = []
     size = None
@@ -511,7 +525,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, labels):
     # the question number at the start of the first row is not content
     first = rows[0]
     number_text = "".join(c.c for c in first.chars[:8]).replace(" ", "")
-    match = re.match(r"Q\.?\d+", number_text)
+    match = re.match(r"(?:Q\.?)?\d{1,3}\.?", number_text)
     if match:
         consumed, count = 0, 0
         for i, char in enumerate(first.chars):
@@ -648,7 +662,7 @@ def process(paper_id: str) -> int:
     if doc is None:
         print(f"{paper_id}: could not read the paper")
         return 1
-    labels = source.get("option_labels", cp.DEFAULT_LABELS)
+    marks = option_marks(source)
     raster = PageRaster(doc, SCALE)
 
     parts_dir = IMAGE_DIR / paper_id / "parts"
@@ -661,7 +675,7 @@ def process(paper_id: str) -> int:
     for question in sorted(result.questions, key=lambda q: q.number):
         if not question.pieces:
             continue
-        entry = extract_question(doc, raster, paper_id, question, labels)
+        entry = extract_question(doc, raster, paper_id, question, marks)
         questions[str(question.number)] = keep_reviews(old.get(str(question.number)), entry)
 
     cp.write_json(target, {"id": paper_id, "questions": questions})
