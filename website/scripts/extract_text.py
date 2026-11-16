@@ -143,6 +143,9 @@ def main_size(chars: list[Char]) -> float:
     return sizes.most_common(1)[0][0] if sizes else 10.0
 
 
+# main font size of the question being read (points); set per question
+BODY_SIZE = [10.0]
+SMALL_SCRIPT = 0.9  # on the same baseline, text smaller than this share of it is a script
 # fonts whose text in this paper reads as ordinary English; set per paper
 TRUSTED_FONTS: set[str] = set()
 READABLE_ASCII = 0.98  # share of characters that must be plain ASCII
@@ -401,6 +404,10 @@ def row_text(chars: list[Char]) -> tuple[str, set[str]]:
             reasons.add(why)
         if char.flag:
             reasons.add("unsure")
+        if char.kind == "text" and char.c.strip() and char.size < SMALL_SCRIPT * BODY_SIZE[0]:
+            # smaller than the line but on its baseline: a superscript or a
+            # subscript, and there is no telling which
+            reasons.add("small script")
         if previous is not None and char.c.strip() and previous.c.strip():
             gap = char.x0 - previous.x1
             if gap > SPACE_GAP * max(char.size, previous.size):
@@ -753,7 +760,7 @@ def make_part(writer, page, row, start, end, size, name, next_start, extra_flags
             "why": sorted(reasons),
             "box": record,
         }
-    plain = not (reasons & {"script", "symbol", "split"})
+    plain = not (reasons & {"script", "symbol", "split", "small script"})
     return {"t": "text", "v": text, "r": plain, "why": sorted(reasons), "box": record}
 
 
@@ -805,6 +812,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
 
     if size is None or not rows_all:
         return {"status": "image", "why": "no text layer"}
+    BODY_SIZE[0] = size
 
     rows = [row for _, row in rows_all]
     pages = [page for page, _ in rows_all]
@@ -1005,7 +1013,13 @@ def keep_reviews(old: dict | None, new: dict) -> dict:
         return new
 
     def same(a, b):
-        return a.get("t") == b.get("t") and a.get("v") == b.get("v") and a.get("box") == b.get("box")
+        return (
+            a.get("t") == b.get("t")
+            and a.get("v") == b.get("v")
+            and a.get("box") == b.get("box")
+            # a new reason for review cancels an approval from an earlier run
+            and sorted(a.get("why", [])) == sorted(b.get("why", []))
+        )
 
     for key in ("stem",):
         for a, b in zip(old.get(key, []), new.get(key, [])):

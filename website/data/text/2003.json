@@ -3202,6 +3202,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -9632,6 +9633,7 @@
           "drop": 1.157,
           "r": false,
           "why": [
+            "small script",
             "unsure"
           ],
           "box": [
@@ -9670,6 +9672,7 @@
             "drop": 1.23,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9739,6 +9742,7 @@
             "drop": 1.223,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9808,6 +9812,7 @@
             "drop": 1.23,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9877,6 +9882,7 @@
             "drop": 1.19,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9965,6 +9971,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -12247,6 +12254,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -12271,6 +12279,7 @@
             "why": [
               "drawing over the line",
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -12312,6 +12321,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "symbol",
               "unsure"
             ],

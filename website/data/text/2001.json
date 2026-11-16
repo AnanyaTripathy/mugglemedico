@@ -2406,6 +2406,7 @@
             "drop": 1.162,
             "r": false,
             "why": [
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -2428,6 +2429,7 @@
             "drop": 1.162,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -2449,6 +2451,7 @@
             "drop": 1.801,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -2470,6 +2473,7 @@
             "drop": 1.801,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [

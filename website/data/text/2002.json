@@ -5231,6 +5231,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -5254,6 +5255,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -10491,6 +10493,7 @@
           "why": [
             "drawing over the line",
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -10599,6 +10602,7 @@
           "r": false,
           "why": [
             "drawing over the line",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -11029,6 +11033,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "unsure"
           ],
           "box": [

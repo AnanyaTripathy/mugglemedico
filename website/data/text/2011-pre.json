@@ -144,6 +144,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -178,8 +179,10 @@
         {
           "t": "text",
           "v": "HBr, dark",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             1,
             141.22,
@@ -197,6 +200,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "unsure"
           ],
           "box": [
@@ -659,6 +663,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -1681,6 +1686,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -2034,6 +2040,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],

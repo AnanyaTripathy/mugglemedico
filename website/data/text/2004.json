@@ -5368,6 +5368,7 @@
           "r": false,
           "why": [
             "drawing over the line",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -5405,6 +5406,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],

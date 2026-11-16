@@ -289,8 +289,10 @@
           {
             "t": "text",
             "v": "In an adiabatic process PVγ = constant",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               0,
               104.32,
@@ -316,7 +318,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "4": {
       "status": "text",
@@ -339,8 +341,10 @@
         {
           "t": "text",
           "v": "frequency v0) is proportional to:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             0,
             87.82,
@@ -356,8 +360,10 @@
           {
             "t": "text",
             "v": "Threshold frequency (v0)",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               0,
               104.32,
@@ -401,8 +407,10 @@
           {
             "t": "text",
             "v": "v - v0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               0,
               104.32,
@@ -413,7 +421,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "5": {
       "status": "inline",
@@ -468,8 +476,10 @@
           {
             "t": "text",
             "v": "(3π2a)/T",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               0,
               104.32,
@@ -562,8 +572,10 @@
           {
             "t": "text",
             "v": "ε 2 - i2 r2 - ε 1 - i1 r1 = 0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               1,
               104.32,
@@ -577,8 +589,10 @@
           {
             "t": "text",
             "v": "- ε 2 - (i1 + i2) R + i2 r2 = 0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               1,
               104.32,
@@ -592,8 +606,10 @@
           {
             "t": "text",
             "v": "ε 1 - (i1 + i2) R + i1 r1 = 0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               1,
               104.32,
@@ -607,8 +623,10 @@
           {
             "t": "text",
             "v": "ε 1 - (i1 + i2) R - i1 r1 = 0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               1,
               104.32,
@@ -619,7 +637,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "7": {
       "status": "inline",
@@ -629,8 +647,10 @@
         {
           "t": "text",
           "v": "A body, under the action of a force = 6 î - 8 ĵ + 10 , acquires an acceleration of 1 m/s2.",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             1,
             86.3,
@@ -950,6 +970,7 @@
             "drop": 0.28,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -985,8 +1006,10 @@
         {
           "t": "text",
           "v": "temperatures T 1 and T 2 (T 1 > T 2). The rate of heat transfer, (dQ/dt) through the rod in a",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             2,
             87.83,
@@ -1015,8 +1038,10 @@
           {
             "t": "text",
             "v": "dQ/dt = (k(T 1 - T 2))/LA",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               2,
               104.32,
@@ -1030,8 +1055,10 @@
           {
             "t": "text",
             "v": "dQ/dt = kLA(T 1 - T 2)",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               2,
               104.32,
@@ -1045,8 +1072,10 @@
           {
             "t": "text",
             "v": "dQ/dt = (kA(T 1 - T 2))/L",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               2,
               104.32,
@@ -1060,8 +1089,10 @@
           {
             "t": "text",
             "v": "dQ/dt = (kL(T 1 - T 2))/A",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               2,
               104.32,
@@ -1072,7 +1103,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "11": {
       "status": "text",
@@ -1179,8 +1210,10 @@
         {
           "t": "text",
           "v": "If the dimensions of a physical quantity are given by M a Lb T c, then the physical quantity",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             2,
             85.55,
@@ -1266,7 +1299,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "13": {
       "status": "image",
@@ -1312,6 +1345,7 @@
             "v": "4 ms−2 upwards.",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -1329,6 +1363,7 @@
             "v": "4 ms−2 downwards.",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -1346,6 +1381,7 @@
             "v": "14 ms−2 upwards.",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -1363,6 +1399,7 @@
             "v": "30 ms−2 downwards.",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -1428,8 +1465,10 @@
           {
             "t": "text",
             "v": "(2/3) Ml2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               3,
               104.32,
@@ -1443,8 +1482,10 @@
           {
             "t": "text",
             "v": "(13/3) Ml2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               3,
               104.32,
@@ -1458,8 +1499,10 @@
           {
             "t": "text",
             "v": "(1/3) Ml2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               3,
               104.32,
@@ -1473,8 +1516,10 @@
           {
             "t": "text",
             "v": "(4/3) Ml2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               3,
               104.32,
@@ -1485,7 +1530,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "16": {
       "status": "image",
@@ -1758,8 +1803,10 @@
         {
           "t": "text",
           "v": "twice the shaded area SAB. If t1 is the time for the planet of move from C to D and t2 is the",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             3,
             87.82,
@@ -1788,8 +1835,10 @@
           {
             "t": "text",
             "v": "t1 = 4t2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               4,
               104.32,
@@ -1803,8 +1852,10 @@
           {
             "t": "text",
             "v": "t1 = 2t2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               4,
               104.32,
@@ -1818,8 +1869,10 @@
           {
             "t": "text",
             "v": "t1 = t2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               4,
               104.32,
@@ -1833,8 +1886,10 @@
           {
             "t": "text",
             "v": "t1 > t2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               4,
               104.32,
@@ -1845,7 +1900,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "20": {
       "status": "image",
@@ -2329,8 +2384,10 @@
         {
           "t": "text",
           "v": "densities σ, -σ and σ respectively. If V A, VB and VC denote the potentials of the three",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             5,
             87.82,
@@ -2359,8 +2416,10 @@
           {
             "t": "text",
             "v": "VC = VB ≠ VA",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               5,
               104.32,
@@ -2374,8 +2433,10 @@
           {
             "t": "text",
             "v": "VC ≠ VB ≠ VA",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               5,
               104.32,
@@ -2395,6 +2456,7 @@
             "drop": 0.28,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -2410,8 +2472,10 @@
           {
             "t": "text",
             "v": "VC = VA ≠ VB",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               5,
               104.32,
@@ -2475,8 +2539,10 @@
           {
             "t": "text",
             "v": "mv2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2490,8 +2556,10 @@
           {
             "t": "text",
             "v": "(1/2)mv2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2505,8 +2573,10 @@
           {
             "t": "text",
             "v": "(1/2)m 2v2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2520,8 +2590,10 @@
           {
             "t": "text",
             "v": "(1/2)mv3",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2532,7 +2604,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "28": {
       "status": "text",
@@ -2542,8 +2614,10 @@
         {
           "t": "text",
           "v": "A bar magnet having a magnetic moment of 2 × 104 JT -1 is free to rotate in a horizontal",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             6,
             85.55,
@@ -2555,8 +2629,10 @@
         {
           "t": "text",
           "v": "plane. A horizontal magnetic field B = 6 × 10-4 T exists in the space. The work done in",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             6,
             87.83,
@@ -2655,7 +2731,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "29": {
       "status": "text",
@@ -2665,8 +2741,10 @@
         {
           "t": "text",
           "v": "In a Rutherford scattering experiment when a projectile of charge z1 and mass M 1",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             6,
             85.55,
@@ -2678,8 +2756,10 @@
         {
           "t": "text",
           "v": "approaches a target nucleus of charge z2 and mass M 2, the distance of closest approach",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             6,
             87.83,
@@ -2691,8 +2771,10 @@
         {
           "t": "text",
           "v": "is r0. The energy of the projectile is:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             6,
             87.83,
@@ -2708,8 +2790,10 @@
           {
             "t": "text",
             "v": "directly proportional to z1 z2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2723,8 +2807,10 @@
           {
             "t": "text",
             "v": "inversely proportional to z1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2738,8 +2824,10 @@
           {
             "t": "text",
             "v": "directly proportional to mass M 1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2753,8 +2841,10 @@
           {
             "t": "text",
             "v": "directly proportional to M 1 × M 2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2765,7 +2855,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "30": {
       "status": "text",
@@ -2818,8 +2908,10 @@
           {
             "t": "text",
             "v": "3 × 1016",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2833,8 +2925,10 @@
           {
             "t": "text",
             "v": "9 × 1015",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2848,8 +2942,10 @@
           {
             "t": "text",
             "v": "3 × 1019",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2863,8 +2959,10 @@
           {
             "t": "text",
             "v": "9 × 1017",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               6,
               104.32,
@@ -2875,7 +2973,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "31": {
       "status": "text",
@@ -3021,8 +3119,10 @@
         {
           "t": "text",
           "v": "Where k, k0, k1 and a are all positive.",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             7,
             87.83,
@@ -3083,8 +3183,10 @@
           {
             "t": "text",
             "v": "acceleration = - k0x + k1x2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               7,
               104.32,
@@ -3095,7 +3197,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "33": {
       "status": "text",
@@ -3312,8 +3414,10 @@
         {
           "t": "text",
           "v": "A bus is moving with a speed of 10 ms-1 on a straight road. A scooterist wishes to overtake",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             7,
             85.55,
@@ -3355,8 +3459,10 @@
           {
             "t": "text",
             "v": "40 ms-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               7,
               104.32,
@@ -3370,8 +3476,10 @@
           {
             "t": "text",
             "v": "25 ms-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               7,
               104.32,
@@ -3385,8 +3493,10 @@
           {
             "t": "text",
             "v": "10 ms-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               7,
               104.32,
@@ -3400,8 +3510,10 @@
           {
             "t": "text",
             "v": "20 ms-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               7,
               104.32,
@@ -3412,7 +3524,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "36": {
       "status": "text",
@@ -3726,8 +3838,10 @@
         {
           "t": "text",
           "v": "These two are, 1 kg first part moving with a velocity of 12 ms-1 and 2 kg second part",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             8,
             87.83,
@@ -3739,8 +3853,10 @@
         {
           "t": "text",
           "v": "moving with a velocity of 8 ms-1. If the third part flies off with a velocity of 4 ms-1, its mass",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             8,
             87.83,
@@ -3826,7 +3942,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "40": {
       "status": "text",
@@ -3849,8 +3965,10 @@
         {
           "t": "text",
           "v": "covered in first 10 seconds is S1 and that covered in the first 20 seconds is S2, then:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             8,
             87.82,
@@ -3866,8 +3984,10 @@
           {
             "t": "text",
             "v": "S2 = 3S1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               8,
               104.32,
@@ -3881,8 +4001,10 @@
           {
             "t": "text",
             "v": "S2 = 4S1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               8,
               104.32,
@@ -3896,8 +4018,10 @@
           {
             "t": "text",
             "v": "S2 = S1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               8,
               104.32,
@@ -3911,8 +4035,10 @@
           {
             "t": "text",
             "v": "S2 = 2S1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               8,
               104.32,
@@ -3923,7 +4049,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "41": {
       "status": "text",
@@ -3946,8 +4072,10 @@
         {
           "t": "text",
           "v": "after attaining a height of 18 m. How much energy is lost due to air friction? (g = 10 m/s2)",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             8,
             87.82,
@@ -4020,7 +4148,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "42": {
       "status": "text",
@@ -4176,8 +4304,10 @@
         {
           "t": "text",
           "v": "(2î + 3ĵ) × 106 ms-1, is:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             8,
             87.82,
@@ -4370,8 +4500,10 @@
         {
           "t": "text",
           "v": "The electric potential at a point (x, y, z) is given by V = - x2y - xz3 + 4",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             9,
             85.55,
@@ -4400,8 +4532,10 @@
           {
             "t": "text",
             "v": "= î 2xy + ĵ (x2 + y2) + (3xz - y2)",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               115.6,
@@ -4415,8 +4549,10 @@
           {
             "t": "text",
             "v": "= î z3 + ĵ xyz + z2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               115.6,
@@ -4430,8 +4566,10 @@
           {
             "t": "text",
             "v": "= î (2xy - z3) + ĵ xu2 + 3z2 x",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               115.6,
@@ -4445,8 +4583,10 @@
           {
             "t": "text",
             "v": "= î (2xy + z3) + ĵ x2 + 3xz2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               115.6,
@@ -4457,7 +4597,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "46": {
       "status": "text",
@@ -4467,8 +4607,10 @@
         {
           "t": "text",
           "v": "The mean free path of electrons in a metal is 4 × 10-8 m. The electric field which can given",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             9,
             85.55,
@@ -4497,8 +4639,10 @@
           {
             "t": "text",
             "v": "5 × 10-11",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               104.32,
@@ -4512,8 +4656,10 @@
           {
             "t": "text",
             "v": "8 × 10-11",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               104.32,
@@ -4527,8 +4673,10 @@
           {
             "t": "text",
             "v": "5 × 107",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               104.32,
@@ -4542,8 +4690,10 @@
           {
             "t": "text",
             "v": "8 × 107",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               9,
               104.32,
@@ -4554,7 +4704,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "47": {
       "status": "text",
@@ -4771,8 +4921,10 @@
         {
           "t": "text",
           "v": "The electric field part of an electromagnetic wave in a medium is represented by Ex = 0;",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             10,
             85.55,
@@ -4784,8 +4936,10 @@
         {
           "t": "text",
           "v": "Ez = 0. The wave is:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             10,
             87.83,
@@ -4801,8 +4955,10 @@
           {
             "t": "text",
             "v": "moving along x direction with frequency 106 Hz and wave length 100 m.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               10,
               104.32,
@@ -4816,8 +4972,10 @@
           {
             "t": "text",
             "v": "moving along x direction with frequency 106 Hz and wave length 200 m.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               10,
               104.32,
@@ -4831,8 +4989,10 @@
           {
             "t": "text",
             "v": "moving along - x direction with frequency 106 Hz and wave length 200 m.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               10,
               104.32,
@@ -4846,8 +5006,10 @@
           {
             "t": "text",
             "v": "moving along y direction with frequency 2π × 106 Hz and wave length 200 m.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               10,
               104.32,
@@ -4858,7 +5020,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "50": {
       "status": "text",
@@ -7784,8 +7946,10 @@
           {
             "t": "text",
             "v": "carrier ions like Na+.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               16,
               105.82,
@@ -7854,7 +8018,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "87": {
       "status": "text",
@@ -8152,8 +8316,10 @@
           {
             "t": "text",
             "v": "ATP, NADPH and O2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               17,
               104.32,
@@ -8194,7 +8360,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "92": {
       "status": "text",
@@ -10733,8 +10899,10 @@
           {
             "t": "text",
             "v": "Control of CO2 emission",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               21,
               104.32,
@@ -10760,7 +10928,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "121": {
       "status": "text",
@@ -13178,8 +13346,10 @@
           {
             "t": "text",
             "v": "One pair of ovaries attached at intersegmental septum of 14th and 15th segments.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13193,8 +13363,10 @@
           {
             "t": "text",
             "v": "Two pairs of testes in 10th and 11th segments.",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13220,7 +13392,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "150": {
       "status": "text",
@@ -13340,8 +13512,10 @@
         {
           "t": "text",
           "v": "The state of hybridization of C2, C3, C5 and C6 of the hydrocarbon,",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             26,
             88.58,
@@ -13370,8 +13544,10 @@
           {
             "t": "text",
             "v": "sp3, sp2, sp2 and sp",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13385,8 +13561,10 @@
           {
             "t": "text",
             "v": "sp, sp2, sp2 and sp3",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13400,8 +13578,10 @@
           {
             "t": "text",
             "v": "sp, sp2, sp3 and sp2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13415,8 +13595,10 @@
           {
             "t": "text",
             "v": "sp, sp3, sp2 and sp3",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               26,
               104.32,
@@ -13427,7 +13609,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "152": {
       "status": "text",
@@ -13437,8 +13619,10 @@
         {
           "t": "text",
           "v": "Oxidation numbers of P in PO43-, of S in SO42- and that of Cr in Cr2O72-, are respectively :",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             26,
             88.58,
@@ -13511,7 +13695,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "153": {
       "status": "text",
@@ -13663,8 +13847,10 @@
           {
             "t": "text",
             "v": "RX + H2 → RH + HX",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               27,
               104.32,
@@ -13705,7 +13891,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "155": {
       "status": "text",
@@ -13829,8 +14015,10 @@
           {
             "t": "text",
             "v": "3d54s1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               27,
               104.32,
@@ -13844,8 +14032,10 @@
           {
             "t": "text",
             "v": "3d54s2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               27,
               104.32,
@@ -13859,8 +14049,10 @@
           {
             "t": "text",
             "v": "3d24s2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               27,
               104.32,
@@ -13874,8 +14066,10 @@
           {
             "t": "text",
             "v": "3d34s2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               27,
               104.32,
@@ -13886,7 +14080,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "157": {
       "status": "text",
@@ -13995,6 +14189,7 @@
           "v": "(i) Cu2+ + 2e− → Cu, E° = 0.337 V",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -14010,6 +14205,7 @@
           "v": "(ii) Cu2+ + e− → Cu+, E° = 0.153 V",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -14025,6 +14221,7 @@
           "v": "Electrode potential, E° for the reaction, Cu+ + e− → Cu, will be:",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -14111,6 +14308,7 @@
           "v": "For the reaction N2 + 3H2 → 2NH3, if (d[NH3])/dt = 2 x 10-4 mol L-1 s-1, the value of (-",
           "r": false,
           "why": [
+            "small script",
             "split"
           ],
           "box": [
@@ -14126,6 +14324,7 @@
           "v": "d[H2])/dt would be :",
           "r": false,
           "why": [
+            "small script",
             "split"
           ],
           "box": [
@@ -14143,8 +14342,10 @@
           {
             "t": "text",
             "v": "4 × 10-4 mol L-1 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14158,8 +14359,10 @@
           {
             "t": "text",
             "v": "6 × 10-4 mol L-1 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14173,8 +14376,10 @@
           {
             "t": "text",
             "v": "1 × 10-4 mol L-1 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14188,8 +14393,10 @@
           {
             "t": "text",
             "v": "3 × 10-4 mol L-1 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14240,8 +14447,10 @@
           {
             "t": "text",
             "v": "CH3CH2 - O - CH2 - CH3",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14255,8 +14464,10 @@
           {
             "t": "text",
             "v": "CH3 - CH2 - O - SO3H",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14270,8 +14481,10 @@
           {
             "t": "text",
             "v": "CH3CH2OH",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14285,8 +14498,10 @@
           {
             "t": "text",
             "v": "CH2 = CH2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14297,7 +14512,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "161": {
       "status": "text",
@@ -14307,8 +14522,10 @@
         {
           "t": "text",
           "v": "The energy absorbed by each molecule (A2) of a substance is 4.4 × 10-19 J and bond",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             28,
             88.58,
@@ -14320,8 +14537,10 @@
         {
           "t": "text",
           "v": "energy per molecule is 4.0 × 10-19 J. The kinetic energy of the molecule per atom will be:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             28,
             91.58,
@@ -14337,8 +14556,10 @@
           {
             "t": "text",
             "v": "2.2 × 10-19 J",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14352,8 +14573,10 @@
           {
             "t": "text",
             "v": "2.0 × 10-19 J",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14367,8 +14590,10 @@
           {
             "t": "text",
             "v": "4.0 × 10-20 J",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14382,8 +14607,10 @@
           {
             "t": "text",
             "v": "2.0 × 10-20 J",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14394,7 +14621,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "162": {
       "status": "text",
@@ -14434,8 +14661,10 @@
           {
             "t": "text",
             "v": "Ne [3s23p2]",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14449,8 +14678,10 @@
           {
             "t": "text",
             "v": "Ar [3d104s24p3]",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14464,8 +14695,10 @@
           {
             "t": "text",
             "v": "Ne [3s23p1]",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14479,8 +14712,10 @@
           {
             "t": "text",
             "v": "Ne [3s23p3]",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               28,
               104.32,
@@ -14491,7 +14726,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "163": {
       "status": "image",
@@ -14522,8 +14757,10 @@
         {
           "t": "text",
           "v": "liquid CH3OH to a gas?",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             29,
             91.57,
@@ -14596,7 +14833,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "166": {
       "status": "text",
@@ -14638,8 +14875,10 @@
           {
             "t": "text",
             "v": "SiO2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               29,
               104.32,
@@ -14668,8 +14907,10 @@
           {
             "t": "text",
             "v": "B2O3",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               29,
               104.32,
@@ -14680,7 +14921,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "167": {
       "status": "text",
@@ -14834,8 +15075,10 @@
           {
             "t": "text",
             "v": "2 n2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               29,
               104.32,
@@ -14861,7 +15104,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "169": {
       "status": "text",
@@ -14901,8 +15144,10 @@
           {
             "t": "text",
             "v": "0.5 × 10-2 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               29,
               104.32,
@@ -14916,8 +15161,10 @@
           {
             "t": "text",
             "v": "0.5 × 10-3 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -14931,8 +15178,10 @@
           {
             "t": "text",
             "v": "5.0 × 10-2 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -14946,8 +15195,10 @@
           {
             "t": "text",
             "v": "5.0 × 10-3 s-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -14958,7 +15209,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "170": {
       "status": "text",
@@ -15052,8 +15303,10 @@
         {
           "t": "text",
           "v": "Al2O3 is reduced by electrolysis at low potentials and high currents. If 4.0 × 104 amperes",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             30,
             88.58,
@@ -15065,8 +15318,10 @@
         {
           "t": "text",
           "v": "of current is passed through molten Al2O3 for 6 hours, what mass of aluminium is",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             30,
             91.58,
@@ -15078,8 +15333,10 @@
         {
           "t": "text",
           "v": "produced? (Assume 100% current efficiency. At. mass of Al = 27 g mol-1 )",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             30,
             91.58,
@@ -15095,8 +15352,10 @@
           {
             "t": "text",
             "v": "8.1 × 104 g",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15110,8 +15369,10 @@
           {
             "t": "text",
             "v": "2.4 × 105 g",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15125,8 +15386,10 @@
           {
             "t": "text",
             "v": "1.3 × 104 g",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15140,8 +15403,10 @@
           {
             "t": "text",
             "v": "9.0 × 103 g",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15152,7 +15417,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "172": {
       "status": "text",
@@ -15162,8 +15427,10 @@
         {
           "t": "text",
           "v": "Benzene reacts with CH3Cl in the presence of anhydrous AlCl3 to form:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             30,
             88.58,
@@ -15236,7 +15503,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "173": {
       "status": "text",
@@ -15332,6 +15599,7 @@
           "v": "The dissociation constants for acetic acid and HCN at 25°C are 1.5 × 10−5 and 4.5 ×",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -15347,6 +15615,7 @@
           "v": "10−10 respectively. The equilibrium constant for the equilibrium",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -15362,6 +15631,7 @@
           "v": "CN− + CH3COOH HCN + CH3COO− would be:",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -15381,6 +15651,7 @@
             "v": "3.0 × 10−5",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -15398,6 +15669,7 @@
             "v": "3.0 × 10−4",
             "r": false,
             "why": [
+              "small script",
               "symbol"
             ],
             "box": [
@@ -15413,8 +15685,10 @@
           {
             "t": "text",
             "v": "3.0 × 104",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15428,8 +15702,10 @@
           {
             "t": "text",
             "v": "3.0 × 105",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               30,
               104.32,
@@ -15454,8 +15730,10 @@
         {
           "t": "text",
           "v": "The values of ΔH and ΔS for the reaction, C(graphite) + CO2 (g) → 2CO(g) are 170 kJ and",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             31,
             88.58,
@@ -15469,6 +15747,7 @@
           "v": "170 JK−1, respectively. This reaction will be spontaneous at",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -15595,8 +15874,10 @@
           {
             "t": "text",
             "v": "N22- < N2- < N2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15610,8 +15891,10 @@
           {
             "t": "text",
             "v": "N2 < N22- < N2-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15625,8 +15908,10 @@
           {
             "t": "text",
             "v": "N2- < N22- < N2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15640,8 +15925,10 @@
           {
             "t": "text",
             "v": "N2- < N2 < N22-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15652,7 +15939,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "181": {
       "status": "text",
@@ -15662,8 +15949,10 @@
         {
           "t": "text",
           "v": "Out of TiF 62-, COF 63-, Cu2 Cl2 and NiCl42- (Z of Ti = 22, CO = 27, Cu = 29, Ni = 28) the",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             32,
             88.57,
@@ -15692,8 +15981,10 @@
           {
             "t": "text",
             "v": "Cu2Cl2 and NiCl42-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15707,8 +15998,10 @@
           {
             "t": "text",
             "v": "TiF 62- and Cu2Cl2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15722,8 +16015,10 @@
           {
             "t": "text",
             "v": "COF 63- and NiCl42-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15737,8 +16032,10 @@
           {
             "t": "text",
             "v": "TiF 62- and COF 63-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15749,7 +16046,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "182": {
       "status": "text",
@@ -15776,8 +16073,10 @@
           {
             "t": "text",
             "v": "(CH3)2O",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15791,8 +16090,10 @@
           {
             "t": "text",
             "v": "(CH3)3P",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15806,8 +16107,10 @@
           {
             "t": "text",
             "v": "(CH3)3N",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15821,8 +16124,10 @@
           {
             "t": "text",
             "v": "(CH3)3B",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               32,
               104.32,
@@ -15833,7 +16138,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "183": {
       "status": "inline",
@@ -15849,6 +16154,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "unsure"
           ],
           "box": [
@@ -16034,8 +16340,10 @@
           {
             "t": "text",
             "v": "[CO(NH3)3Cl3]0",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16049,8 +16357,10 @@
           {
             "t": "text",
             "v": "[CO (en) Cl2 (NH3)2]+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16064,8 +16374,10 @@
           {
             "t": "text",
             "v": "[CO (en)3]3+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16079,8 +16391,10 @@
           {
             "t": "text",
             "v": "[CO (en)2Cl2]+ (en = ethylenediamine)",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16091,7 +16405,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "186": {
       "status": "text",
@@ -16185,8 +16499,10 @@
         {
           "t": "text",
           "v": "The ionization constant of ammonium hydroxide is 1.77 × 10-5 at 298 K. Hydrolysis",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             33,
             88.58,
@@ -16215,8 +16531,10 @@
           {
             "t": "text",
             "v": "6.50 × 10-12",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16230,8 +16548,10 @@
           {
             "t": "text",
             "v": "5.65 × 10-13",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16245,8 +16565,10 @@
           {
             "t": "text",
             "v": "5.65 × 10-12",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16260,8 +16582,10 @@
           {
             "t": "text",
             "v": "5.65 × 10-10",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16272,7 +16596,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "188": {
       "status": "text",
@@ -16392,8 +16716,10 @@
         {
           "t": "text",
           "v": "The equivalent conductance of M/32 solution of a weak monobasic acid is 8.0 mhos cm 2",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             33,
             88.58,
@@ -16405,8 +16731,10 @@
         {
           "t": "text",
           "v": "and at infinite dilution is 400 mhos cm 2. The dissociation constant of this acid is :",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             33,
             91.58,
@@ -16422,8 +16750,10 @@
           {
             "t": "text",
             "v": "1.25 × 10-6",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16437,8 +16767,10 @@
           {
             "t": "text",
             "v": "6.25 × 10-4",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16452,8 +16784,10 @@
           {
             "t": "text",
             "v": "1.25 × 10-4",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               33,
               104.32,
@@ -16467,8 +16801,10 @@
           {
             "t": "text",
             "v": "1.25 × 10-5",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16479,7 +16815,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "190": {
       "status": "text",
@@ -16506,8 +16842,10 @@
           {
             "t": "text",
             "v": "hydrolysis of CH3 SiCl3 followed by condensation polymerisation",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16521,8 +16859,10 @@
           {
             "t": "text",
             "v": "hydrolysis of (CH3)4 Si by addition polymerisation",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16536,8 +16876,10 @@
           {
             "t": "text",
             "v": "hydrolysis of (CH3)2 SiCl2 followed by condensation polymerisation",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16551,8 +16893,10 @@
           {
             "t": "text",
             "v": "hydrolysis of (CH3)3 SiCl followed by condensation polymerisation",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16563,7 +16907,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "191": {
       "status": "text",
@@ -16588,6 +16932,7 @@
           "v": "H − H bond energy: 431.37 kJ mol-1",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -16601,8 +16946,10 @@
         {
           "t": "text",
           "v": "C = C bond energy: 606.10 kJ mol-1",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             34,
             91.58,
@@ -16616,6 +16963,7 @@
           "v": "C − C bond energy: 336.49 kJ mol-1",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -16631,6 +16979,7 @@
           "v": "C − H bond energy: 410.50 kJ mol-1",
           "r": false,
           "why": [
+            "small script",
             "symbol"
           ],
           "box": [
@@ -16674,8 +17023,10 @@
           {
             "t": "text",
             "v": "-243.6 kJ mol-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16689,8 +17040,10 @@
           {
             "t": "text",
             "v": "-120.0 kJ mol-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16704,8 +17057,10 @@
           {
             "t": "text",
             "v": "-553.0 kJ mol-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16719,8 +17074,10 @@
           {
             "t": "text",
             "v": "-1523.6 kJ mol-1",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16855,8 +17212,10 @@
           {
             "t": "text",
             "v": "Br2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16870,8 +17229,10 @@
           {
             "t": "text",
             "v": "I2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16885,8 +17246,10 @@
           {
             "t": "text",
             "v": "Cl2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16900,8 +17263,10 @@
           {
             "t": "text",
             "v": "F 2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16912,7 +17277,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "194": {
       "status": "text",
@@ -16922,8 +17287,10 @@
         {
           "t": "text",
           "v": "In which of the following molecules / ions BF 3, NO2-, NH2- and H2O, the central atom is",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             34,
             88.58,
@@ -16935,8 +17302,10 @@
         {
           "t": "text",
           "v": "sp2 hybridized?",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             34,
             91.57,
@@ -16952,8 +17321,10 @@
           {
             "t": "text",
             "v": "NH2- and H2O",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               34,
               104.32,
@@ -16967,8 +17338,10 @@
           {
             "t": "text",
             "v": "NO2- and H2O",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -16982,8 +17355,10 @@
           {
             "t": "text",
             "v": "BF 3 and NO2-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -16997,8 +17372,10 @@
           {
             "t": "text",
             "v": "NO2- and NH2-",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -17009,7 +17386,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "195": {
       "status": "text",
@@ -17019,8 +17396,10 @@
         {
           "t": "text",
           "v": "Nitrobenzene can be prepared from benzene by using a mixture of conc. HNO3 and conc.",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             35,
             88.58,
@@ -17032,8 +17411,10 @@
         {
           "t": "text",
           "v": "H2SO4 in the mixture, nitric acid acts as a/an:",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             35,
             91.57,
@@ -17106,7 +17487,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "196": {
       "status": "text",
@@ -17133,8 +17514,10 @@
           {
             "t": "text",
             "v": "[Ti (en)2 (NH3)2]4+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -17148,8 +17531,10 @@
           {
             "t": "text",
             "v": "[Cr (NH3)6]3+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -17163,8 +17548,10 @@
           {
             "t": "text",
             "v": "[Zn (NH3)6]2+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -17178,8 +17565,10 @@
           {
             "t": "text",
             "v": "[Sc (H2O)3 (NH3)3]3+",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               35,
               104.32,
@@ -17190,7 +17579,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "197": {
       "status": "text",
@@ -17200,8 +17589,10 @@
         {
           "t": "text",
           "v": "What is the [OH -] in the final solution prepared by mixing 20.0 mL of 0.050 M HCl with",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             35,
             87.82,
@@ -17213,8 +17604,10 @@
         {
           "t": "text",
           "v": "30.0 mL of 0.10 M Ba(OH)2?",
-          "r": true,
-          "why": [],
+          "r": false,
+          "why": [
+            "small script"
+          ],
           "box": [
             35,
             91.58,
@@ -17287,7 +17680,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "198": {
       "status": "image",
@@ -17370,8 +17763,10 @@
           {
             "t": "text",
             "v": "rate = k [A] [B]2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               36,
               104.32,
@@ -17385,8 +17780,10 @@
           {
             "t": "text",
             "v": "rate = k [A]2 [B]2",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               36,
               104.32,
@@ -17415,8 +17812,10 @@
           {
             "t": "text",
             "v": "rate = k [A]2 [B]",
-            "r": true,
-            "why": [],
+            "r": false,
+            "why": [
+              "small script"
+            ],
             "box": [
               36,
               104.32,
@@ -17427,7 +17826,7 @@
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": false
     },
     "200": {
       "status": "text",

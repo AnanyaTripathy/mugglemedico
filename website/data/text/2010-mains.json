@@ -59,6 +59,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -125,6 +126,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -1109,8 +1111,88 @@
       "reviewed": true
     },
     "10": {
-      "status": "image",
-      "why": "options not found"
+      "status": "text",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "For transistor action",
+          "r": true,
+          "why": [],
+          "box": [
+            4,
+            85.56,
+            476.66,
+            174.15,
+            490.32
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "Base, emitter and collector regions should have similar size and doping concentrations.",
+            "r": true,
+            "why": [],
+            "box": [
+              4,
+              99.96,
+              490.67,
+              479.29,
+              504.34
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "The base region must be very thin and lightly doped.",
+            "r": true,
+            "why": [],
+            "box": [
+              4,
+              100.08,
+              504.57,
+              330.07,
+              518.23
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "The emitter-base junction is forward biased and base-collector junction is reverse biased",
+            "r": true,
+            "why": [],
+            "box": [
+              4,
+              99.72,
+              518.59,
+              481.58,
+              532.25
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Both the emitter-base junction as well as the base-collector junction are forward biased",
+            "r": true,
+            "why": [],
+            "box": [
+              4,
+              99.96,
+              532.6,
+              477.02,
+              546.27
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
     },
     "11": {
       "status": "inline",
@@ -1159,6 +1241,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -1180,6 +1263,7 @@
             "drop": 1.415,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -1201,6 +1285,7 @@
             "drop": 1.415,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -2320,6 +2405,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -2386,6 +2472,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -3645,6 +3732,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -3682,6 +3770,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -3702,6 +3791,7 @@
             "drop": 0.28,
             "r": false,
             "why": [
+              "small script",
               "unsure",
               "wide gap"
             ],
@@ -3725,6 +3815,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -3744,6 +3835,7 @@
             "drop": 0.418,
             "r": false,
             "why": [
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -3767,6 +3859,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -3790,6 +3883,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -4325,6 +4419,7 @@
             "drop": 0.372,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -4369,6 +4464,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -4391,6 +4487,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -6649,6 +6746,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [

@@ -565,6 +565,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -585,6 +586,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -605,6 +607,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -5509,8 +5512,129 @@
       "reviewed": true
     },
     "67": {
-      "status": "image",
-      "why": "options not found"
+      "status": "text",
+      "tables": 0,
+      "size": 10.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Consider the following statements (A)-(D) each with one or two blanks.",
+          "r": true,
+          "why": [],
+          "box": [
+            17,
+            85.56,
+            47.53,
+            393.65,
+            61.2
+          ]
+        },
+        {
+          "t": "text",
+          "v": "(A) Bears go into __",
+          "r": false,
+          "why": [
+            "split"
+          ],
+          "box": [
+            17,
+            85.56,
+            59.51,
+            174.95,
+            73.18
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "__ during winter to __",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              186.08,
+              59.51,
+              285.18,
+              73.18
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "__ cold weather",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              296.32,
+              59.51,
+              367.8,
+              73.18
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "__ human population",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              353.41,
+              71.49,
+              447.63,
+              85.16
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "___",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              330.5,
+              83.47,
+              348.67,
+              97.14
+            ]
+          },
+          {
+            "t": "text",
+            "v": "(D) An area with high levels of species richness is known as __(5)___",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              85.56,
+              95.45,
+              391.25,
+              109.12
+            ]
+          },
+          {
+            "t": "text",
+            "v": "Which one of the following options give the correct fill ups the respective blank numbers from",
+            "r": true,
+            "why": [],
+            "box": [
+              17,
+              85.56,
+              107.43,
+              494.29,
+              121.1
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
     },
     "68": {
       "status": "inline",
@@ -9164,6 +9288,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9186,6 +9311,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [

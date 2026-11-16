@@ -10975,8 +10975,116 @@
       "reviewed": false
     },
     "112": {
-      "status": "image",
-      "why": "options not found"
+      "status": "inline",
+      "tables": 0,
+      "size": 12.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Consider the following reactions:",
+          "r": true,
+          "why": [],
+          "box": [
+            27,
+            122.56,
+            205.1,
+            284.35,
+            218.06
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q112-o1.webp",
+            "w": 1419,
+            "h": 101,
+            "em": 2.775,
+            "drop": 1.792,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              27,
+              116.28,
+              240.1,
+              589.0,
+              273.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q112-o2.webp",
+            "w": 1417,
+            "h": 313,
+            "em": 8.657,
+            "drop": 4.323,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              27,
+              116.99,
+              230.6,
+              589.0,
+              334.48
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q112-o3.webp",
+            "w": 1419,
+            "h": 100,
+            "em": 2.767,
+            "drop": 1.783,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              27,
+              116.28,
+              291.1,
+              589.0,
+              324.3
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q112-o4.webp",
+            "w": 1417,
+            "h": 430,
+            "em": 11.942,
+            "drop": 10.958,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              27,
+              116.99,
+              321.7,
+              589.0,
+              465.0
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
     },
     "113": {
       "status": "figure",
@@ -13138,114 +13246,8 @@
       "reviewed": false
     },
     "134": {
-      "status": "figure",
-      "tables": 0,
-      "size": 12.0,
-      "stem": [],
-      "figure": {
-        "src": "/papers/2007/parts/q134-fig.webp",
-        "w": 1320,
-        "h": 103,
-        "r": false,
-        "box": [
-          34,
-          88.0,
-          186.03,
-          527.72,
-          220.16
-        ]
-      },
-      "options": [
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q134-o1.webp",
-            "w": 1419,
-            "h": 62,
-            "em": 1.717,
-            "drop": 0.733,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              34,
-              116.28,
-              238.4,
-              589.0,
-              259.0
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q134-o2.webp",
-            "w": 1417,
-            "h": 223,
-            "em": 6.157,
-            "drop": 3.073,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              34,
-              116.99,
-              231.2,
-              589.0,
-              305.08
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q134-o3.webp",
-            "w": 1419,
-            "h": 62,
-            "em": 1.708,
-            "drop": 0.725,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              34,
-              116.28,
-              274.4,
-              589.0,
-              294.9
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q134-o4.webp",
-            "w": 1417,
-            "h": 87,
-            "em": 2.392,
-            "drop": 1.408,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              34,
-              116.99,
-              292.3,
-              589.0,
-              321.0
-            ]
-          }
-        ]
-      ],
-      "reviewed": false
+      "status": "image",
+      "why": "empty stem"
     },
     "135": {
       "status": "inline",
@@ -13554,8 +13556,116 @@
       "reviewed": true
     },
     "138": {
-      "status": "image",
-      "why": "options not found"
+      "status": "inline",
+      "tables": 0,
+      "size": 12.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Consider the following compounds",
+          "r": true,
+          "why": [],
+          "box": [
+            35,
+            122.56,
+            239.6,
+            292.99,
+            252.56
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q138-o1.webp",
+            "w": 1419,
+            "h": 112,
+            "em": 3.092,
+            "drop": 2.108,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              35,
+              116.28,
+              272.4,
+              589.0,
+              309.5
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q138-o2.webp",
+            "w": 1417,
+            "h": 362,
+            "em": 10.037,
+            "drop": 5.575,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              35,
+              116.99,
+              265.16,
+              589.0,
+              385.6
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q138-o3.webp",
+            "w": 1419,
+            "h": 103,
+            "em": 2.833,
+            "drop": 1.85,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              35,
+              116.28,
+              341.4,
+              589.0,
+              375.4
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2007/parts/q138-o4.webp",
+            "w": 1417,
+            "h": 378,
+            "em": 10.475,
+            "drop": 9.492,
+            "invert": false,
+            "r": false,
+            "why": [
+              "picture in the option"
+            ],
+            "box": [
+              35,
+              116.99,
+              372.8,
+              589.0,
+              498.5
+            ]
+          }
+        ]
+      ],
+      "reviewed": false
     },
     "139": {
       "status": "inline",
@@ -13767,8 +13877,101 @@
       "reviewed": true
     },
     "141": {
-      "status": "image",
-      "why": "options not found"
+      "status": "text",
+      "tables": 0,
+      "size": 12.0,
+      "stem": [
+        {
+          "t": "text",
+          "v": "The order of decreasing reactivity towards an electrophilic reagent, for the",
+          "r": true,
+          "why": [],
+          "box": [
+            36,
+            122.56,
+            225.6,
+            480.98,
+            238.56
+          ]
+        },
+        {
+          "t": "text",
+          "v": "following:",
+          "r": true,
+          "why": [],
+          "box": [
+            36,
+            89.2,
+            239.4,
+            140.69,
+            252.36
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "Benzene",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              125.2,
+              267.2,
+              168.0,
+              280.16
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Toluene",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              125.2,
+              281.0,
+              166.08,
+              293.96
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Chlorobenzene",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              125.2,
+              294.8,
+              199.45,
+              307.76
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Phenol would be",
+            "r": true,
+            "why": [],
+            "box": [
+              36,
+              125.2,
+              308.6,
+              207.48,
+              321.56
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
     },
     "142": {
       "status": "figure",
@@ -15346,114 +15549,8 @@
       "reviewed": true
     },
     "158": {
-      "status": "figure",
-      "tables": 0,
-      "size": 12.0,
-      "stem": [],
-      "figure": {
-        "src": "/papers/2007/parts/q158-fig.webp",
-        "w": 1369,
-        "h": 85,
-        "r": false,
-        "box": [
-          43,
-          88.0,
-          406.24,
-          544.28,
-          434.24
-        ]
-      },
-      "options": [
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q158-o1.webp",
-            "w": 1419,
-            "h": 56,
-            "em": 1.525,
-            "drop": 0.542,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              43,
-              116.28,
-              450.3,
-              589.0,
-              468.6
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q158-o2.webp",
-            "w": 1417,
-            "h": 195,
-            "em": 5.407,
-            "drop": 2.707,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              43,
-              116.99,
-              445.4,
-              589.0,
-              510.28
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q158-o3.webp",
-            "w": 1419,
-            "h": 56,
-            "em": 1.525,
-            "drop": 0.542,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              43,
-              116.28,
-              481.8,
-              589.0,
-              500.1
-            ]
-          }
-        ],
-        [
-          {
-            "t": "img",
-            "src": "/papers/2007/parts/q158-o4.webp",
-            "w": 1417,
-            "h": 88,
-            "em": 2.417,
-            "drop": 1.433,
-            "invert": false,
-            "r": false,
-            "why": [
-              "picture in the option"
-            ],
-            "box": [
-              43,
-              116.99,
-              497.5,
-              589.0,
-              526.5
-            ]
-          }
-        ]
-      ],
-      "reviewed": false
+      "status": "image",
+      "why": "empty stem"
     },
     "159": {
       "status": "figure",

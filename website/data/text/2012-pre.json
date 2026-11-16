@@ -523,6 +523,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -543,6 +544,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -589,6 +591,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure",
             "wide gap"
           ],
@@ -635,6 +638,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure",
               "wide gap"
             ],
@@ -670,6 +674,7 @@
             "why": [
               "drawing over the line",
               "script",
+              "small script",
               "unsure",
               "wide gap"
             ],
@@ -776,6 +781,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure",
               "wide gap"
             ],
@@ -1904,6 +1910,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -3167,6 +3174,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -4915,6 +4923,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "unsure",
               "wide gap"
             ],
@@ -15847,6 +15856,7 @@
           "drop": 0.913,
           "r": false,
           "why": [
+            "small script",
             "unsure",
             "wide gap"
           ],
@@ -16146,6 +16156,7 @@
             "drop": 0.98,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -16208,6 +16219,7 @@
             "drop": 0.98,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -16230,6 +16242,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [

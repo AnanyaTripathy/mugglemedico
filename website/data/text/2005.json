@@ -1284,6 +1284,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -1327,6 +1328,7 @@
             "drop": 1.249,
             "r": false,
             "why": [
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -1350,6 +1352,7 @@
             "r": false,
             "why": [
               "drawing over the line",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -1405,6 +1408,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -3097,6 +3101,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -3160,6 +3165,7 @@
             "drop": 0.294,
             "r": false,
             "why": [
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -5628,6 +5634,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -5648,6 +5655,7 @@
           "drop": 0.28,
           "r": false,
           "why": [
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -7665,6 +7673,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -7703,6 +7712,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -7725,6 +7735,7 @@
             "drop": 0.299,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -7766,6 +7777,7 @@
             "drop": 0.298,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -9352,6 +9364,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -11179,6 +11192,7 @@
           "why": [
             "drawing over the line",
             "script",
+            "small script",
             "unsure"
           ],
           "box": [
@@ -11365,6 +11379,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -11779,6 +11794,7 @@
           "why": [
             "drawing over the line",
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -11801,6 +11817,7 @@
           "why": [
             "drawing over the line",
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -12081,6 +12098,7 @@
             "drop": 0.305,
             "r": false,
             "why": [
+              "small script",
               "unsure"
             ],
             "box": [
@@ -22130,8 +22148,88 @@
       "reviewed": true
     },
     "180": {
-      "status": "image",
-      "why": "options not found"
+      "status": "text",
+      "tables": 0,
+      "size": 9.5,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Chlorophyll in chloroplasts is located in -",
+          "r": true,
+          "why": [],
+          "box": [
+            15,
+            86.74,
+            82.23,
+            249.9,
+            93.56
+          ]
+        }
+      ],
+      "figure": null,
+      "options": [
+        [
+          {
+            "t": "text",
+            "v": "Grana",
+            "r": true,
+            "why": [],
+            "box": [
+              15,
+              100.54,
+              96.75,
+              125.9,
+              108.06
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Pyrenoid",
+            "r": true,
+            "why": [],
+            "box": [
+              15,
+              188.08,
+              96.75,
+              224.73,
+              108.06
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Stroma",
+            "r": true,
+            "why": [],
+            "box": [
+              15,
+              100.54,
+              111.28,
+              130.1,
+              122.56
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "Both",
+            "r": true,
+            "why": [],
+            "box": [
+              15,
+              188.09,
+              111.28,
+              208.54,
+              122.56
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
     },
     "181": {
       "status": "text",

@@ -7347,6 +7347,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -10523,6 +10524,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -10579,6 +10581,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "unsure"
             ],
             "box": [
@@ -11070,6 +11073,7 @@
           "r": false,
           "why": [
             "script",
+            "small script",
             "symbol",
             "unsure"
           ],

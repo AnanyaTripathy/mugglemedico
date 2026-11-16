@@ -7,12 +7,13 @@
     },
     "2": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "A body of mass 3 kg hits a wall at an angle of 60°",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -44,7 +45,7 @@
           "h": 35,
           "em": 1.198,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "unsure"
           ],
@@ -61,7 +62,7 @@
         "src": "/papers/2000/parts/q2-fig.webp",
         "w": 160,
         "h": 240,
-        "r": false,
+        "r": true,
         "box": [
           0,
           137.5,
@@ -79,7 +80,7 @@
             "h": 38,
             "em": 1.284,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "unsure"
@@ -101,7 +102,7 @@
             "h": 38,
             "em": 1.284,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "unsure"
@@ -138,7 +139,7 @@
             "h": 37,
             "em": 1.282,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line"
             ],
@@ -152,10 +153,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "3": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -290,11 +292,122 @@
       "reviewed": true
     },
     "4": {
-      "status": "image",
-      "why": "options not found"
+      "status": "figure",
+      "tables": 0,
+      "size": 9.5,
+      "stem": [
+        {
+          "t": "text",
+          "v": "Calculate the net resistance of the circuit",
+          "r": true,
+          "why": [],
+          "box": [
+            0,
+            86.74,
+            514.22,
+            280.87,
+            525.56
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/papers/2000/parts/q4-fig.webp",
+        "w": 540,
+        "h": 186,
+        "r": true,
+        "box": [
+          0,
+          85.54,
+          539.19,
+          265.28,
+          600.97
+        ]
+      },
+      "options": [
+        [
+          {
+            "t": "img",
+            "src": "/papers/2000/parts/q4-o1-0.webp",
+            "w": 73,
+            "h": 38,
+            "em": 1.315,
+            "drop": 0.28,
+            "r": true,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              0,
+              100.54,
+              601.07,
+              124.44,
+              613.56
+            ]
+          }
+        ],
+        [
+          {
+            "t": "img",
+            "src": "/papers/2000/parts/q4-o2-0.webp",
+            "w": 87,
+            "h": 38,
+            "em": 1.315,
+            "drop": 0.28,
+            "r": true,
+            "why": [
+              "symbol",
+              "unsure"
+            ],
+            "box": [
+              0,
+              188.08,
+              601.07,
+              216.84,
+              613.56
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "16/3 Ω",
+            "r": true,
+            "why": [
+              "symbol"
+            ],
+            "box": [
+              0,
+              100.54,
+              616.13,
+              129.3,
+              628.56
+            ]
+          }
+        ],
+        [
+          {
+            "t": "text",
+            "v": "22/3 Ω",
+            "r": true,
+            "why": [
+              "symbol"
+            ],
+            "box": [
+              0,
+              188.08,
+              616.13,
+              216.84,
+              628.56
+            ]
+          }
+        ]
+      ],
+      "reviewed": true
     },
     "5": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -430,6 +543,7 @@
     },
     "6": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -448,7 +562,7 @@
         {
           "t": "text",
           "v": "velocity are thrown at an angle 60° & 30° with",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -550,10 +664,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "7": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -613,7 +728,7 @@
         "src": "/papers/2000/parts/q7-fig.webp",
         "w": 190,
         "h": 202,
-        "r": false,
+        "r": true,
         "box": [
           0,
           395.02,
@@ -631,7 +746,7 @@
             "h": 35,
             "em": 1.198,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -652,7 +767,7 @@
             "h": 35,
             "em": 1.198,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -673,7 +788,7 @@
             "h": 35,
             "em": 1.198,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -694,7 +809,7 @@
             "h": 35,
             "em": 1.198,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -708,10 +823,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "8": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -734,8 +850,10 @@
           "h": 44,
           "em": 1.521,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
+            "script",
+            "small script",
             "symbol",
             "unsure"
           ],
@@ -811,10 +929,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "9": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -863,7 +982,7 @@
           {
             "t": "text",
             "v": "V$_{\\mathrm{B}}$ > V$_{\\mathrm{m}}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -880,7 +999,7 @@
           {
             "t": "text",
             "v": "V$_{\\mathrm{B}}$ < V$_{\\mathrm{m}}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -897,7 +1016,7 @@
           {
             "t": "text",
             "v": "V$_{\\mathrm{B}}$ = V$_{\\mathrm{m}}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -914,7 +1033,7 @@
           {
             "t": "text",
             "v": "V$_{\\mathrm{B}}$ and V$_{\\mathrm{m}}$ can't related",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -928,10 +1047,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "10": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1054,6 +1174,7 @@
     },
     "11": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1137,6 +1258,7 @@
     },
     "12": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1220,12 +1342,13 @@
     },
     "13": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "For a plane convex lenx (μ = 1.5) has radius of",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -1327,10 +1450,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "14": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1357,7 +1481,7 @@
             "h": 39,
             "em": 1.313,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -1379,7 +1503,7 @@
             "h": 75,
             "em": 2.572,
             "drop": 1.019,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -1401,7 +1525,7 @@
             "h": 39,
             "em": 1.328,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -1423,8 +1547,9 @@
             "h": 82,
             "em": 2.842,
             "drop": 1.103,
-            "r": false,
+            "r": true,
             "why": [
+              "script",
               "unsure"
             ],
             "box": [
@@ -1437,10 +1562,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "15": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1537,6 +1663,7 @@
     },
     "16": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1646,6 +1773,7 @@
     },
     "17": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1685,7 +1813,7 @@
             "h": 75,
             "em": 2.579,
             "drop": 1.023,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -1707,7 +1835,7 @@
             "h": 78,
             "em": 2.692,
             "drop": 1.019,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -1729,7 +1857,7 @@
             "h": 74,
             "em": 2.578,
             "drop": 1.029,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -1751,7 +1879,7 @@
             "h": 74,
             "em": 2.578,
             "drop": 1.029,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -1766,16 +1894,17 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "18": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "The frequency order of for γ - rays (b), X – rays (a),",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -1864,10 +1993,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "19": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -1890,7 +2020,7 @@
           "h": 38,
           "em": 1.306,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "symbol",
             "unsure"
@@ -1908,7 +2038,7 @@
         "src": "/papers/2000/parts/q19-fig.webp",
         "w": 112,
         "h": 150,
-        "r": false,
+        "r": true,
         "box": [
           1,
           147.16,
@@ -1926,7 +2056,7 @@
             "h": 83,
             "em": 2.876,
             "drop": 1.216,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -1949,7 +2079,7 @@
             "h": 83,
             "em": 2.876,
             "drop": 1.216,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -1972,7 +2102,7 @@
             "h": 83,
             "em": 2.874,
             "drop": 0.407,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -1995,7 +2125,7 @@
             "h": 83,
             "em": 2.874,
             "drop": 0.407,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2011,10 +2141,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "20": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2110,7 +2241,7 @@
             "h": 38,
             "em": 1.291,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line"
             ],
@@ -2131,7 +2262,7 @@
             "h": 38,
             "em": 1.297,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line"
             ],
@@ -2145,10 +2276,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "21": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2165,15 +2297,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q21-s1.webp",
-          "w": 584,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
-          "r": false,
+          "t": "text",
+          "v": "S = (3t$^{3}$ + 7t$^{2}$ + 14 t + 8)m, The value of",
+          "r": true,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             1,
@@ -2201,15 +2329,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q21-o1-0.webp",
-            "w": 94,
-            "h": 39,
-            "em": 1.334,
-            "drop": 0.28,
-            "r": false,
+            "t": "text",
+            "v": "10 m/s$^{2}$",
+            "r": true,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               1,
@@ -2222,15 +2346,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q21-o2-0.webp",
-            "w": 93,
-            "h": 39,
-            "em": 1.334,
-            "drop": 0.28,
-            "r": false,
+            "t": "text",
+            "v": "32 m/s$^{2}$",
+            "r": true,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               1,
@@ -2243,15 +2363,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q21-o3-0.webp",
-            "w": 94,
-            "h": 39,
-            "em": 1.336,
-            "drop": 0.28,
-            "r": false,
+            "t": "text",
+            "v": "23 m/s$^{2}$",
+            "r": true,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               1,
@@ -2264,15 +2380,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q21-o4-0.webp",
-            "w": 93,
-            "h": 39,
-            "em": 1.336,
-            "drop": 0.28,
-            "r": false,
+            "t": "text",
+            "v": "16 m/s$^{2}$",
+            "r": true,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               1,
@@ -2284,10 +2396,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "22": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2340,7 +2453,7 @@
             "h": 80,
             "em": 2.761,
             "drop": 1.205,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2363,7 +2476,7 @@
             "h": 80,
             "em": 2.761,
             "drop": 1.205,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2386,7 +2499,7 @@
             "h": 80,
             "em": 2.749,
             "drop": 1.211,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2409,7 +2522,7 @@
             "h": 80,
             "em": 2.749,
             "drop": 1.211,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2425,10 +2538,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "23": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2464,7 +2578,7 @@
           "h": 43,
           "em": 1.5,
           "drop": 0.535,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line",
             "unsure",
@@ -2498,7 +2612,7 @@
           "h": 35,
           "em": 1.204,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line"
           ],
@@ -2521,8 +2635,9 @@
             "h": 41,
             "em": 1.413,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -2537,7 +2652,7 @@
           {
             "t": "text",
             "v": "4π",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -2558,7 +2673,7 @@
             "h": 74,
             "em": 2.566,
             "drop": 1.021,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2581,7 +2696,7 @@
             "h": 74,
             "em": 2.572,
             "drop": 1.03,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2604,7 +2719,7 @@
             "h": 42,
             "em": 1.456,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -2621,7 +2736,7 @@
           {
             "t": "text",
             "v": "2π",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -2635,22 +2750,19 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "24": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q24-s0.webp",
-          "w": 573,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
-          "r": false,
+          "t": "text",
+          "v": "A charge having q/m equal to 10$^{8}$ c/kg and with",
+          "r": true,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             1,
@@ -2661,15 +2773,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q24-s1.webp",
-          "w": 574,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
-          "r": false,
+          "t": "text",
+          "v": "velocity 3 × 10$^{5}$ m/s enters into a uniform",
+          "r": true,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             1,
@@ -2682,7 +2790,7 @@
         {
           "t": "text",
           "v": "magnetic field B = 0.3 tesla at an angle 30° with",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -2784,10 +2892,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "25": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2814,7 +2923,7 @@
             "h": 78,
             "em": 2.686,
             "drop": 1.018,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -2836,7 +2945,7 @@
             "h": 78,
             "em": 2.686,
             "drop": 1.018,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -2858,7 +2967,7 @@
             "h": 38,
             "em": 1.284,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line"
             ],
@@ -2887,10 +2996,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "26": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -2909,7 +3019,7 @@
         {
           "t": "text",
           "v": "wave length λ. An observer moves from one",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -2958,7 +3068,7 @@
             "h": 75,
             "em": 2.572,
             "drop": 1.021,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -2980,7 +3090,7 @@
             "h": 75,
             "em": 2.572,
             "drop": 1.021,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -3002,7 +3112,7 @@
             "h": 37,
             "em": 1.286,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "symbol",
@@ -3025,7 +3135,7 @@
             "h": 74,
             "em": 2.566,
             "drop": 1.029,
-            "r": false,
+            "r": true,
             "why": [
               "symbol",
               "unsure"
@@ -3040,10 +3150,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "27": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -3062,7 +3173,7 @@
         {
           "t": "text",
           "v": "fundamental frequencies n$_{1}$, n$_{2}$ and n$_{3}$",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -3111,7 +3222,7 @@
             "h": 79,
             "em": 2.757,
             "drop": 0.403,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -3129,7 +3240,7 @@
           {
             "t": "text",
             "v": "n = n$_{1}$ × n$_{2}$ × n$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -3146,7 +3257,7 @@
           {
             "t": "text",
             "v": "n = n$_{1}$ + n$_{2}$ + n$_{3}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -3167,7 +3278,7 @@
             "h": 78,
             "em": 2.683,
             "drop": 1.66,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -3183,16 +3294,17 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "28": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "The equations of two waves given as x = acos(ωt + δ)",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -3207,7 +3319,7 @@
         {
           "t": "text",
           "v": "and y = a cos (ωt + α), Where δ = α + π/2, then",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -3296,16 +3408,17 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "29": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "The relation between λ and T$_{1/2}$ is :",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -3321,7 +3434,7 @@
         {
           "t": "text",
           "v": "(T$_{1/2}$ = half life, λ → decay constant)",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -3345,7 +3458,7 @@
             "h": 75,
             "em": 2.572,
             "drop": 1.029,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -3368,7 +3481,7 @@
             "h": 45,
             "em": 1.542,
             "drop": 0.517,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -3391,7 +3504,7 @@
             "h": 74,
             "em": 2.572,
             "drop": 1.029,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -3414,7 +3527,7 @@
             "h": 75,
             "em": 2.582,
             "drop": 1.033,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -3430,10 +3543,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "30": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -3443,7 +3557,7 @@
           "h": 74,
           "em": 2.569,
           "drop": 1.025,
-          "r": false,
+          "r": true,
           "why": [
             "unsure"
           ],
@@ -3458,7 +3572,7 @@
         {
           "t": "text",
           "v": "the temp. of sink is reduced by 62°C, then this",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -3503,7 +3617,7 @@
           {
             "t": "text",
             "v": "33°C, 67°C",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -3520,7 +3634,7 @@
           {
             "t": "text",
             "v": "37°C, 99°C",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -3537,7 +3651,7 @@
           {
             "t": "text",
             "v": "67°C, 33°C",
-            "r": false,
+            "r": true,
             "why": [
               "symbol"
             ],
@@ -3566,10 +3680,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "31": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -3609,7 +3724,7 @@
             "h": 35,
             "em": 1.195,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -3630,7 +3745,7 @@
             "h": 36,
             "em": 1.219,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -3651,7 +3766,7 @@
             "h": 35,
             "em": 1.191,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure",
               "wide gap"
@@ -3673,7 +3788,7 @@
             "h": 34,
             "em": 1.191,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -3687,10 +3802,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "32": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -3700,7 +3816,7 @@
           "h": 35,
           "em": 1.196,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "unsure"
           ],
@@ -3717,7 +3833,7 @@
         "src": "/papers/2000/parts/q32-fig.webp",
         "w": 158,
         "h": 231,
-        "r": false,
+        "r": true,
         "box": [
           2,
           140.02,
@@ -3735,7 +3851,7 @@
             "h": 35,
             "em": 1.194,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -3756,7 +3872,7 @@
             "h": 35,
             "em": 1.194,
             "drop": 0.28,
-            "r": false,
+            "r": true,
             "why": [
               "unsure"
             ],
@@ -3800,16 +3916,17 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "33": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "The bob of simple pendulum having length ℓ, is",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -3837,7 +3954,7 @@
         {
           "t": "text",
           "v": "position θ with respect to vertical. If it is released,",
-          "r": false,
+          "r": true,
           "why": [
             "symbol"
           ],
@@ -3873,7 +3990,7 @@
             "h": 45,
             "em": 1.541,
             "drop": 0.514,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "symbol"
@@ -3895,7 +4012,7 @@
             "h": 45,
             "em": 1.541,
             "drop": 0.508,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "symbol"
@@ -3917,7 +4034,7 @@
             "h": 45,
             "em": 1.546,
             "drop": 0.518,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "symbol",
@@ -3940,7 +4057,7 @@
             "h": 45,
             "em": 1.53,
             "drop": 0.518,
-            "r": false,
+            "r": true,
             "why": [
               "drawing over the line",
               "symbol"
@@ -3955,10 +4072,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "34": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -3968,7 +4086,7 @@
           "h": 44,
           "em": 1.528,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line",
             "unsure"
@@ -3988,7 +4106,7 @@
           "h": 44,
           "em": 1.528,
           "drop": 0.28,
-          "r": false,
+          "r": true,
           "why": [
             "drawing over the line",
             "unsure"
@@ -4078,10 +4196,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "35": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4100,7 +4219,7 @@
         {
           "t": "text",
           "v": "shown the correct relation between I$_{1}$, I$_{2}$ & I$_{3}$ is",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -4130,7 +4249,7 @@
         "src": "/papers/2000/parts/q35-fig.webp",
         "w": 165,
         "h": 205,
-        "r": false,
+        "r": true,
         "box": [
           2,
           399.76,
@@ -4148,7 +4267,7 @@
             "h": 35,
             "em": 1.208,
             "drop": 0.293,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -4170,7 +4289,7 @@
             "h": 35,
             "em": 1.208,
             "drop": 0.293,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "unsure"
@@ -4188,7 +4307,7 @@
           {
             "t": "text",
             "v": "I$_{3}$ > I$_{1}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -4205,7 +4324,7 @@
           {
             "t": "text",
             "v": "I$_{3}$ > I$_{2}$",
-            "r": false,
+            "r": true,
             "why": [
               "script"
             ],
@@ -4219,16 +4338,17 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "36": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
           "t": "text",
           "v": "Two spherical bob of masses M$_{\\mathrm{A}}$ and M$_{\\mathrm{B}}$ are",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -4243,7 +4363,7 @@
         {
           "t": "text",
           "v": "hung vertically from two strings of length ℓ$_{\\mathrm{A}}$",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -4259,7 +4379,7 @@
         {
           "t": "text",
           "v": "and ℓ$_{\\mathrm{B}}$ respectively. They are excuting SHM",
-          "r": false,
+          "r": true,
           "why": [
             "script",
             "symbol"
@@ -4275,7 +4395,7 @@
         {
           "t": "text",
           "v": "with frequency relation f$_{\\mathrm{A}}$ = 2f$_{\\mathrm{B}}$, Then :",
-          "r": false,
+          "r": true,
           "why": [
             "script"
           ],
@@ -4298,7 +4418,7 @@
             "h": 71,
             "em": 2.468,
             "drop": 1.021,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -4317,7 +4437,7 @@
           {
             "t": "text",
             "v": "ℓ$_{\\mathrm{A}}$ = 4ℓ$_{\\mathrm{B}}$",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -4335,7 +4455,7 @@
           {
             "t": "text",
             "v": "ℓ$_{\\mathrm{A}}$= 2 ℓ$_{\\mathrm{B}}$ & M$_{\\mathrm{A}}$ = 2M$_{\\mathrm{B}}$",
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol"
@@ -4357,7 +4477,7 @@
             "h": 74,
             "em": 2.57,
             "drop": 1.021,
-            "r": false,
+            "r": true,
             "why": [
               "script",
               "symbol",
@@ -4373,10 +4493,11 @@
           }
         ]
       ],
-      "reviewed": false
+      "reviewed": true
     },
     "37": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4462,6 +4583,7 @@
     },
     "38": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4557,7 +4679,8 @@
       "reviewed": true
     },
     "39": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4574,16 +4697,12 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q39-s1.webp",
-          "w": 573,
-          "h": 39,
-          "em": 1.334,
-          "drop": 0.28,
+          "t": "text",
+          "v": "resistance 5 × 10$^{-2}$ Ω, receives a current of 60 Å",
           "r": false,
           "why": [
-            "symbol",
-            "unsure"
+            "script",
+            "symbol"
           ],
           "box": [
             2,
@@ -4687,6 +4806,7 @@
     },
     "40": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4788,7 +4908,8 @@
       "reviewed": false
     },
     "41": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -4822,16 +4943,12 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q41-o1-0.webp",
-            "w": 83,
-            "h": 39,
-            "em": 1.328,
-            "drop": 0.28,
+            "t": "text",
+            "v": "m ∝ I$^{2}$",
             "r": false,
             "why": [
-              "symbol",
-              "unsure"
+              "script",
+              "symbol"
             ],
             "box": [
               3,
@@ -4861,16 +4978,12 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q41-o3-0.webp",
-            "w": 94,
-            "h": 39,
-            "em": 1.332,
-            "drop": 0.28,
+            "t": "text",
+            "v": "m ∝ Q$^{2}$",
             "r": false,
             "why": [
-              "symbol",
-              "unsure"
+              "script",
+              "symbol"
             ],
             "box": [
               3,
@@ -4901,6 +5014,7 @@
     },
     "42": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5010,6 +5124,7 @@
     },
     "43": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5106,6 +5221,7 @@
     },
     "44": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5215,6 +5331,7 @@
     },
     "45": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5328,6 +5445,7 @@
     },
     "46": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5411,6 +5529,7 @@
     },
     "47": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5507,6 +5626,7 @@
     },
     "48": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5603,6 +5723,7 @@
     },
     "49": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5714,6 +5835,7 @@
     },
     "50": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5797,6 +5919,7 @@
     },
     "51": {
       "status": "figure",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -5917,6 +6040,7 @@
     },
     "52": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6013,6 +6137,7 @@
     },
     "53": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6042,6 +6167,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -6065,6 +6191,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -6088,6 +6215,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -6111,6 +6239,7 @@
             "r": false,
             "why": [
               "script",
+              "small script",
               "symbol",
               "unsure"
             ],
@@ -6128,10 +6257,11 @@
     },
     "54": {
       "status": "image",
-      "why": "options not found"
+      "why": "figure among the options"
     },
     "55": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6236,6 +6366,7 @@
     },
     "56": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6339,7 +6470,8 @@
       "reviewed": false
     },
     "57": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6377,16 +6509,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q57-o2-0.webp",
-            "w": 207,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.295,
+            "t": "text",
+            "v": "B$_{2}$H$_{6}$, H$_{2}$O$_{2}$, OH$^{-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               4,
@@ -6434,6 +6561,7 @@
     },
     "58": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6532,6 +6660,7 @@
     },
     "59": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6617,6 +6746,7 @@
     },
     "60": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6702,6 +6832,7 @@
     },
     "61": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6785,6 +6916,7 @@
     },
     "62": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6868,6 +7000,7 @@
     },
     "63": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -6959,6 +7092,7 @@
     },
     "64": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7055,6 +7189,7 @@
     },
     "65": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7171,7 +7306,8 @@
       "reviewed": false
     },
     "66": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7188,15 +7324,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q66-s1.webp",
-          "w": 584,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
+          "t": "text",
+          "v": "be E = 3.03 × 10$^{-19}$Joules (h = 6.6 × 10$^{-34}$ J x",
           "r": false,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             4,
@@ -7207,15 +7339,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q66-s2.webp",
-          "w": 285,
-          "h": 39,
-          "em": 1.334,
-          "drop": 0.28,
+          "t": "text",
+          "v": "sec., C = 3 × 10$^{8}$ m/sec.)",
           "r": false,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             4,
@@ -7293,6 +7421,7 @@
     },
     "67": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7333,16 +7462,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q67-o1-0.webp",
-            "w": 128,
-            "h": 42,
-            "em": 1.465,
-            "drop": 0.552,
+            "t": "text",
+            "v": "Kp = P$_{\\mathrm{C}\\mathrm{O}2}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               4,
@@ -7427,6 +7551,7 @@
     },
     "68": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7541,6 +7666,7 @@
     },
     "69": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7650,6 +7776,7 @@
     },
     "70": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7764,7 +7891,8 @@
       "reviewed": false
     },
     "71": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -7796,15 +7924,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q71-s2.webp",
-          "w": 573,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
+          "t": "text",
+          "v": "When Cu$^{+2}$ and Cd$^{+2}$ react with KCN, than in",
           "r": false,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             4,
@@ -7975,20 +8099,16 @@
       "reviewed": false
     },
     "72": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q72-s0.webp",
-          "w": 304,
-          "h": 40,
-          "em": 1.353,
-          "drop": 0.303,
+          "t": "text",
+          "v": "Conjugate acid of NH$_{2}$$^{-}$ :",
           "r": false,
           "why": [
-            "script",
-            "unsure"
+            "script"
           ],
           "box": [
             4,
@@ -8020,16 +8140,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q72-o2-0.webp",
-            "w": 68,
-            "h": 40,
-            "em": 1.353,
-            "drop": 0.299,
+            "t": "text",
+            "v": "NH$_{4}$$^{+}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               4,
@@ -8042,15 +8157,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q72-o3-0.webp",
-            "w": 67,
-            "h": 39,
-            "em": 1.326,
-            "drop": 0.28,
+            "t": "text",
+            "v": "NH$^{-2}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               4,
@@ -8083,6 +8194,7 @@
     },
     "73": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8095,7 +8207,7 @@
           "r": false,
           "why": [
             "drawing over the line",
-            "unsure"
+            "script"
           ],
           "box": [
             5,
@@ -8125,16 +8237,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q73-o2-0.webp",
-            "w": 542,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.299,
+            "t": "text",
+            "v": "Adding 1N, 1N sol$^{\\mathrm{n}}$ of CH$_{3}$COOH and NaOH",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8225,6 +8332,7 @@
     },
     "74": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8321,6 +8429,7 @@
     },
     "75": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8424,7 +8533,8 @@
       "reviewed": false
     },
     "76": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8447,16 +8557,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q76-o1-0.webp",
-            "w": 69,
-            "h": 44,
-            "em": 1.513,
-            "drop": 0.414,
+            "t": "text",
+            "v": "CO$_{3}$$^{2-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8469,16 +8574,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q76-o2-0.webp",
-            "w": 66,
-            "h": 44,
-            "em": 1.513,
-            "drop": 0.414,
+            "t": "text",
+            "v": "PO$_{4}$$^{-3}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8491,16 +8591,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q76-o3-0.webp",
-            "w": 60,
-            "h": 44,
-            "em": 1.513,
-            "drop": 0.414,
+            "t": "text",
+            "v": "NO$_{3}$$^{-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8513,16 +8608,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q76-o4-0.webp",
-            "w": 60,
-            "h": 44,
-            "em": 1.513,
-            "drop": 0.414,
+            "t": "text",
+            "v": "NO$_{2}$$^{-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8538,6 +8628,7 @@
     },
     "77": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8623,6 +8714,7 @@
     },
     "78": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8723,6 +8815,7 @@
     },
     "79": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8807,7 +8900,8 @@
       "reviewed": false
     },
     "80": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8826,16 +8920,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q80-s1.webp",
-          "w": 89,
-          "h": 39,
-          "em": 1.353,
-          "drop": 0.301,
+          "t": "text",
+          "v": "N$_{2}$$^{+}$ is :",
           "r": false,
           "why": [
-            "script",
-            "unsure"
+            "script"
           ],
           "box": [
             5,
@@ -8850,16 +8939,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q80-o1-0.webp",
-            "w": 109,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.299,
+            "t": "text",
+            "v": "N$_{2}$ > N$_{2}$$^{+}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8872,16 +8956,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q80-o2-0.webp",
-            "w": 108,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.299,
+            "t": "text",
+            "v": "N$_{2}$ = N$_{2}$$^{+}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8894,16 +8973,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q80-o3-0.webp",
-            "w": 109,
-            "h": 40,
-            "em": 1.347,
-            "drop": 0.291,
+            "t": "text",
+            "v": "N$_{2}$$^{+}$ > N$_{2}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8933,7 +9007,8 @@
       "reviewed": false
     },
     "81": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -8954,16 +9029,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q81-o1-0.webp",
-            "w": 241,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.291,
+            "t": "text",
+            "v": "CO, CN$^{-}$, NO$^{+}$, C$_{2}$$^{2-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8976,16 +9046,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q81-o2-0.webp",
-            "w": 221,
-            "h": 40,
-            "em": 1.347,
-            "drop": 0.293,
+            "t": "text",
+            "v": "CO$^{-}$, CN, NO, C$_{2}$$^{-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -8998,16 +9063,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q81-o3-0.webp",
-            "w": 225,
-            "h": 39,
-            "em": 1.347,
-            "drop": 0.295,
+            "t": "text",
+            "v": "CO$^{+}$, CN$^{+}$,NO$^{-}$, C$_{2}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9039,7 +9099,8 @@
       "reviewed": false
     },
     "82": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9060,15 +9121,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q82-o1-0.webp",
-            "w": 55,
-            "h": 39,
-            "em": 1.334,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Cr$^{+4}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9081,15 +9138,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q82-o2-0.webp",
-            "w": 55,
-            "h": 39,
-            "em": 1.334,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Sc$^{+3}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9102,15 +9155,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q82-o3-0.webp",
-            "w": 52,
-            "h": 39,
-            "em": 1.332,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Ti$^{+3}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9123,15 +9172,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q82-o4-0.webp",
-            "w": 47,
-            "h": 39,
-            "em": 1.332,
-            "drop": 0.28,
+            "t": "text",
+            "v": "V$^{+3}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9147,6 +9192,7 @@
     },
     "83": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9230,6 +9276,7 @@
     },
     "84": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9326,6 +9373,7 @@
     },
     "85": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9439,6 +9487,7 @@
     },
     "86": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9530,6 +9579,7 @@
     },
     "87": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9633,7 +9683,8 @@
       "reviewed": false
     },
     "88": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9654,16 +9705,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q88-o1-0.webp",
-            "w": 47,
-            "h": 40,
-            "em": 1.347,
-            "drop": 0.291,
+            "t": "text",
+            "v": "N$_{2}$$^{+}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9676,16 +9722,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q88-o2-0.webp",
-            "w": 46,
-            "h": 40,
-            "em": 1.347,
-            "drop": 0.291,
+            "t": "text",
+            "v": "O$_{2}$$^{-}$",
             "r": false,
             "why": [
-              "script",
-              "unsure"
+              "script"
             ],
             "box": [
               5,
@@ -9730,7 +9771,8 @@
       "reviewed": false
     },
     "89": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9747,16 +9789,12 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q89-s1.webp",
-          "w": 573,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
+          "t": "text",
+          "v": "2 Cu$^{+}$ → Cu$^{+2}$ + Cu, E° is : - (Given E° for",
           "r": false,
           "why": [
-            "symbol",
-            "unsure"
+            "script",
+            "symbol"
           ],
           "box": [
             5,
@@ -9767,16 +9805,12 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q89-s2.webp",
-          "w": 551,
-          "h": 39,
-          "em": 1.328,
-          "drop": 0.28,
+          "t": "text",
+          "v": "Cu$^{+2}$/Cu is 0.34 V & E° for Cu$^{+2}$/Cu$^{+}$ is 0.15 V :",
           "r": false,
           "why": [
-            "symbol",
-            "unsure"
+            "script",
+            "symbol"
           ],
           "box": [
             5,
@@ -9854,6 +9888,7 @@
     },
     "90": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9946,7 +9981,8 @@
       "reviewed": false
     },
     "91": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -9963,15 +9999,11 @@
           ]
         },
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q91-s1.webp",
-          "w": 573,
-          "h": 39,
-          "em": 1.332,
-          "drop": 0.28,
+          "t": "text",
+          "v": "Ba$^{+2}$ & Cl$^{-}$ ions are 127 & 76ohm$^{-1}$cm$^{-1}$ eq$^{-1}$",
           "r": false,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             5,
@@ -10077,52 +10109,37 @@
     },
     "92": {
       "status": "text",
+      "tables": 1,
       "size": 9.5,
       "stem": [
         {
-          "t": "text",
-          "v": "Zn + O$_{2}$ → 2ZnO ΔG° = – 616 J",
+          "t": "table",
+          "rows": [
+            [
+              "Zn + O$_{2}$ → 2ZnO",
+              "ΔG° = – 616 J"
+            ],
+            [
+              "2Zn + S$_{2}$ → 2ZnS",
+              "ΔG° = – 293 J"
+            ],
+            [
+              "S$_{2}$ + 2O$_{2}$ → 2SO$_{2}$",
+              "ΔG° = – 408 J"
+            ]
+          ],
+          "header": false,
+          "grid": false,
           "r": false,
           "why": [
+            "table",
             "script",
             "symbol"
           ],
           "box": [
             5,
-            354.15,
+            349.3,
             573.42,
-            492.89,
-            586.0
-          ]
-        },
-        {
-          "t": "text",
-          "v": "2Zn + S$_{2}$ → 2ZnS ΔG° = – 293 J",
-          "r": false,
-          "why": [
-            "script",
-            "symbol"
-          ],
-          "box": [
-            5,
-            349.3,
-            588.48,
-            492.89,
-            601.06
-          ]
-        },
-        {
-          "t": "text",
-          "v": "S$_{2}$ + 2O$_{2}$ → 2SO$_{2}$ ΔG° = – 408 J",
-          "r": false,
-          "why": [
-            "script",
-            "symbol"
-          ],
-          "box": [
-            5,
-            349.3,
-            603.54,
             492.89,
             616.12
           ]
@@ -10226,6 +10243,7 @@
     },
     "93": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -10324,6 +10342,7 @@
     },
     "94": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -10434,20 +10453,16 @@
     },
     "95": {
       "status": "inline",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q95-s0.webp",
-          "w": 583,
-          "h": 40,
-          "em": 1.353,
-          "drop": 0.297,
+          "t": "text",
+          "v": "For the reaction H$^{+}$ + BrO$_{3}$$^{-}$ + 3Br$^{-}$ → 5Br$_{2}$ +",
           "r": false,
           "why": [
             "script",
-            "symbol",
-            "unsure"
+            "symbol"
           ],
           "box": [
             6,
@@ -10594,6 +10609,7 @@
     },
     "96": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -10703,6 +10719,7 @@
     },
     "97": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -10799,6 +10816,7 @@
     },
     "98": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -10899,6 +10917,7 @@
     },
     "99": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11003,6 +11022,7 @@
     },
     "100": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11086,6 +11106,7 @@
     },
     "101": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11195,6 +11216,7 @@
     },
     "102": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11304,6 +11326,7 @@
     },
     "103": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11399,7 +11422,8 @@
       "reviewed": true
     },
     "104": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11437,15 +11461,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q104-o2-0.webp",
-            "w": 60,
-            "h": 38,
-            "em": 1.322,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Zn$^{++}$",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               6,
@@ -11491,6 +11511,7 @@
     },
     "105": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11587,6 +11608,7 @@
     },
     "106": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11695,6 +11717,7 @@
     },
     "107": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11793,6 +11816,7 @@
     },
     "108": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11889,6 +11913,7 @@
     },
     "109": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -11998,6 +12023,7 @@
     },
     "110": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12081,6 +12107,7 @@
     },
     "111": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12164,6 +12191,7 @@
     },
     "112": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12247,6 +12275,7 @@
     },
     "113": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12330,6 +12359,7 @@
     },
     "114": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12426,6 +12456,7 @@
     },
     "115": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12509,6 +12540,7 @@
     },
     "116": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12592,6 +12624,7 @@
     },
     "117": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12688,6 +12721,7 @@
     },
     "118": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12784,6 +12818,7 @@
     },
     "119": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12867,6 +12902,7 @@
     },
     "120": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -12963,6 +12999,7 @@
     },
     "121": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13059,6 +13096,7 @@
     },
     "122": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13142,6 +13180,7 @@
     },
     "123": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13238,6 +13277,7 @@
     },
     "124": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13334,6 +13374,7 @@
     },
     "125": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13430,6 +13471,7 @@
     },
     "126": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13539,6 +13581,7 @@
     },
     "127": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13635,6 +13678,7 @@
     },
     "128": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13718,6 +13762,7 @@
     },
     "129": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13801,6 +13846,7 @@
     },
     "130": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -13910,6 +13956,7 @@
     },
     "131": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14006,6 +14053,7 @@
     },
     "132": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14089,6 +14137,7 @@
     },
     "133": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14172,6 +14221,7 @@
     },
     "134": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14255,6 +14305,7 @@
     },
     "135": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14338,6 +14389,7 @@
     },
     "136": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14447,6 +14499,7 @@
     },
     "137": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14530,6 +14583,7 @@
     },
     "138": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14626,6 +14680,7 @@
     },
     "139": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14721,7 +14776,8 @@
       "reviewed": true
     },
     "140": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14742,15 +14798,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q140-o1-0.webp",
-            "w": 282,
-            "h": 39,
-            "em": 1.328,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Rh$^{-}$ female & Rh$^{+}$ male",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14763,15 +14815,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q140-o2-0.webp",
-            "w": 282,
-            "h": 39,
-            "em": 1.33,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Rh$^{+}$ female & Rh$^{-}$ male",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14784,15 +14832,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q140-o3-0.webp",
-            "w": 283,
-            "h": 39,
-            "em": 1.336,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Rh$^{+}$ female & Rh$^{+}$ male",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14805,15 +14849,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q140-o4-0.webp",
-            "w": 281,
-            "h": 39,
-            "em": 1.332,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Rh$^{-}$ female & Rh$^{-}$ male",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14828,7 +14868,8 @@
       "reviewed": false
     },
     "141": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -14862,15 +14903,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q141-o1-0.webp",
-            "w": 518,
-            "h": 39,
-            "em": 1.334,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Equal amount of Na$^{+}$ & K$^{+}$ move out across",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14896,15 +14933,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q141-o2-0.webp",
-            "w": 526,
-            "h": 39,
-            "em": 1.33,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Na$^{+}$ move inside and K$^{+}$ move more out side",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14917,15 +14950,11 @@
         ],
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q141-o3-0.webp",
-            "w": 212,
-            "h": 39,
-            "em": 1.328,
-            "drop": 0.28,
+            "t": "text",
+            "v": "More Na$^{+}$ outside",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               8,
@@ -14956,6 +14985,7 @@
     },
     "142": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15039,6 +15069,7 @@
     },
     "143": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15122,6 +15153,7 @@
     },
     "144": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15218,6 +15250,7 @@
     },
     "145": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15314,6 +15347,7 @@
     },
     "146": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15410,6 +15444,7 @@
     },
     "147": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15506,6 +15541,7 @@
     },
     "148": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15602,6 +15638,7 @@
     },
     "149": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15698,6 +15735,7 @@
     },
     "150": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15781,6 +15819,7 @@
     },
     "151": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15864,6 +15903,7 @@
     },
     "152": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -15960,6 +16000,7 @@
     },
     "153": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16056,6 +16097,7 @@
     },
     "154": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16139,6 +16181,7 @@
     },
     "155": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16222,6 +16265,7 @@
     },
     "156": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16318,6 +16362,7 @@
     },
     "157": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16414,6 +16459,7 @@
     },
     "158": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16523,6 +16569,7 @@
     },
     "159": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16645,6 +16692,7 @@
     },
     "160": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16741,6 +16789,7 @@
     },
     "161": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16824,6 +16873,7 @@
     },
     "162": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -16920,6 +16970,7 @@
     },
     "163": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17016,6 +17067,7 @@
     },
     "164": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17099,6 +17151,7 @@
     },
     "165": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17195,6 +17248,7 @@
     },
     "166": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17278,6 +17332,7 @@
     },
     "167": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17374,6 +17429,7 @@
     },
     "168": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17470,6 +17526,7 @@
     },
     "169": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17553,6 +17610,7 @@
     },
     "170": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17636,6 +17694,7 @@
     },
     "171": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17719,6 +17778,7 @@
     },
     "172": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17814,7 +17874,8 @@
       "reviewed": true
     },
     "173": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -17848,15 +17909,11 @@
       "options": [
         [
           {
-            "t": "img",
-            "src": "/papers/2000/parts/q173-o1-0.webp",
-            "w": 411,
-            "h": 39,
-            "em": 1.332,
-            "drop": 0.28,
+            "t": "text",
+            "v": "Na$^{+}$ prevents water loss from body",
             "r": false,
             "why": [
-              "unsure"
+              "script"
             ],
             "box": [
               10,
@@ -17917,6 +17974,7 @@
     },
     "174": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18000,6 +18058,7 @@
     },
     "175": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18096,6 +18155,7 @@
     },
     "176": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18192,6 +18252,7 @@
     },
     "177": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18288,6 +18349,7 @@
     },
     "178": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18383,19 +18445,16 @@
       "reviewed": true
     },
     "179": {
-      "status": "inline",
+      "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
-          "t": "img",
-          "src": "/papers/2000/parts/q179-s0.webp",
-          "w": 583,
-          "h": 39,
-          "em": 1.33,
-          "drop": 0.28,
+          "t": "text",
+          "v": "Mangolian idiots are due to trisomy in 21$^{\\mathrm{s}\\mathrm{t}}$",
           "r": false,
           "why": [
-            "unsure"
+            "script"
           ],
           "box": [
             10,
@@ -18486,6 +18545,7 @@
     },
     "180": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18647,6 +18707,7 @@
     },
     "181": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18769,6 +18830,7 @@
     },
     "182": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18852,6 +18914,7 @@
     },
     "183": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -18935,6 +18998,7 @@
     },
     "184": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19044,6 +19108,7 @@
     },
     "185": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19231,6 +19296,7 @@
     },
     "186": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19331,6 +19397,7 @@
     },
     "187": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19414,6 +19481,7 @@
     },
     "188": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19510,6 +19578,7 @@
     },
     "189": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19593,6 +19662,7 @@
     },
     "190": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19676,6 +19746,7 @@
     },
     "191": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19759,6 +19830,7 @@
     },
     "192": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19855,6 +19927,7 @@
     },
     "193": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -19951,6 +20024,7 @@
     },
     "194": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20034,6 +20108,7 @@
     },
     "195": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20117,6 +20192,7 @@
     },
     "196": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20215,6 +20291,7 @@
     },
     "197": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20298,6 +20375,7 @@
     },
     "198": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20381,6 +20459,7 @@
     },
     "199": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
@@ -20477,6 +20556,7 @@
     },
     "200": {
       "status": "text",
+      "tables": 0,
       "size": 9.5,
       "stem": [
         {
