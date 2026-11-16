@@ -40,6 +40,18 @@ export type ContentPart =
       // height in ems of the question text, and how far it sits below the line
       em: number
       drop: number
+      // false for pictures, which keep their white paper in dark mode
+      invert: boolean
+      // shown on its own line (a table kept as an image)
+      block: boolean
+    }
+  | {
+      t: "table"
+      rows: string[][]
+      // first row is a header ("Column I / Column II", "a b c d")
+      header: boolean
+      // equal narrow columns, used for "a b c d" style answer codes
+      grid: boolean
     }
 
 export interface QuestionContent {
@@ -60,6 +72,15 @@ export type StoredPart =
       h: number
       em: number
       drop: number
+      invert?: boolean
+      block?: boolean
+      r: boolean
+    }
+  | {
+      t: "table"
+      rows: string[][]
+      header?: boolean
+      grid?: boolean
       r: boolean
     }
 

@@ -57,6 +57,10 @@ FIGURE_JOIN = 8  # points; figure pieces closer than this are one figure
 LABEL_REACH = 14  # points above and below a figure where text counts as its labels
 LABEL_SIDE = 30  # points left and right of a figure
 DECOR_PAD = 3  # points above/below a row where small drawings belong to it
+COL_GAP = 1.4  # of the size; a gap this wide inside a row separates table cells
+COL_ALIGN = 4  # points; cells starting this close are in the same column
+COL_MERGE = 30  # points; columns closer than this are one column ("a." + "Glycosuria")
+HEADER_TOKEN = 4  # characters; "a b c d" style option headers have only short cells
 
 TEXT_FONTS = (
     "TimesNewRoman",
@@ -159,6 +163,7 @@ class Row:
         self.flags: set[str] = set()
         self.decor: list[pymupdf.Rect] = []  # drawings that belong to the row
         self.last_base = base
+        self.piece: pymupdf.Rect | None = None
 
     @property
     def x0(self):
@@ -404,6 +409,187 @@ def split_options(rows: list[Row], marks: list[str]):
     return stem, options
 
 
+def has_mark(row: Row, marks: list[str]) -> bool:
+    """Does the row hold an option marker? Such rows are never figure labels."""
+    ink = [(i, c.c) for i, c in enumerate(row.chars) if c.c.strip()]
+    text = "".join(c for _, c in ink)
+    for mark in marks:
+        for match in re.finditer(re.escape(mark), text):
+            index = ink[match.start()][0]
+            if mark.startswith("(") or index == 0 or not row.chars[index - 1].c.strip():
+                return True
+    return False
+
+
+def cells_of(row: Row, size: float, start: int = 0, end: int | None = None):
+    """Split a row (or part of it) where the gap between letters is wide.
+    Returns (first index, end index) pairs over row.chars."""
+    end = len(row.chars) if end is None else end
+    cells, begin, last = [], None, None
+    for i in range(start, end):
+        char = row.chars[i]
+        if not char.c.strip():
+            continue
+        if begin is None:
+            begin = i
+        elif char.x0 - row.chars[last].x1 > COL_GAP * size:
+            cells.append((begin, last + 1))
+            begin = i
+        last = i
+    if begin is not None:
+        cells.append((begin, last + 1))
+    return cells
+
+
+def is_header_row(row: Row, size: float) -> bool:
+    """A row like "a  b  c  d" or "A  B  C  D" above match-the-column options."""
+    cells = cells_of(row, size)
+    if len(cells) < 3:
+        return False
+    texts = ["".join(c.c for c in row.chars[a:b] if c.c.strip()) for a, b in cells]
+    return all(0 < len(t) <= HEADER_TOKEN for t in texts)
+
+
+def find_table_blocks(rows: list[Row], stem_rows: list[int], size: float):
+    """Runs of stem rows that look like a table: cells split by wide gaps, or
+    "Column I / Column II" headers. Returns lists of row indexes."""
+    blocks, current, columns = [], [], []
+    for r in stem_rows:
+        cells = cells_of(rows[r], size)
+        starts = [rows[r].chars[a].x0 for a, _ in cells]
+        multi = len(cells) >= 2
+        text = "".join(c.c for c in rows[r].chars)
+        header = bool(re.search(r"\b(Column|List)\s*[-–]?\s*(I|1|A)\b", text)) and multi
+        spans = [(rows[r].chars[a].x0, rows[r].chars[b - 1].x1) for a, b in cells]
+        joins = False
+        if current:
+            left = min(x0 for x0, _ in columns)
+            if multi:
+                joins = True
+            elif any(x0 - COL_ALIGN <= starts[0] <= x1 for x0, x1 in columns if x0 > left + COL_ALIGN):
+                joins = True  # a wrapped line that starts inside a later column
+        if joins:
+            current.append(r)
+            columns += spans
+        elif multi or header:
+            if current:
+                blocks.append(current)
+            current, columns = [r], list(spans)
+        else:
+            if current:
+                blocks.append(current)
+            current, columns = [], []
+    if current:
+        blocks.append(current)
+    return [b for b in blocks if sum(1 for r in b if len(cells_of(rows[r], size)) >= 2) >= 2]
+
+
+def split_at_columns(row: Row, cells, columns: list[float], size: float):
+    """Split a cell where a word starts exactly at a later column. Returns the
+    new cells, or None when a cell crosses a column in the middle of a word."""
+    out = []
+    for a, b in cells:
+        pieces = [(a, b)]
+        for start in columns:
+            first, last = pieces[-1]
+            if not (row.chars[first].x0 + COL_ALIGN < start < row.chars[last - 1].x1):
+                continue
+            cut = None
+            for j in range(first + 1, last):
+                char, before = row.chars[j], row.chars[j - 1]
+                at_word = not before.c.strip() or char.x0 - before.x1 > SPACE_GAP * size
+                if char.c.strip() and at_word and abs(char.x0 - start) <= COL_ALIGN + 2:
+                    cut = j
+                    break
+            if cut is None:
+                return None
+            end = cut
+            while end > first and not row.chars[end - 1].c.strip():
+                end -= 1
+            pieces[-1] = (first, end)
+            pieces.append((cut, last))
+        out += pieces
+    return out
+
+
+def build_table(rows: list[Row], block: list[int], size: float):
+    """Rebuild a table from its rows. Returns (cells, reasons) or (None, why)."""
+    pieces = []  # (row index, x, first, end)
+    for r in block:
+        for a, b in cells_of(rows[r], size):
+            pieces.append((r, rows[r].chars[a].x0, a, b))
+    xs = sorted(x for _, x, _, _ in pieces)
+    clusters = [[xs[0]]]
+    for x in xs[1:]:
+        if x - clusters[-1][-1] <= COL_ALIGN:
+            clusters[-1].append(x)
+        else:
+            clusters.append([x])
+    starts = [min(c) for c in clusters]
+    columns = [starts[0]]
+    for x in starts[1:]:
+        if x - columns[-1] >= COL_MERGE:
+            columns.append(x)
+    if len(columns) < 2:
+        return None, "one column"
+    left = min(x for _, x, _, _ in pieces)
+    table: list[list[str]] = []
+    reasons: set[str] = set()
+    for r in block:
+        row = rows[r]
+        if row.flags or row.decor:
+            return None, "unsure line in table"
+        cells = split_at_columns(row, cells_of(row, size), columns, size)
+        if cells is None:
+            return None, "cell across columns"
+        new_row = not table or row.chars[cells[0][0]].x0 <= left + COL_ALIGN
+        if new_row:
+            table.append([""] * len(columns))
+        for a, b in cells:
+            x = row.chars[a].x0
+            column = max(i for i, start in enumerate(columns) if start <= x + COL_ALIGN)
+            # a cell that runs into the next column is not certain
+            if column + 1 < len(columns) and row.chars[b - 1].x1 > columns[column + 1] - 2:
+                return None, "cell across columns"
+            text, why = row_text(row.chars[a:b])
+            if why & {"unsure", "wide gap"}:
+                return None, "unsure text in table"
+            reasons |= why
+            cell = table[-1][column]
+            table[-1][column] = f"{cell} {text}".strip()
+    if len(table) < 2:
+        return None, "one row"
+    return table, reasons
+
+
+def option_areas(rows, pages, option_segments, marks, size):
+    """The area of each option, from after its marker to the next option.
+    Returns [(page, rect)] or None when the options cannot be told apart."""
+    starts = []  # (page, row, marker x, text x)
+    for n, segments in enumerate(option_segments):
+        r, s, e = segments[0]
+        row = rows[r]
+        first = next((i for i in range(s, e) if row.chars[i].c.strip()), None)
+        seen, after = "", None
+        for i in range(s, e):
+            if row.chars[i].c.strip():
+                seen += row.chars[i].c
+            if seen == marks[n]:
+                after = row.chars[i].x1 + 1
+                break
+        if first is None or after is None or row.piece is None:
+            return None
+        starts.append((pages[r], row, row.chars[first].x0, after))
+    areas = []
+    for n, (page, row, mark_x, x0) in enumerate(starts):
+        to_the_right = [o for o in starts if o[1] is row and o[2] > mark_x]
+        x1 = min(o[2] for o in to_the_right) - 1 if to_the_right else row.piece.x1
+        below = [o for o in starts if o[0] == page and o[1].base > row.base + 2]
+        y1 = min(o[1].base for o in below) - 0.85 * size if below else row.piece.y1
+        areas.append((page, pymupdf.Rect(x0, row.base - 0.9 * size, x1, y1)))
+    return areas
+
+
 class PartWriter:
     def __init__(self, raster: PageRaster, paper_id: str, number: int):
         self.raster = raster
@@ -496,7 +682,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
                     for f in figures
                 )
             ]
-            if ink and len(inside) == len(ink):
+            if ink and len(inside) == len(ink) and not has_mark(row, marks):
                 # a row made only of labels belongs to the figure
                 for i, f in enumerate(figures):
                     if any(label_area(f).contains(pymupdf.Point(c.x0, c.y0)) for c in ink):
@@ -514,6 +700,8 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
                 if row.base - 1.1 * size - DECOR_PAD < d.y0 and d.y1 < row.base + 0.4 * size + DECOR_PAD:
                     if d.x1 > row.x0 - 1 and d.x0 < row.x1 + 1:
                         row.decor.append(d)
+        for row in rows:
+            row.piece = piece.rect
         rows_all += [(piece.page, row) for row in rows]
         figures_all += [(piece.page, f) for f in figures]
 
@@ -537,28 +725,83 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
         first.chars = first.chars[consumed:]
         while first.chars and not first.chars[0].c.strip():
             first.chars.pop(0)
+        if not any(c.c.strip() for c in first.chars):
+            # the number was alone on its line
+            rows_all = rows_all[1:]
+            rows, pages = rows[1:], pages[1:]
+            if not rows:
+                return {"status": "image", "why": "no text layer"}
 
     split = split_options(rows, marks)
     if split is None:
         return {"status": "image", "why": "options not found"}
     stem_segments, option_segments = split
 
-    # a figure among the options means the options are drawings
-    if option_segments[0]:
-        first_option_row = rows[option_segments[0][0][0]]
-        for page, fig in figures_all:
-            if fig.y1 > first_option_row.base - size:
-                return {"status": "image", "why": "figure among the options"}
-
     writer = PartWriter(raster, paper_id, question.number)
+
+    # pictures among the options belong to the option they sit in; each such
+    # option becomes one image of its area
+    first_row = option_segments[0][0][0]
+    option_figures = [
+        (page, fig)
+        for page, fig in figures_all
+        if page > pages[first_row]
+        or (page == pages[first_row] and fig.y1 > rows[first_row].base - size)
+    ]
+    option_boxes = None
+    if option_figures:
+        option_boxes = option_areas(rows, pages, option_segments, marks, size)
+        if option_boxes is None:
+            return {"status": "image", "why": "figure among the options"}
+        for page, fig in option_figures:
+            middle = pymupdf.Point((fig.x0 + fig.x1) / 2, (fig.y0 + fig.y1) / 2)
+            owners = [n for n, (p, box) in enumerate(option_boxes) if p == page and box.contains(middle)]
+            if len(owners) != 1:
+                return {"status": "image", "why": "figure among the options"}
+            p, box = option_boxes[owners[0]]
+            option_boxes[owners[0]] = (p, box | fig)
+        figures_all = [f for f in figures_all if f not in option_figures]
 
     def next_mark_x(row_index, end):
         row = rows[row_index]
         return row.chars[end].x0 if end < len(row.chars) else None
 
     stem = []
+    whole_rows = [r for r, s, e in stem_segments if s == 0 and e == len(rows[r].chars)]
+    header_row = None
+    if whole_rows and whole_rows[-1] == stem_segments[-1][0] and is_header_row(rows[whole_rows[-1]], size):
+        header_row = whole_rows[-1]
+    blocks = find_table_blocks(rows, [r for r in whole_rows if r != header_row], size)
+    in_block = {r: block for block in blocks for r in block}
+    done = set()
+    tables = 0
     for k, (r, s, e) in enumerate(stem_segments):
-        if not any(c.c.strip() for c in rows[r].chars[s:e]):
+        if r in done or not any(c.c.strip() for c in rows[r].chars[s:e]):
+            continue
+        if r == header_row:
+            cells = cells_of(rows[r], size)
+            texts = [row_text(rows[r].chars[a:b])[0] for a, b in cells]
+            stem.append({"t": "table", "rows": [texts], "grid": True, "header": True,
+                         "r": False, "why": ["table"], "box": [pages[r], *(round(v, 2) for v in segment_box(rows[r], 0, len(rows[r].chars), size, None))]})
+            tables += 1
+            continue
+        if r in in_block:
+            block = in_block[r]
+            done.update(block)
+            box = segment_box(rows[block[0]], 0, len(rows[block[0]].chars), size, None)
+            for other in block[1:]:
+                box |= segment_box(rows[other], 0, len(rows[other].chars), size, None)
+            table, why = build_table(rows, block, size)
+            tables += 1
+            record = [pages[r], *(round(v, 2) for v in box)]
+            if table is None:
+                src, w, h = writer.crop(pages[r], grow(box, 1), f"t{k}", transparent=True)
+                stem.append({"t": "img", "src": src, "w": w, "h": h, "em": round(box.height / size, 3),
+                             "drop": 0.0, "block": True, "r": False, "why": ["table", why], "box": record})
+            else:
+                header = bool(re.search(r"\b(Column|List)", " ".join(table[0])))
+                stem.append({"t": "table", "rows": table, "header": header, "grid": False,
+                             "r": False, "why": ["table"] + sorted(why), "box": record})
             continue
         part = make_part(writer, pages[r], rows[r], s, e, size, f"s{k}", next_mark_x(r, e) if e < len(rows[r].chars) else None,
                          ("split",) if e < len(rows[r].chars) else ())
@@ -566,6 +809,19 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
 
     options = []
     for n, segments in enumerate(option_segments):
+        if option_boxes is not None:
+            page, box = option_boxes[n]
+            box = grow(box, 1)
+            src, w, h = writer.crop(page, box, f"o{n + 1}", transparent=False)
+            r0 = rows[segments[0][0]]
+            options.append([{
+                "t": "img", "src": src, "w": w, "h": h,
+                "em": round(box.height / size, 3),
+                "drop": round(max(0.0, box.y1 - r0.base) / size, 3),
+                "invert": False, "r": False, "why": ["picture in the option"],
+                "box": [page, *(round(v, 2) for v in box)],
+            }])
+            continue
         parts = []
         for k, (r, s, e) in enumerate(segments):
             row = rows[r]
@@ -584,6 +840,15 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
                     s += 1
             if s >= e:
                 continue
+            if header_row is not None and len(segments) == 1:
+                cells = cells_of(row, size, s, e)
+                if len(cells) == len(cells_of(rows[header_row], size)):
+                    texts, why = zip(*(row_text(row.chars[a:b]) for a, b in cells))
+                    if not set().union(*why) & {"unsure", "wide gap"}:
+                        parts.append({"t": "table", "rows": [list(texts)], "grid": True, "header": False,
+                                      "r": False, "why": ["table"],
+                                      "box": [pages[r], *(round(v, 2) for v in segment_box(row, s, e, size, next_mark_x(r, e)))]})
+                        continue
             parts.append(make_part(writer, pages[r], row, s, e, size, f"o{n + 1}-{k}", next_mark_x(r, e)))
         if not parts:
             return {"status": "image", "why": f"option {n + 1} is empty"}
@@ -622,6 +887,7 @@ def extract_question(doc, raster, paper_id, question: ParsedQuestion, marks):
     reviewed = all(p["r"] for p in parts) and (figure is None)
     return {
         "status": status,
+        "tables": tables,
         "size": size,
         "stem": stem,
         "figure": figure,

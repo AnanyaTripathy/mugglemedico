@@ -156,7 +156,8 @@ function render(v) {
 }
 function partHtml(p, key) {
   const cls = "part" + (key === sel ? " sel" : "") + (p.r ? "" : " todo")
-  if (p.t === "img") return `<span class="${cls}"><img src="${p.src}" style="height:${p.em * 1.18}em;vertical-align:-${p.drop * 1.18}em"></span>`
+  if (p.t === "table") return `<span class="${cls}" style="display:block"><table style="border-collapse:collapse;margin:6px 0">${p.rows.map((row, i) => `<tr>${row.map(c => `<td style="border:1px solid #cbd5e1;padding:3px 8px;${p.header && i === 0 ? "font-weight:600" : ""}">${render(c)}</td>`).join("")}</tr>`).join("")}</table></span>`
+  if (p.t === "img") return `<span class="${cls}"${p.block ? ' style="display:block"' : ""}><img src="${p.src}" style="height:${p.em * 1.18}em;vertical-align:-${p.drop * 1.18}em"></span>`
   return `<span class="${cls}">${render(p.v)}</span>`
 }
 function keys(q) {

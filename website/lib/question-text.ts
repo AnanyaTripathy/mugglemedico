@@ -82,6 +82,18 @@ function toPart(part: StoredPart): ContentPart | null {
       height: part.h,
       em: part.em,
       drop: part.drop,
+      invert: part.invert !== false,
+      block: part.block === true,
+    }
+  }
+  if (part.t === "table") {
+    const rows = part.rows.map((row) => row.map(renderText))
+    if (rows.some((row) => row.includes(null))) return null
+    return {
+      t: "table",
+      rows: rows as string[][],
+      header: part.header === true,
+      grid: part.grid === true,
     }
   }
   const html = renderText(part.v)
