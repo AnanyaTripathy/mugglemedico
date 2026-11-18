@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0fikb9wnzoilc.css","style"]
+:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1_fg4dlf_ce8h.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"2004","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"papers","h":131136,"c":"$Q2"}]]
+0:{"b":"xIqRibYRNFY1X-RnqJcTB","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

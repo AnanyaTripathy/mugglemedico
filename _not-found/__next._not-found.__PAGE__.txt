@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0de3q_cu0kqoa.js"
+4:"/_next/static/chunks/00l6ctat_rxy5.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"mx-auto max-w-[1120px] px-6 py-[60px] max-[600px]:px-4 max-[600px]:py-10","children":[["$","div",null,{"className":"mb-[10px] text-[12px] font-semibold tracking-[0.5px] text-blue uppercase","children":"Not found"}],["$","h2",null,{"className":"mb-[10px] text-[28px] font-bold tracking-[-0.5px] text-ink max-[600px]:text-[22px]","children":"This page does not exist"}],["$","p",null,{"className":"mb-8 max-w-[520px] text-[15px] text-ink-3","children":"The paper or page you are looking for is not available."}],["$","$Lb",null,{"href":"/","className":"inline-flex cursor-pointer items-center gap-2 rounded-lg bg-blue px-6 py-3 text-[14px] font-semibold text-white no-underline shadow-[0_2px_8px_rgba(26,110,245,0.3)] transition-all hover:-translate-y-px hover:bg-blue-dark hover:shadow-[0_4px_16px_rgba(26,110,245,0.35)] active:translate-y-0","children":"Back to all papers"}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MuggleMedico — Official NEET & AIPMT Previous Year Papers (2000–2026)"}],["$","meta","1",{"name":"description","content":"MuggleMedico — Official NEET & AIPMT Previous Year Papers (2000–2026). Practice authentic papers exactly as published by examination authorities."}],["$","meta","2",{"name":"keywords","content":"NEET previous year papers,AIPMT papers,NEET 2024,NEET 2025,NEET question papers,medical entrance"}],["$","meta","3",{"property":"og:title","content":"MuggleMedico — Official NEET & AIPMT Papers (2000–2026)"}],["$","meta","4",{"property":"og:description","content":"Practice authentic NEET and AIPMT previous year papers exactly as published by the examination authorities."}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"MuggleMedico — Official NEET & AIPMT Papers (2000–2026)"}],["$","meta","7",{"name":"twitter:description","content":"Practice authentic NEET and AIPMT previous year papers exactly as published by the examination authorities."}],["$","link","8",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L14","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"xIqRibYRNFY1X-RnqJcTB"}
+e:null
+17:true
+9:300
+9:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
