@@ -55,7 +55,7 @@ export function AppPromo() {
             ))}
           </div>
           <a
-            href="https://play.google.com/store"
+            href="https://play.google.com/store/apps/details?id=com.BeingAnanya.Mugglemedico"
             target="_blank"
             rel="noopener"
             className="inline-flex cursor-pointer items-center gap-[10px] rounded-lg bg-[#1a6ef5] px-6 py-[13px] text-[14px] font-semibold text-white no-underline transition-all hover:-translate-y-px hover:bg-[#1250b5]"
