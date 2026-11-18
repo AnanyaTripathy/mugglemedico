@@ -165,40 +165,38 @@ const sections = [
 
 export default function TermsAndConditionsPage() {
   return (
-    <main className="min-h-screen bg-white">
-      <header className="bg-blue-50 px-5 py-16 text-center sm:py-20">
+    <main className="min-h-screen bg-white dark:bg-gray-950">
+      <header className="bg-blue-50 px-5 py-16 text-center sm:py-20 dark:bg-gray-900">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-3">
           <p className="text-sm font-semibold tracking-wider text-blue-600 uppercase">
             MuggleMedico
           </p>
 
-          <h1 className="text-3xl font-bold tracking-tight text-gray-900 capitalize sm:text-4xl">
-            Terms and Conditions
+          <h1 className="text-3xl font-bold tracking-tight text-gray-900 capitalize sm:text-4xl dark:text-gray-100">
+            Terms & Conditions
           </h1>
 
-          <p className="text-sm text-muted-foreground">
+          <p className="text-sm text-muted-foreground dark:text-gray-400">
             Last updated: May 24, 2026
           </p>
         </div>
       </header>
-
       <article className="mx-auto w-full max-w-3xl px-5 py-10 sm:px-8 sm:py-14">
-        <div className="space-y-5 text-base leading-7 text-gray-600 sm:space-y-6">
-          <p className="text-gray-700">
+        <div className="space-y-5 text-base leading-7 text-gray-600 sm:space-y-6 dark:text-gray-300">
+          <p className="text-gray-700 dark:text-gray-300">
             Welcome to <b>MuggleMedico</b>, an educational gaming app operated
             by <b>Beyond BTech</b>. These Terms apply to your use of the app on
             the Google Play Store. By downloading, installing, or using the app,
             you agree to these Terms. If you do not agree, please do not use the
             app.
           </p>
-
           {sections.map((section) => (
             <section key={section.title} className="space-y-3">
-              <h2 className="text-lg leading-7 font-bold text-blue-700">
+              <h2 className="text-lg leading-7 font-bold text-blue-700 dark:text-blue-400">
                 {section.title}
               </h2>
 
-              <div className="space-y-3 [&_a]:font-medium [&_a]:underline [&_a]:decoration-blue-300 [&_a]:underline-offset-4 [&_a:hover]:text-blue-700 [&_li]:pl-1 [&_p]:leading-7 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6">
+              <div className="space-y-3 [&_a]:font-medium [&_a]:underline [&_a]:decoration-blue-300 [&_a]:underline-offset-4 [&_a:hover]:text-blue-700 dark:[&_a:hover]:text-blue-300 [&_li]:pl-1 [&_p]:leading-7 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6">
                 {section.content}
               </div>
             </section>
