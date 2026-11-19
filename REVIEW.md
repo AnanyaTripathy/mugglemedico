@@ -46,6 +46,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2017` | http://127.0.0.1:4320/?paper=2017 | [ ] | |
 | `2018` | http://127.0.0.1:4320/?paper=2018 | [ ] | |
 | `2019` | http://127.0.0.1:4320/?paper=2019 | [ ] | Scanned: text read by OCR, nothing pre-approved; check every line against the crop. Q117, Q138, Q177 kept as full image. |
+| `2020` | http://127.0.0.1:4320/?paper=2020 | [ ] | Scanned, booklet H1: text read by OCR, nothing pre-approved; check every line against the crop. Answer key not added yet, so the paper stays hidden. Kept as full image (match tables, structures in options): Q5, Q8, Q14, Q21, Q25, Q38, Q49, Q56, Q60, Q64, Q66, Q68, Q74, Q82, Q84, Q91, Q99, Q101, Q111, Q119, Q124, Q134, Q135, Q142, Q147, Q148, Q150, Q157, Q160, Q172, Q177, Q178. |
 
 ## How many are left
 
@@ -57,5 +58,5 @@ python3 -c "import json,glob,os;[print(f'{os.path.basename(f)[:-5]:14} left: {su
 
 ## Coming later
 
-- `2020` is in source-papers but waits for its answer key
+- `2020` answers: waits for the NTA final key (H1 column)
 - 2021 to 2026 after Ananya sends the papers

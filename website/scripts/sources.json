@@ -338,5 +338,27 @@
         "57": "patch reads 57, OCR gave 37"
       }
     }
+  },
+  "2020": {
+    "pdf": "2020.pdf",
+    "exam": "NEET",
+    "year": 2020,
+    "title": "NEET 2020",
+    "parser": "scanned_columns",
+    "questions": 180,
+    "options": {
+      "pages": [
+        2,
+        21
+      ],
+      "columns": 2,
+      "key": "pending",
+      "checked": {
+        "51": "patch reads 51, OCR gave 1",
+        "52": "patch reads 52, OCR gave 2",
+        "54": "patch reads 54, OCR gave 4",
+        "55": "patch reads 55, OCR gave 5"
+      }
+    }
   }
 }

@@ -184,6 +184,8 @@ class Column:
     def find_text_left(self):
         """Most lines start at the text edge; numbers sit left of it."""
         starts = []
+        lines = []  # leftmost start of each block of ink rows (one per line)
+        line = None
         for y in range(self.top, self.bottom):
             x0, x1 = int(self.left(y)), int(self.right(y))
             row = self.img[y, x0:x1] < DARK
@@ -191,11 +193,27 @@ class Column:
             pair = row[:-1] & row[1:]
             hits = np.flatnonzero(pair)
             if len(hits):
-                starts.append(x0 + hits[0] - self.shift(y))
+                start = x0 + hits[0] - self.shift(y)
+                starts.append(start)
+                line = start if line is None else min(line, start)
+            elif line is not None:
+                lines.append(line)
+                line = None
+        if line is not None:
+            lines.append(line)
         if not starts:
             return False
-        bins = np.bincount((np.array(starts) // 4).astype(int))
-        self.text_left = float(np.argmax(bins) * 4)
+
+        def mode(values):
+            bins = np.bincount((np.array(values) // 4).astype(int))
+            return float(np.argmax(bins) * 4)
+
+        self.text_left = mode(starts)
+        # a column of tall figures or indented lists outvotes the text edge
+        # when every pixel row counts; then one vote per line is right
+        by_line = mode(lines)
+        if abs(by_line - self.text_left) > NUMBER_ALIGN * PT:
+            self.text_left = by_line
         return True
 
     def find_numbers(self):

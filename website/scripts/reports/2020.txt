@@ -1,0 +1,44 @@
+Paper 2020: NEET 2020
+Source: 2020.pdf
+Crop check (OCR of top and bottom): 180 ok, 0 failed
+Parser: scanned_columns
+  page 2: rule x 307-307 pt, y 79-744 pt
+  page 3: rule x 307-307 pt, y 79-744 pt
+  page 4: rule x 307-307 pt, y 79-744 pt
+  page 5: rule x 307-307 pt, y 79-744 pt
+  page 6: rule x 307-307 pt, y 79-744 pt
+  page 7: rule x 307-307 pt, y 79-744 pt
+  page 8: rule x 307-307 pt, y 79-744 pt
+  page 9: rule x 307-307 pt, y 79-744 pt
+  page 10: rule x 307-307 pt, y 79-744 pt
+  page 11: rule x 307-307 pt, y 79-744 pt
+  page 12: rule x 307-307 pt, y 79-744 pt
+  page 13: rule x 307-307 pt, y 79-744 pt
+  page 14: rule x 307-307 pt, y 79-744 pt
+  page 15: rule x 307-307 pt, y 79-744 pt
+  page 16: rule x 307-307 pt, y 79-744 pt
+  page 17: rule x 307-307 pt, y 79-744 pt
+  page 18: rule x 307-307 pt, y 79-744 pt
+  page 19: rule x 307-307 pt, y 79-744 pt
+  page 20: rule x 307-307 pt, y 79-744 pt
+  page 21: rule x 307-307 pt, y 79-744 pt
+  numbers start 26.2 pt left of the text; ignored elsewhere in the gutter: none
+  number patches: 180, read by OCR: 171
+  not read, filled in between two read numbers: Q5, Q34, Q71, Q77, Q81
+  misread by OCR, checked by eye: Q51 (read as 1): patch reads 51, OCR gave 1; Q52 (read as 2): patch reads 52, OCR gave 2; Q54 (read as 4): patch reads 54, OCR gave 4; Q55 (read as 5): patch reads 55, OCR gave 5
+  answer key: pending, no answers
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : pending, no key yet
+Answers not mapped : none
+Image size (px)    : width 283-491, height 151-924, median height 236
+Image files        : 5.1 MB
+Split over columns : none
+No (1)-(4) in text : not checked on a scan; see the figure sheet
+
+Errors (0)
+Warnings (0)
+
+Result: OK (held: answer key pending, not shown on the site)
