@@ -529,7 +529,12 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
             marks.append((real[0], number))
         marks.sort()
         for y, number in marks:
-            y_start = max(upright.top, y - int(START_PAD * PT))
+            y_start = reach_up(upright, max(upright.top, y - int(START_PAD * PT)), cursor)
+            if y_start < y - int(START_PAD * PT):
+                result.notes.append(
+                    f"Q{number} starts {(y - int(START_PAD * PT) - y_start) / PT:.0f} pt above its number "
+                    "(a figure or label printed above it)"
+                )
             if current is not None:
                 add_piece(current, upright, cursor, y_start)
             current = ParsedQuestion(number)
@@ -627,6 +632,58 @@ def upright_column(doc, column: Column, angle: float, cache: dict):
     return upright, None
 
 
+REACH_GAP = 5  # points; blank rows between two questions are at least this many
+REACH_MAX = 40  # points; furthest a question may start above its number
+REACH_INDENT = 40  # points right of the text edge such ink must start (options start at ~28)
+REACH_TALL = 4  # points; such ink is at least this tall (a label), not specks
+REACH_INK = 80  # dark pixels at least
+
+
+def reach_up(column: Column, y: int, floor: int) -> int:
+    """Where a question really starts: a figure or its label may be printed
+    above the number. When ink touches the rows just above y, move up through
+    it (gaps smaller than REACH_GAP are inside the question) to the next
+    blank gap. Never above floor (the start of the previous question)."""
+    x0 = int(max(column.left(y), 0))
+    x1 = int(column.right(y))
+    gap = int(REACH_GAP * PT)
+    limit = max(floor, y - int(REACH_MAX * PT))
+    rows = (column.img[limit:y, x0:x1] < DARK).sum(axis=1) >= 2
+    top = y
+    blank = 0
+    for k in range(len(rows) - 1, -1, -1):
+        if rows[k]:
+            top = limit + k
+            blank = 0
+        else:
+            blank += 1
+            if blank >= gap:
+                break
+    else:
+        return y  # no clear gap within reach: keep the number as the start
+    if top >= y:
+        return y
+    # a line of the previous question starts at the text edge (or at its
+    # option text); a label or figure of this one starts well right of it
+    block = column.img[top:y, x0:x1] < DARK
+    if not label_above(block, x0, column.text_left):
+        return y
+    return max(limit, top - int(START_PAD * PT))
+
+
+def label_above(block: np.ndarray, x0: float, text_left: float) -> bool:
+    """Is this ink (rows above a number) a label or figure of the question?
+    It must be as tall as text, not specks, and start well right of the text
+    edge, where no line of the previous question starts."""
+    if block.sum() < REACH_INK:
+        return False
+    runs = row_runs(block.sum(axis=1) >= 2, int(ROW_MERGE * PT))
+    if not any(b - a >= REACH_TALL * PT for a, b in runs):
+        return False
+    cols = np.flatnonzero(block.sum(axis=0) >= 2)
+    return bool(len(cols)) and x0 + cols[0] >= text_left + REACH_INDENT * PT
+
+
 def add_piece(question: ParsedQuestion, column: Column, y0: int, y1: int):
     if (y1 - y0) / PT < MIN_PIECE:
         return
@@ -705,6 +762,15 @@ def gutter_numbers(img: np.ndarray, gutter: int, work: Path, name: str):
     return found
 
 
+def first_gutter_row(img: np.ndarray, gutter: int, top: int, reach: int) -> int | None:
+    """First row from top with a number-sized blob of ink in the gutter."""
+    flags = ((img[top : top + reach, :gutter] < DARK).sum(axis=1)) >= 2
+    for y0, y1 in row_runs(flags, int(ROW_MERGE * PT)):
+        if (y1 - y0) / PT >= NUMBER_MIN:
+            return top + y0
+    return None
+
+
 def line_text(img: np.ndarray, digits: bool = False) -> str:
     """tesseract text of one strip, as a single line; digits only if asked."""
     big = Image.fromarray(img)
@@ -748,6 +814,14 @@ def check_question(doc, question: ParsedQuestion, next_number: int | None, work:
         line = int(CHECK_LINE * PT)
         name = f"q{number}-{k}"
 
+        if k == 0:
+            # a label or figure may sit above the number; anything else above
+            # it (a line of the previous question) fails below
+            row = first_gutter_row(img, gutter, top, int(REACH_MAX * PT))
+            if row is not None and row - top > line // 3:
+                above = img[top:row] < DARK
+                if label_above(above, 0, gutter + GUTTER_CLEAR * PT):
+                    top = max(top, row - int(START_PAD * PT))
         head = img[top : top + line]
         head_numbers = [v for y, v in gutter_numbers(head, gutter, work, name + "t") if y < line // 2]
         text = line_text(head)

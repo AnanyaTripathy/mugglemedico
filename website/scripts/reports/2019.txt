@@ -47,13 +47,14 @@ Parser: scanned_columns
   number patches: 180, read by OCR: 176
   not read, filled in between two read numbers: Q31, Q157
   misread by OCR, checked by eye: Q54 (read as 4): patch reads 54, OCR gave 4; Q57 (read as 37): patch reads 57, OCR gave 37
+  Q137 starts 10 pt above its number (a figure or label printed above it)
 
 Questions expected : 180
 Questions found    : 180
 Missing numbers    : none
 Answers in key     : 180
 Answers not mapped : none
-Image size (px)    : width 341-582, height 152-1037, median height 265
+Image size (px)    : width 341-582, height 152-1037, median height 264
 Image files        : 4.4 MB
 Split over columns : none
 No (1)-(4) in text : not checked on a scan; see the figure sheet

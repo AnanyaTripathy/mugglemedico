@@ -19,6 +19,9 @@ A part is approved automatically only when it is plain text: no sub or
 superscript, no symbol from a symbol font, and not cut out of a longer line.
 Everything else waits for scripts/review_server.py.
 
+Scanned papers (no text layer) are read with tesseract instead; see
+scanned_text.py.
+
 Output: data/text/<id>.json and small images in public/papers/<id>/parts/.
 Review decisions already in data/text/<id>.json are kept when the extracted
 part is unchanged.
@@ -1039,6 +1042,11 @@ def keep_reviews(old: dict | None, new: dict) -> dict:
 def process(paper_id: str) -> int:
     sources = cp.load_json(cp.SCRIPTS / "sources.json", {})
     source = sources[paper_id]
+    if source["parser"] == cp.scanned_columns.NAME:
+        # no text layer: read with tesseract, nothing approved automatically
+        import scanned_text
+
+        return scanned_text.process(paper_id, source)
     doc, raster, result = cp.parse_paper(paper_id, source)
     if doc is None:
         print(f"{paper_id}: could not read the paper")

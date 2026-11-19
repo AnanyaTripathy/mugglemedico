@@ -55,7 +55,9 @@ def open_pdf(paper_id: str) -> pymupdf.Document:
     path = cp.SOURCE_DIR / source["pdf"]
     if paper_id in cp.load_json(cp.SCRIPTS / "watermarks.json", {}):
         path = cp.CLEAN_DIR / f"{paper_id}.pdf"
-    return pymupdf.open(path)
+    parser = cp.PARSERS.get(source["parser"])
+    # scanned papers: part boxes are on the upright copy of each page
+    return cp.open_paper(path, parser, source) if parser else pymupdf.open(path)
 
 
 def all_parts(question: dict):

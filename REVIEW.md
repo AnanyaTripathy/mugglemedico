@@ -45,7 +45,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2016-phase-2` | http://127.0.0.1:4320/?paper=2016-phase-2 | [ ] | |
 | `2017` | http://127.0.0.1:4320/?paper=2017 | [ ] | |
 | `2018` | http://127.0.0.1:4320/?paper=2018 | [ ] | |
-| `2019` | — | [ ] | Scanned paper: crops only, no text to review. Check Q31, Q157 (number filled in, not read by OCR) and Q54, Q57 (OCR misread, checked by eye). |
+| `2019` | http://127.0.0.1:4320/?paper=2019 | [ ] | Scanned: text read by OCR, nothing pre-approved; check every line against the crop. Q117, Q138, Q177 kept as full image. |
 
 ## How many are left
 
