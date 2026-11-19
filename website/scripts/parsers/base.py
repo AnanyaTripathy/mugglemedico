@@ -23,11 +23,15 @@ class Piece:
     """One rectangular part of a question, in PDF points on one page.
 
     masks are areas inside rect that are painted white, for text of the
-    previous question that sits beside a figure of this one."""
+    previous question that sits beside a figure of this one.
+
+    text_left is the x (points) where the question text starts, for layouts
+    that print the number in a gutter left of it; None otherwise."""
 
     page: int
     rect: pymupdf.Rect
     masks: list[pymupdf.Rect] = field(default_factory=list)
+    text_left: float | None = None
 
 
 @dataclass

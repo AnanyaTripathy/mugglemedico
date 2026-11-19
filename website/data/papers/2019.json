@@ -11,8 +11,8 @@
       "subject": "biology",
       "number": 1,
       "image": "/papers/2019/q1.webp",
-      "width": 507,
-      "height": 249,
+      "width": 509,
+      "height": 260,
       "correct": 3
     },
     {
@@ -22,8 +22,8 @@
       "subject": "biology",
       "number": 2,
       "image": "/papers/2019/q2.webp",
-      "width": 503,
-      "height": 332,
+      "width": 502,
+      "height": 331,
       "correct": 4
     },
     {
@@ -33,8 +33,8 @@
       "subject": "biology",
       "number": 3,
       "image": "/papers/2019/q3.webp",
-      "width": 502,
-      "height": 331,
+      "width": 501,
+      "height": 326,
       "correct": 4
     },
     {
@@ -44,8 +44,8 @@
       "subject": "biology",
       "number": 4,
       "image": "/papers/2019/q4.webp",
-      "width": 582,
-      "height": 239,
+      "width": 581,
+      "height": 238,
       "correct": 3
     },
     {
@@ -56,7 +56,7 @@
       "number": 5,
       "image": "/papers/2019/q5.webp",
       "width": 582,
-      "height": 236,
+      "height": 255,
       "correct": 1
     },
     {
@@ -66,8 +66,8 @@
       "subject": "biology",
       "number": 6,
       "image": "/papers/2019/q6.webp",
-      "width": 505,
-      "height": 232,
+      "width": 543,
+      "height": 244,
       "correct": 4
     },
     {
@@ -77,8 +77,8 @@
       "subject": "biology",
       "number": 7,
       "image": "/papers/2019/q7.webp",
-      "width": 546,
-      "height": 199,
+      "width": 508,
+      "height": 196,
       "correct": 4
     },
     {
@@ -89,7 +89,7 @@
       "number": 8,
       "image": "/papers/2019/q8.webp",
       "width": 492,
-      "height": 221,
+      "height": 202,
       "correct": 4
     },
     {
@@ -100,7 +100,7 @@
       "number": 9,
       "image": "/papers/2019/q9.webp",
       "width": 492,
-      "height": 212,
+      "height": 199,
       "correct": 4
     },
     {
@@ -111,7 +111,7 @@
       "number": 10,
       "image": "/papers/2019/q10.webp",
       "width": 491,
-      "height": 266,
+      "height": 243,
       "correct": 2
     },
     {
@@ -121,8 +121,8 @@
       "subject": "biology",
       "number": 11,
       "image": "/papers/2019/q11.webp",
-      "width": 530,
-      "height": 348,
+      "width": 491,
+      "height": 274,
       "correct": 1
     },
     {
@@ -132,8 +132,8 @@
       "subject": "biology",
       "number": 12,
       "image": "/papers/2019/q12.webp",
-      "width": 555,
-      "height": 219,
+      "width": 549,
+      "height": 216,
       "correct": 2
     },
     {
@@ -143,8 +143,8 @@
       "subject": "biology",
       "number": 13,
       "image": "/papers/2019/q13.webp",
-      "width": 498,
-      "height": 230,
+      "width": 506,
+      "height": 234,
       "correct": 4
     },
     {
@@ -155,7 +155,7 @@
       "number": 14,
       "image": "/papers/2019/q14.webp",
       "width": 498,
-      "height": 211,
+      "height": 193,
       "correct": 1
     },
     {
@@ -166,7 +166,7 @@
       "number": 15,
       "image": "/papers/2019/q15.webp",
       "width": 499,
-      "height": 230,
+      "height": 191,
       "correct": 2
     },
     {
@@ -176,8 +176,8 @@
       "subject": "biology",
       "number": 16,
       "image": "/papers/2019/q16.webp",
-      "width": 572,
-      "height": 231,
+      "width": 499,
+      "height": 212,
       "correct": 4
     },
     {
@@ -188,7 +188,7 @@
       "number": 17,
       "image": "/papers/2019/q17.webp",
       "width": 572,
-      "height": 260,
+      "height": 285,
       "correct": 2
     },
     {
@@ -198,8 +198,8 @@
       "subject": "biology",
       "number": 18,
       "image": "/papers/2019/q18.webp",
-      "width": 496,
-      "height": 255,
+      "width": 526,
+      "height": 269,
       "correct": 4
     },
     {
@@ -209,8 +209,8 @@
       "subject": "biology",
       "number": 19,
       "image": "/papers/2019/q19.webp",
-      "width": 526,
-      "height": 252,
+      "width": 493,
+      "height": 218,
       "correct": 4
     },
     {
@@ -220,8 +220,8 @@
       "subject": "biology",
       "number": 20,
       "image": "/papers/2019/q20.webp",
-      "width": 506,
-      "height": 196,
+      "width": 468,
+      "height": 234,
       "correct": 2
     },
     {
@@ -231,8 +231,8 @@
       "subject": "biology",
       "number": 21,
       "image": "/papers/2019/q21.webp",
-      "width": 506,
-      "height": 256,
+      "width": 494,
+      "height": 258,
       "correct": 3
     },
     {
@@ -242,8 +242,8 @@
       "subject": "biology",
       "number": 22,
       "image": "/papers/2019/q22.webp",
-      "width": 550,
-      "height": 410,
+      "width": 494,
+      "height": 370,
       "correct": 1
     },
     {
@@ -253,8 +253,8 @@
       "subject": "biology",
       "number": 23,
       "image": "/papers/2019/q23.webp",
-      "width": 510,
-      "height": 255,
+      "width": 512,
+      "height": 254,
       "correct": 2
     },
     {
@@ -264,7 +264,7 @@
       "subject": "biology",
       "number": 24,
       "image": "/papers/2019/q24.webp",
-      "width": 500,
+      "width": 499,
       "height": 301,
       "correct": 4
     },
@@ -275,8 +275,8 @@
       "subject": "biology",
       "number": 25,
       "image": "/papers/2019/q25.webp",
-      "width": 498,
-      "height": 378,
+      "width": 499,
+      "height": 380,
       "correct": 1
     },
     {
@@ -287,7 +287,7 @@
       "number": 26,
       "image": "/papers/2019/q26.webp",
       "width": 580,
-      "height": 291,
+      "height": 297,
       "correct": 1
     },
     {
@@ -297,8 +297,8 @@
       "subject": "biology",
       "number": 27,
       "image": "/papers/2019/q27.webp",
-      "width": 448,
-      "height": 140,
+      "width": 579,
+      "height": 178,
       "correct": 2
     },
     {
@@ -342,7 +342,7 @@
       "number": 31,
       "image": "/papers/2019/q31.webp",
       "width": 514,
-      "height": 371,
+      "height": 350,
       "correct": 4
     },
     {
@@ -353,7 +353,7 @@
       "number": 32,
       "image": "/papers/2019/q32.webp",
       "width": 518,
-      "height": 196,
+      "height": 197,
       "correct": 3
     },
     {
@@ -375,7 +375,7 @@
       "number": 34,
       "image": "/papers/2019/q34.webp",
       "width": 517,
-      "height": 249,
+      "height": 219,
       "correct": 3
     },
     {
@@ -386,7 +386,7 @@
       "number": 35,
       "image": "/papers/2019/q35.webp",
       "width": 519,
-      "height": 243,
+      "height": 244,
       "correct": 3
     },
     {
@@ -407,7 +407,7 @@
       "subject": "biology",
       "number": 37,
       "image": "/papers/2019/q37.webp",
-      "width": 518,
+      "width": 550,
       "height": 258,
       "correct": 2
     },
@@ -418,8 +418,8 @@
       "subject": "biology",
       "number": 38,
       "image": "/papers/2019/q38.webp",
-      "width": 547,
-      "height": 281,
+      "width": 514,
+      "height": 306,
       "correct": 1
     },
     {
@@ -430,7 +430,7 @@
       "number": 39,
       "image": "/papers/2019/q39.webp",
       "width": 511,
-      "height": 343,
+      "height": 341,
       "correct": 2
     },
     {
@@ -451,8 +451,8 @@
       "subject": "biology",
       "number": 41,
       "image": "/papers/2019/q41.webp",
-      "width": 519,
-      "height": 230,
+      "width": 508,
+      "height": 218,
       "correct": 2
     },
     {
@@ -463,7 +463,7 @@
       "number": 42,
       "image": "/papers/2019/q42.webp",
       "width": 512,
-      "height": 306,
+      "height": 303,
       "correct": 2
     },
     {
@@ -474,7 +474,7 @@
       "number": 43,
       "image": "/papers/2019/q43.webp",
       "width": 512,
-      "height": 282,
+      "height": 233,
       "correct": 2
     },
     {
@@ -485,7 +485,7 @@
       "number": 44,
       "image": "/papers/2019/q44.webp",
       "width": 512,
-      "height": 350,
+      "height": 348,
       "correct": 2
     },
     {
@@ -496,7 +496,7 @@
       "number": 45,
       "image": "/papers/2019/q45.webp",
       "width": 513,
-      "height": 486,
+      "height": 491,
       "correct": 3
     },
     {
@@ -506,8 +506,8 @@
       "subject": "biology",
       "number": 46,
       "image": "/papers/2019/q46.webp",
-      "width": 552,
-      "height": 210,
+      "width": 561,
+      "height": 229,
       "correct": 3
     },
     {
@@ -517,8 +517,8 @@
       "subject": "biology",
       "number": 47,
       "image": "/papers/2019/q47.webp",
-      "width": 563,
-      "height": 333,
+      "width": 562,
+      "height": 353,
       "correct": 2
     },
     {
@@ -529,7 +529,7 @@
       "number": 48,
       "image": "/papers/2019/q48.webp",
       "width": 511,
-      "height": 564,
+      "height": 589,
       "correct": 1
     },
     {
@@ -539,8 +539,8 @@
       "subject": "biology",
       "number": 49,
       "image": "/papers/2019/q49.webp",
-      "width": 509,
-      "height": 223,
+      "width": 508,
+      "height": 222,
       "correct": 1
     },
     {
@@ -550,8 +550,8 @@
       "subject": "biology",
       "number": 50,
       "image": "/papers/2019/q50.webp",
-      "width": 512,
-      "height": 295,
+      "width": 513,
+      "height": 279,
       "correct": 3
     },
     {
@@ -561,8 +561,8 @@
       "subject": "biology",
       "number": 51,
       "image": "/papers/2019/q51.webp",
-      "width": 504,
-      "height": 286,
+      "width": 513,
+      "height": 283,
       "correct": 1
     },
     {
@@ -572,8 +572,8 @@
       "subject": "biology",
       "number": 52,
       "image": "/papers/2019/q52.webp",
-      "width": 512,
-      "height": 287,
+      "width": 513,
+      "height": 238,
       "correct": 3
     },
     {
@@ -584,7 +584,7 @@
       "number": 53,
       "image": "/papers/2019/q53.webp",
       "width": 512,
-      "height": 286,
+      "height": 262,
       "correct": 4
     },
     {
@@ -595,7 +595,7 @@
       "number": 54,
       "image": "/papers/2019/q54.webp",
       "width": 566,
-      "height": 267,
+      "height": 282,
       "correct": 4
     },
     {
@@ -606,7 +606,7 @@
       "number": 55,
       "image": "/papers/2019/q55.webp",
       "width": 533,
-      "height": 357,
+      "height": 331,
       "correct": 2
     },
     {
@@ -617,7 +617,7 @@
       "number": 56,
       "image": "/papers/2019/q56.webp",
       "width": 522,
-      "height": 627,
+      "height": 586,
       "correct": 4
     },
     {
@@ -628,7 +628,7 @@
       "number": 57,
       "image": "/papers/2019/q57.webp",
       "width": 513,
-      "height": 237,
+      "height": 201,
       "correct": 2
     },
     {
@@ -639,7 +639,7 @@
       "number": 58,
       "image": "/papers/2019/q58.webp",
       "width": 513,
-      "height": 217,
+      "height": 219,
       "correct": 4
     },
     {
@@ -649,8 +649,8 @@
       "subject": "biology",
       "number": 59,
       "image": "/papers/2019/q59.webp",
-      "width": 557,
-      "height": 220,
+      "width": 556,
+      "height": 266,
       "correct": 4
     },
     {
@@ -661,7 +661,7 @@
       "number": 60,
       "image": "/papers/2019/q60.webp",
       "width": 514,
-      "height": 238,
+      "height": 284,
       "correct": 3
     },
     {
@@ -672,7 +672,7 @@
       "number": 61,
       "image": "/papers/2019/q61.webp",
       "width": 512,
-      "height": 310,
+      "height": 306,
       "correct": 3
     },
     {
@@ -704,7 +704,7 @@
       "subject": "biology",
       "number": 64,
       "image": "/papers/2019/q64.webp",
-      "width": 567,
+      "width": 566,
       "height": 273,
       "correct": 1
     },
@@ -760,7 +760,7 @@
       "number": 69,
       "image": "/papers/2019/q69.webp",
       "width": 521,
-      "height": 470,
+      "height": 439,
       "correct": 3
     },
     {
@@ -771,7 +771,7 @@
       "number": 70,
       "image": "/papers/2019/q70.webp",
       "width": 462,
-      "height": 205,
+      "height": 197,
       "correct": 4
     },
     {
@@ -782,7 +782,7 @@
       "number": 71,
       "image": "/papers/2019/q71.webp",
       "width": 516,
-      "height": 295,
+      "height": 251,
       "correct": 3
     },
     {
@@ -793,7 +793,7 @@
       "number": 72,
       "image": "/papers/2019/q72.webp",
       "width": 517,
-      "height": 256,
+      "height": 223,
       "correct": 4
     },
     {
@@ -804,7 +804,7 @@
       "number": 73,
       "image": "/papers/2019/q73.webp",
       "width": 517,
-      "height": 249,
+      "height": 250,
       "correct": 2
     },
     {
@@ -815,7 +815,7 @@
       "number": 74,
       "image": "/papers/2019/q74.webp",
       "width": 563,
-      "height": 240,
+      "height": 229,
       "correct": 3
     },
     {
@@ -858,8 +858,8 @@
       "subject": "biology",
       "number": 78,
       "image": "/papers/2019/q78.webp",
-      "width": 513,
-      "height": 271,
+      "width": 506,
+      "height": 252,
       "correct": 2
     },
     {
@@ -869,8 +869,8 @@
       "subject": "biology",
       "number": 79,
       "image": "/papers/2019/q79.webp",
-      "width": 516,
-      "height": 377,
+      "width": 515,
+      "height": 374,
       "correct": 2
     },
     {
@@ -880,8 +880,8 @@
       "subject": "biology",
       "number": 80,
       "image": "/papers/2019/q80.webp",
-      "width": 508,
-      "height": 550,
+      "width": 507,
+      "height": 551,
       "correct": 2
     },
     {
@@ -891,8 +891,8 @@
       "subject": "biology",
       "number": 81,
       "image": "/papers/2019/q81.webp",
-      "width": 506,
-      "height": 460,
+      "width": 508,
+      "height": 473,
       "correct": 3
     },
     {
@@ -925,7 +925,7 @@
       "number": 84,
       "image": "/papers/2019/q84.webp",
       "width": 341,
-      "height": 190,
+      "height": 166,
       "correct": 3
     },
     {
@@ -936,7 +936,7 @@
       "number": 85,
       "image": "/papers/2019/q85.webp",
       "width": 520,
-      "height": 446,
+      "height": 448,
       "correct": 2
     },
     {
@@ -1002,7 +1002,7 @@
       "number": 91,
       "image": "/papers/2019/q91.webp",
       "width": 518,
-      "height": 208,
+      "height": 209,
       "correct": 3
     },
     {
@@ -1013,7 +1013,7 @@
       "number": 92,
       "image": "/papers/2019/q92.webp",
       "width": 527,
-      "height": 307,
+      "height": 303,
       "correct": 4
     },
     {
@@ -1023,8 +1023,8 @@
       "subject": "chemistry",
       "number": 93,
       "image": "/papers/2019/q93.webp",
-      "width": 512,
-      "height": 206,
+      "width": 526,
+      "height": 214,
       "correct": 1
     },
     {
@@ -1035,7 +1035,7 @@
       "number": 94,
       "image": "/papers/2019/q94.webp",
       "width": 535,
-      "height": 200,
+      "height": 213,
       "correct": 1
     },
     {
@@ -1046,7 +1046,7 @@
       "number": 95,
       "image": "/papers/2019/q95.webp",
       "width": 516,
-      "height": 235,
+      "height": 228,
       "correct": 2
     },
     {
@@ -1057,7 +1057,7 @@
       "number": 96,
       "image": "/papers/2019/q96.webp",
       "width": 512,
-      "height": 199,
+      "height": 194,
       "correct": 1
     },
     {
@@ -1079,7 +1079,7 @@
       "number": 98,
       "image": "/papers/2019/q98.webp",
       "width": 510,
-      "height": 208,
+      "height": 196,
       "correct": 3
     },
     {
@@ -1090,7 +1090,7 @@
       "number": 99,
       "image": "/papers/2019/q99.webp",
       "width": 511,
-      "height": 290,
+      "height": 264,
       "correct": 1
     },
     {
@@ -1101,7 +1101,7 @@
       "number": 100,
       "image": "/papers/2019/q100.webp",
       "width": 513,
-      "height": 290,
+      "height": 258,
       "correct": 3
     },
     {
@@ -1112,7 +1112,7 @@
       "number": 101,
       "image": "/papers/2019/q101.webp",
       "width": 512,
-      "height": 220,
+      "height": 195,
       "correct": 4
     },
     {
@@ -1123,7 +1123,7 @@
       "number": 102,
       "image": "/papers/2019/q102.webp",
       "width": 512,
-      "height": 218,
+      "height": 193,
       "correct": 1
     },
     {
@@ -1134,7 +1134,7 @@
       "number": 103,
       "image": "/papers/2019/q103.webp",
       "width": 513,
-      "height": 433,
+      "height": 435,
       "correct": 2
     },
     {
@@ -1145,7 +1145,7 @@
       "number": 104,
       "image": "/papers/2019/q104.webp",
       "width": 545,
-      "height": 643,
+      "height": 632,
       "correct": 3
     },
     {
@@ -1178,7 +1178,7 @@
       "number": 107,
       "image": "/papers/2019/q107.webp",
       "width": 507,
-      "height": 216,
+      "height": 202,
       "correct": 4
     },
     {
@@ -1189,7 +1189,7 @@
       "number": 108,
       "image": "/papers/2019/q108.webp",
       "width": 517,
-      "height": 235,
+      "height": 231,
       "correct": 1
     },
     {
@@ -1200,7 +1200,7 @@
       "number": 109,
       "image": "/papers/2019/q109.webp",
       "width": 515,
-      "height": 364,
+      "height": 315,
       "correct": 2
     },
     {
@@ -1211,7 +1211,7 @@
       "number": 110,
       "image": "/papers/2019/q110.webp",
       "width": 508,
-      "height": 224,
+      "height": 221,
       "correct": 2
     },
     {
@@ -1221,8 +1221,8 @@
       "subject": "chemistry",
       "number": 111,
       "image": "/papers/2019/q111.webp",
-      "width": 512,
-      "height": 418,
+      "width": 391,
+      "height": 412,
       "correct": 3
     },
     {
@@ -1232,8 +1232,8 @@
       "subject": "chemistry",
       "number": 112,
       "image": "/papers/2019/q112.webp",
-      "width": 531,
-      "height": 242,
+      "width": 512,
+      "height": 226,
       "correct": 3
     },
     {
@@ -1244,7 +1244,7 @@
       "number": 113,
       "image": "/papers/2019/q113.webp",
       "width": 511,
-      "height": 257,
+      "height": 249,
       "correct": 3
     },
     {
@@ -1254,8 +1254,8 @@
       "subject": "chemistry",
       "number": 114,
       "image": "/papers/2019/q114.webp",
-      "width": 510,
-      "height": 581,
+      "width": 509,
+      "height": 541,
       "correct": 1
     },
     {
@@ -1266,7 +1266,7 @@
       "number": 115,
       "image": "/papers/2019/q115.webp",
       "width": 510,
-      "height": 257,
+      "height": 228,
       "correct": 3
     },
     {
@@ -1277,7 +1277,7 @@
       "number": 116,
       "image": "/papers/2019/q116.webp",
       "width": 510,
-      "height": 326,
+      "height": 330,
       "correct": 1
     },
     {
@@ -1287,8 +1287,8 @@
       "subject": "chemistry",
       "number": 117,
       "image": "/papers/2019/q117.webp",
-      "width": 522,
-      "height": 348,
+      "width": 521,
+      "height": 347,
       "correct": 2
     },
     {
@@ -1331,8 +1331,8 @@
       "subject": "chemistry",
       "number": 121,
       "image": "/papers/2019/q121.webp",
-      "width": 530,
-      "height": 215,
+      "width": 510,
+      "height": 200,
       "correct": 4
     },
     {
@@ -1342,7 +1342,7 @@
       "subject": "chemistry",
       "number": 122,
       "image": "/papers/2019/q122.webp",
-      "width": 517,
+      "width": 510,
       "height": 209,
       "correct": 4
     },
@@ -1353,7 +1353,7 @@
       "subject": "chemistry",
       "number": 123,
       "image": "/papers/2019/q123.webp",
-      "width": 511,
+      "width": 517,
       "height": 209,
       "correct": 1
     },
@@ -1376,7 +1376,7 @@
       "number": 125,
       "image": "/papers/2019/q125.webp",
       "width": 464,
-      "height": 158,
+      "height": 162,
       "correct": 4
     },
     {
@@ -1387,7 +1387,7 @@
       "number": 126,
       "image": "/papers/2019/q126.webp",
       "width": 512,
-      "height": 191,
+      "height": 214,
       "correct": 1
     },
     {
@@ -1398,7 +1398,7 @@
       "number": 127,
       "image": "/papers/2019/q127.webp",
       "width": 510,
-      "height": 266,
+      "height": 300,
       "correct": 4
     },
     {
@@ -1409,7 +1409,7 @@
       "number": 128,
       "image": "/papers/2019/q128.webp",
       "width": 511,
-      "height": 270,
+      "height": 293,
       "correct": 4
     },
     {
@@ -1420,7 +1420,7 @@
       "number": 129,
       "image": "/papers/2019/q129.webp",
       "width": 509,
-      "height": 220,
+      "height": 234,
       "correct": 2
     },
     {
@@ -1431,7 +1431,7 @@
       "number": 130,
       "image": "/papers/2019/q130.webp",
       "width": 509,
-      "height": 409,
+      "height": 402,
       "correct": 1
     },
     {
@@ -1442,7 +1442,7 @@
       "number": 131,
       "image": "/papers/2019/q131.webp",
       "width": 550,
-      "height": 323,
+      "height": 325,
       "correct": 3
     },
     {
@@ -1452,8 +1452,8 @@
       "subject": "chemistry",
       "number": 132,
       "image": "/papers/2019/q132.webp",
-      "width": 523,
-      "height": 1070,
+      "width": 521,
+      "height": 1037,
       "correct": 2
     },
     {
@@ -1464,7 +1464,7 @@
       "number": 133,
       "image": "/papers/2019/q133.webp",
       "width": 512,
-      "height": 217,
+      "height": 189,
       "correct": 3
     },
     {
@@ -1475,7 +1475,7 @@
       "number": 134,
       "image": "/papers/2019/q134.webp",
       "width": 517,
-      "height": 264,
+      "height": 237,
       "correct": 3
     },
     {
@@ -1486,7 +1486,7 @@
       "number": 135,
       "image": "/papers/2019/q135.webp",
       "width": 511,
-      "height": 255,
+      "height": 213,
       "correct": 2
     },
     {
@@ -1497,7 +1497,7 @@
       "number": 136,
       "image": "/papers/2019/q136.webp",
       "width": 512,
-      "height": 286,
+      "height": 282,
       "correct": 3
     },
     {
@@ -1508,7 +1508,7 @@
       "number": 137,
       "image": "/papers/2019/q137.webp",
       "width": 562,
-      "height": 438,
+      "height": 432,
       "correct": 3
     },
     {
@@ -1519,7 +1519,7 @@
       "number": 138,
       "image": "/papers/2019/q138.webp",
       "width": 523,
-      "height": 679,
+      "height": 643,
       "correct": 2
     },
     {
@@ -1530,7 +1530,7 @@
       "number": 139,
       "image": "/papers/2019/q139.webp",
       "width": 518,
-      "height": 381,
+      "height": 339,
       "correct": 2
     },
     {
@@ -1541,7 +1541,7 @@
       "number": 140,
       "image": "/papers/2019/q140.webp",
       "width": 522,
-      "height": 388,
+      "height": 390,
       "correct": 2
     },
     {
@@ -1596,7 +1596,7 @@
       "number": 145,
       "image": "/papers/2019/q145.webp",
       "width": 544,
-      "height": 291,
+      "height": 281,
       "correct": 4
     },
     {
@@ -1606,8 +1606,8 @@
       "subject": "physics",
       "number": 146,
       "image": "/papers/2019/q146.webp",
-      "width": 534,
-      "height": 324,
+      "width": 507,
+      "height": 307,
       "correct": 2
     },
     {
@@ -1639,8 +1639,8 @@
       "subject": "physics",
       "number": 149,
       "image": "/papers/2019/q149.webp",
-      "width": 560,
-      "height": 264,
+      "width": 506,
+      "height": 240,
       "correct": 1
     },
     {
@@ -1651,7 +1651,7 @@
       "number": 150,
       "image": "/papers/2019/q150.webp",
       "width": 515,
-      "height": 284,
+      "height": 235,
       "correct": 3
     },
     {
@@ -1662,7 +1662,7 @@
       "number": 151,
       "image": "/papers/2019/q151.webp",
       "width": 510,
-      "height": 701,
+      "height": 680,
       "correct": 4
     },
     {
@@ -1672,8 +1672,8 @@
       "subject": "physics",
       "number": 152,
       "image": "/papers/2019/q152.webp",
-      "width": 497,
-      "height": 219,
+      "width": 397,
+      "height": 185,
       "correct": 4
     },
     {
@@ -1684,7 +1684,7 @@
       "number": 153,
       "image": "/papers/2019/q153.webp",
       "width": 578,
-      "height": 226,
+      "height": 231,
       "correct": 4
     },
     {
@@ -1694,8 +1694,8 @@
       "subject": "physics",
       "number": 154,
       "image": "/papers/2019/q154.webp",
-      "width": 519,
-      "height": 423,
+      "width": 513,
+      "height": 413,
       "correct": 2
     },
     {
@@ -1706,7 +1706,7 @@
       "number": 155,
       "image": "/papers/2019/q155.webp",
       "width": 505,
-      "height": 290,
+      "height": 274,
       "correct": 1
     },
     {
@@ -1716,8 +1716,8 @@
       "subject": "physics",
       "number": 156,
       "image": "/papers/2019/q156.webp",
-      "width": 558,
-      "height": 684,
+      "width": 507,
+      "height": 669,
       "correct": 3
     },
     {
@@ -1727,8 +1727,8 @@
       "subject": "physics",
       "number": 157,
       "image": "/papers/2019/q157.webp",
-      "width": 564,
-      "height": 442,
+      "width": 565,
+      "height": 393,
       "correct": 3
     },
     {
@@ -1738,8 +1738,8 @@
       "subject": "physics",
       "number": 158,
       "image": "/papers/2019/q158.webp",
-      "width": 510,
-      "height": 274,
+      "width": 517,
+      "height": 271,
       "correct": 1
     },
     {
@@ -1749,8 +1749,8 @@
       "subject": "physics",
       "number": 159,
       "image": "/papers/2019/q159.webp",
-      "width": 508,
-      "height": 438,
+      "width": 510,
+      "height": 409,
       "correct": 3
     },
     {
@@ -1761,7 +1761,7 @@
       "number": 160,
       "image": "/papers/2019/q160.webp",
       "width": 508,
-      "height": 270,
+      "height": 276,
       "correct": 1
     },
     {
@@ -1771,8 +1771,8 @@
       "subject": "physics",
       "number": 161,
       "image": "/papers/2019/q161.webp",
-      "width": 505,
-      "height": 208,
+      "width": 502,
+      "height": 222,
       "correct": 4
     },
     {
@@ -1783,7 +1783,7 @@
       "number": 162,
       "image": "/papers/2019/q162.webp",
       "width": 536,
-      "height": 247,
+      "height": 242,
       "correct": 3
     },
     {
@@ -1815,8 +1815,8 @@
       "subject": "physics",
       "number": 165,
       "image": "/papers/2019/q165.webp",
-      "width": 550,
-      "height": 237,
+      "width": 503,
+      "height": 216,
       "correct": 2
     },
     {
@@ -1827,7 +1827,7 @@
       "number": 166,
       "image": "/papers/2019/q166.webp",
       "width": 519,
-      "height": 226,
+      "height": 196,
       "correct": 4
     },
     {
@@ -1838,7 +1838,7 @@
       "number": 167,
       "image": "/papers/2019/q167.webp",
       "width": 511,
-      "height": 455,
+      "height": 402,
       "correct": 3
     },
     {
@@ -1848,8 +1848,8 @@
       "subject": "physics",
       "number": 168,
       "image": "/papers/2019/q168.webp",
-      "width": 510,
-      "height": 423,
+      "width": 514,
+      "height": 418,
       "correct": 2
     },
     {
@@ -1860,7 +1860,7 @@
       "number": 169,
       "image": "/papers/2019/q169.webp",
       "width": 505,
-      "height": 297,
+      "height": 310,
       "correct": 2
     },
     {
@@ -1903,8 +1903,8 @@
       "subject": "physics",
       "number": 173,
       "image": "/papers/2019/q173.webp",
-      "width": 570,
-      "height": 368,
+      "width": 510,
+      "height": 356,
       "correct": 3
     },
     {
@@ -1914,8 +1914,8 @@
       "subject": "physics",
       "number": 174,
       "image": "/papers/2019/q174.webp",
-      "width": 516,
-      "height": 342,
+      "width": 517,
+      "height": 312,
       "correct": 2
     },
     {
@@ -1925,8 +1925,8 @@
       "subject": "physics",
       "number": 175,
       "image": "/papers/2019/q175.webp",
-      "width": 511,
-      "height": 319,
+      "width": 510,
+      "height": 291,
       "correct": 3
     },
     {
@@ -1937,7 +1937,7 @@
       "number": 176,
       "image": "/papers/2019/q176.webp",
       "width": 511,
-      "height": 307,
+      "height": 306,
       "correct": 4
     },
     {
@@ -1947,8 +1947,8 @@
       "subject": "physics",
       "number": 177,
       "image": "/papers/2019/q177.webp",
-      "width": 510,
-      "height": 454,
+      "width": 511,
+      "height": 462,
       "correct": 3
     },
     {
@@ -1958,8 +1958,8 @@
       "subject": "physics",
       "number": 178,
       "image": "/papers/2019/q178.webp",
-      "width": 509,
-      "height": 278,
+      "width": 508,
+      "height": 270,
       "correct": 4
     },
     {
@@ -1970,7 +1970,7 @@
       "number": 179,
       "image": "/papers/2019/q179.webp",
       "width": 510,
-      "height": 243,
+      "height": 230,
       "correct": 4
     },
     {

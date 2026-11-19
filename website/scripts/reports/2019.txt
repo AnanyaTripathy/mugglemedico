@@ -1,6 +1,7 @@
 Paper 2019: NEET 2019
 Source: NEET 2019 PAPER.pdf
 Watermark: 44 item(s) removed
+Crop check (OCR of top and bottom): 180 ok, 0 failed
 Parser: scanned_columns
   page 2: rule x 287-302 pt, y 44-752 pt
   page 3: rule x 285-259 pt, y 44-751 pt
@@ -52,9 +53,9 @@ Questions found    : 180
 Missing numbers    : none
 Answers in key     : 180
 Answers not mapped : none
-Image size (px)    : width 341-582, height 140-1070, median height 270
+Image size (px)    : width 341-582, height 152-1037, median height 265
 Image files        : 4.4 MB
-Split over columns : [11, 22, 31, 41, 78, 98, 107, 112, 121, 132, 137, 149, 156, 165, 173]
+Split over columns : none
 No (1)-(4) in text : not checked on a scan; see the figure sheet
 
 Errors (0)

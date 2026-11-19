@@ -12,6 +12,12 @@ a patch tesseract could not read (or misread) is accepted only when it sits
 between two read numbers and exactly fills the gap. Everything else is an
 error. No text from the question itself is read here.
 
+Crops are cut on an upright copy of each page. A position found on the
+original page only says where to look on the upright one: the rule and
+every number blob are found again there and their real positions are used.
+check_crops then OCRs the top and bottom of every crop: it must start with
+its own number and must not reach the next one.
+
 Options in scripts/sources.json:
     "pages"    [first, last] pages (1-based) that hold questions
     "columns"  1 or 2; with 1 only the column left of the rule is read
@@ -25,6 +31,7 @@ Options in scripts/sources.json:
 from __future__ import annotations
 
 import math
+import re
 import os
 import shutil
 from collections import Counter
@@ -62,7 +69,10 @@ NUMBER_MIN = 4  # points; shortest ink a question number can be
 NUMBER_MAX = 16  # points; taller is not a number (a figure, a structure)
 ROW_MERGE = 1.2  # points; gaps this small inside a number are closed
 START_PAD = 2.5  # points above a number that still belong to its question
-MIN_PIECE = 4  # points; shorter leftovers of a column are dropped
+MIN_PIECE = 8  # points; shorter leftovers of a column are dropped (one text
+# line at the top of a column is at least a line pitch, about 12 pt; less is
+# header residue such as the border of the language box)
+MIN_LINE = 3  # points; a piece needs ink at least this tall (a line of text)
 ABOVE_RULE = 12  # points above the rule's top a first line may start
 BELOW_RULE = 15  # points below the rule's end a last line may reach
 PAGE_NUMBER_REACH = 30  # points above the rule searched for the page number
@@ -497,11 +507,27 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
             result.errors.append(problem)
             continue
         cursor = upright.top
-        marks = sorted(
-            (upright.map_y(box), starts[(id(column), box[0])])
-            for box in column.numbers
-            if (id(column), box[0]) in starts
-        )
+        marks = []
+        used = {}
+        for box in column.numbers:
+            number = starts.get((id(column), box[0]))
+            if number is None:
+                continue
+            real = upright.real_box(box)
+            if real is None:
+                result.errors.append(
+                    f"Q{number}: no number found on the upright page "
+                    f"near page {column.page + 1} y {box[0] / PT:.0f} pt"
+                )
+                continue
+            if real in used:
+                result.errors.append(
+                    f"Q{number} and Q{used[real]} land on the same number on the upright page"
+                )
+                continue
+            used[real] = number
+            marks.append((real[0], number))
+        marks.sort()
         for y, number in marks:
             y_start = max(upright.top, y - int(START_PAD * PT))
             if current is not None:
@@ -525,45 +551,79 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
 
 
 RULE_MATCH = 2  # points; the mapped rule must land this close to the upright one
+RULE_END_MATCH = 6  # points; the mapped rule ends must land this close
+SNAP_Y = 4  # points; a number blob on the upright page this close to the mapped spot
+SNAP_X = 6  # points; and this close sideways
 
 
 def upright_column(doc, column: Column, angle: float, cache: dict):
     """The same column on the upright page, where the rule is straight.
-    Returns (column, problem)."""
+
+    The mapping from the original page only says where to look: the rule
+    and every question number are found again on the upright page and their
+    real positions are used. Returns (column, problem)."""
     page = doc[column.page]
     rect = page.rect
     if column.page not in cache:
         cache[column.page] = gray_page(page)
     img = cache[column.page]
+    where = f"page {column.page + 1}"
 
     def point(x_px, y_px):
-        x, y = to_upright(x_px / PT, y_px / PT, rect, -angle)
+        # show_pdf_page(rotate=-angle) turns the content by +angle here
+        x, y = to_upright(x_px / PT, y_px / PT, rect, angle)
         return x * PT, y * PT
 
-    # the original rule, mapped, must agree with the rule found upright
+    # the original rule, mapped, must agree with the rule found upright along
+    # its whole length, not only in the middle
     rule = find_rule(img)
-    rule_x = (column.right if column.index == 0 else column.left)
-    side = -1 if column.index == 0 else 1
-    mid = (column.top + column.bottom) // 2
-    mapped_x, _ = point(rule_x(mid) - side * RULE_CLEAR * PT, mid)
-    if rule is None or abs(rule[0] + rule[1] * mid - mapped_x) > RULE_MATCH * PT:
-        return None, f"page {column.page + 1}: upright page does not match the original"
-    x_rule = mapped_x
-    _, top = point(column.right(column.top) if column.index == 0 else column.left(column.top), column.top)
-    _, bottom = point(column.right(column.bottom) if column.index == 0 else column.left(column.bottom), column.bottom)
+    if rule is None:
+        return None, f"{where}: no column rule on the upright page"
+    a, b, top, bottom = rule
+    original = find_rule(column.img)
+    oa, ob, otop, obottom = original
+    for y in (otop, (otop + obottom) / 2, obottom):
+        mx, my = point(oa + ob * y, y)
+        if abs(a + b * my - mx) > RULE_MATCH * PT:
+            return None, (
+                f"{where}: mapped rule at y {my / PT:.0f} pt is "
+                f"{abs(a + b * my - mx) / PT:.1f} pt from the upright rule"
+            )
+    _, mapped_top = point(oa + ob * otop, otop)
+    _, mapped_bottom = point(oa + ob * obottom, obottom)
+    if abs(mapped_top - top) > RULE_END_MATCH * PT or abs(mapped_bottom - bottom) > RULE_END_MATCH * PT:
+        return None, (
+            f"{where}: rule ends upright y {top / PT:.0f}-{bottom / PT:.0f} pt, "
+            f"mapped {mapped_top / PT:.0f}-{mapped_bottom / PT:.0f} pt"
+        )
+
     width = img.shape[1]
     margin, clear = PAGE_MARGIN * PT, RULE_CLEAR * PT
     if column.index == 0:
-        left, right = (lambda y: margin), (lambda y: x_rule - clear)
+        left, right = (lambda y: margin), (lambda y: a + b * y - clear)
     else:
-        left, right = (lambda y: x_rule + clear), (lambda y: width - margin)
+        left, right = (lambda y: a + b * y + clear), (lambda y: width - margin)
     upright = Column(column.page, column.index, img, left, right, int(top), int(bottom), lambda y: 0)
+    if not upright.find_text_left():
+        return None, f"{where}: no text found on the upright page"
+    upright.find_numbers()
+    blobs = list(upright.numbers)
 
-    def map_y(box):
-        y0, _, x0, x1 = box
-        return int(min(point(x0, y0)[1], point(x1, y0)[1]))
+    def real_box(box):
+        """The number blob on the upright page that belongs to an original
+        number patch, or None."""
+        y0, y1, x0, x1 = box
+        mx, my = point((x0 + x1) / 2, (y0 + y1) / 2)
+        near = [
+            u for u in blobs
+            if abs((u[0] + u[1]) / 2 - my) <= SNAP_Y * PT
+            and abs((u[2] + u[3]) / 2 - mx) <= SNAP_X * PT
+        ]
+        if not near:
+            return None
+        return min(near, key=lambda u: abs((u[0] + u[1]) / 2 - my))
 
-    upright.map_y = map_y
+    upright.real_box = real_box
     return upright, None
 
 
@@ -573,10 +633,16 @@ def add_piece(question: ParsedQuestion, column: Column, y0: int, y1: int):
     # stay clear of the rule over the whole height of the piece
     x0 = max(column.left(y0), column.left(y1))
     x1 = min(column.right(y0), column.right(y1))
-    if (column.img[y0:y1, int(x0) : int(x1)] < DARK).sum() < 20:
+    region = column.img[y0:y1, int(x0) : int(x1)] < DARK
+    if region.sum() < 20:
         return  # nothing printed there
+    # at least one run of ink as tall as a line of text; a thin stroke left
+    # from the header or a speck is not part of the question
+    runs = row_runs(region.sum(axis=1) >= 2, int(ROW_MERGE * PT))
+    if not any(b - a >= MIN_LINE * PT for a, b in runs):
+        return
     rect = pymupdf.Rect(x0 / PT, y0 / PT, x1 / PT, y1 / PT)
-    question.pieces.append(Piece(column.page, rect))
+    question.pieces.append(Piece(column.page, rect, text_left=column.text_left / PT))
 
 
 def write_overlays(out: Path, columns, boxes, values, assigned):
@@ -607,3 +673,130 @@ def write_overlays(out: Path, columns, boxes, values, assigned):
             draw.text((x1 + 8, y0), f"{number}/{value}", fill=colour)
         picture.thumbnail((1200, 1700))
         picture.save(out / f"p{page + 1:02d}.png")
+
+
+CHECK_LINE = 15  # points; height of the strip read at the top and bottom of a crop
+CHECK_BOTTOM = 2  # lines at the bottom of a crop searched for the next number
+LEAD_NUMBER = re.compile(r"^\W{0,2}(\d{1,3})\s*[.,:]")
+
+
+def render_clip(page: pymupdf.Page, box: pymupdf.Rect) -> np.ndarray:
+    pix = page.get_pixmap(dpi=DPI, clip=box, colorspace=pymupdf.csGRAY, alpha=False)
+    return np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
+
+
+def ink_rows(img: np.ndarray):
+    """Top and bottom row with ink, or None."""
+    rows = np.flatnonzero(((img < DARK).sum(axis=1)) >= 2)
+    return (int(rows[0]), int(rows[-1]) + 1) if len(rows) else None
+
+
+def gutter_numbers(img: np.ndarray, gutter: int, work: Path, name: str):
+    """Every number blob in the gutter strip [0, gutter) of img, read as
+    digits: [(top row, value or None)]."""
+    flags = ((img[:, :gutter] < DARK).sum(axis=1)) >= 2
+    found = []
+    for k, (y0, y1) in enumerate(row_runs(flags, int(ROW_MERGE * PT))):
+        if (y1 - y0) / PT < NUMBER_MIN / 2:
+            continue  # a speck
+        cols = np.flatnonzero((img[y0:y1, :gutter] < DARK).sum(axis=0))
+        box = (y0, y1, int(cols[0]), int(cols[-1]) + 1)
+        found.append((y0, read_number(img, box, work, f"{name}-{k}")))
+    return found
+
+
+def line_text(img: np.ndarray, digits: bool = False) -> str:
+    """tesseract text of one strip, as a single line; digits only if asked."""
+    big = Image.fromarray(img)
+    canvas = Image.new("L", (big.width + 60, big.height + 60), 255)
+    canvas.paste(big, (30, 30))
+    extra = ["-c", "tessedit_char_whitelist=0123456789."] if digits else []
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "line.png"
+        canvas.save(path)
+        out = subprocess.run(
+            ["tesseract", str(path), "-", "--psm", "7", *extra],
+            capture_output=True, env=TESSERACT_ENV,
+        )
+    return out.stdout.decode("utf-8", "replace").strip()
+
+
+def strip_number(img: np.ndarray, gutter: int) -> int | None:
+    """The gutter of one line read as a whole strip, digits only."""
+    text = line_text(img[:, :gutter], digits=True).rstrip(".")
+    return int(text) if text.isdigit() else None
+
+
+def check_question(doc, question: ParsedQuestion, next_number: int | None, work: Path):
+    """OCR the top and bottom of every piece of a cut question.
+
+    The first piece must start with the question's own number; a piece that
+    continues the question in the next column must not start with a number;
+    no piece may hold the next question's number near its bottom.
+    Returns a list of problems."""
+    problems = []
+    number = question.number
+    for k, piece in enumerate(question.pieces):
+        page = doc[piece.page]
+        img = render_clip(page, piece.rect)
+        span = ink_rows(img)
+        if span is None:
+            problems.append(f"piece {k + 1} is blank")
+            continue
+        top, bottom = span
+        gutter = int((piece.text_left - piece.rect.x0 - GUTTER_CLEAR) * PT)
+        line = int(CHECK_LINE * PT)
+        name = f"q{number}-{k}"
+
+        head = img[top : top + line]
+        head_numbers = [v for y, v in gutter_numbers(head, gutter, work, name + "t") if y < line // 2]
+        text = line_text(head)
+        lead = LEAD_NUMBER.match(text)
+        if k == 0:
+            # three readings: the number blob alone, the gutter strip of the
+            # first line, and the first word of the whole line; one must agree
+            strip = strip_number(head, gutter)
+            ok = number in head_numbers or strip == number or (lead and int(lead.group(1)) == number)
+            if not ok:
+                seen = head_numbers or "nothing"
+                problems.append(
+                    f"top does not start with {number}: gutter read {seen}, "
+                    f"strip read {strip}, line reads '{text[:40]}'"
+                )
+        elif head_numbers:
+            problems.append(
+                f"continuation piece {k + 1} starts with a number: {head_numbers}, line reads '{text[:40]}'"
+            )
+
+        if next_number is None:
+            continue
+        tail = img[max(top + line // 2, bottom - CHECK_BOTTOM * line) : bottom]
+        tail_numbers = [v for _, v in gutter_numbers(tail, gutter, work, name + "b")]
+        last_line = img[max(top, bottom - line) : bottom]
+        last = line_text(last_line)
+        tail_lead = LEAD_NUMBER.match(last)
+        if (
+            next_number in tail_numbers
+            or strip_number(last_line, gutter) == next_number
+            or (tail_lead and int(tail_lead.group(1)) == next_number)
+        ):
+            problems.append(
+                f"bottom of piece {k + 1} holds Q{next_number}: last line reads '{last[:40]}'"
+            )
+    return problems
+
+
+def check_crops(doc, questions: list[ParsedQuestion]) -> dict[int, list[str]]:
+    """check_question for every question, in parallel. {number: problems}."""
+    ordered = sorted(questions, key=lambda q: q.number)
+    following = {q.number: n.number for q, n in zip(ordered, ordered[1:])}
+    work = CACHE / Path(getattr(doc, "source_name", doc.name)).stem / "check"
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    with ThreadPoolExecutor(8) as pool:
+        results = pool.map(
+            lambda q: (q.number, check_question(doc, q, following.get(q.number), work)),
+            ordered,
+        )
+    return {n: p for n, p in results if p}

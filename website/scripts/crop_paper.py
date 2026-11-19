@@ -315,6 +315,13 @@ def process(paper_id: str, source: dict, args) -> bool:
         warnings.extend(result.warnings)
         for line in applied:
             log(f"Override: {line}")
+        if scanned:
+            # every crop must start with its own number and stop before the next
+            bad = scanned_columns.check_crops(doc, result.questions)
+            log(f"Crop check (OCR of top and bottom): {len(result.questions) - len(bad)} ok, {len(bad)} failed")
+            for number, problems in sorted(bad.items()):
+                for problem in problems:
+                    errors.append(f"Q{number}: crop check: {problem}")
 
     expected = source["questions"]
     numbers = [question.number for question in result.questions]
