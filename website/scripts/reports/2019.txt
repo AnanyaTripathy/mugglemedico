@@ -1,0 +1,63 @@
+Paper 2019: NEET 2019
+Source: NEET 2019 PAPER.pdf
+Watermark: 44 item(s) removed
+Parser: scanned_columns
+  page 2: rule x 287-302 pt, y 44-752 pt
+  page 3: rule x 285-259 pt, y 44-751 pt
+  page 4: rule x 281-300 pt, y 45-752 pt
+  page 5: rule x 281-256 pt, y 42-750 pt
+  page 6: rule x 286-306 pt, y 44-750 pt
+  page 7: rule x 280-277 pt, y 42-748 pt
+  page 8: rule x 285-286 pt, y 41-749 pt
+  page 9: rule x 281-272 pt, y 40-748 pt
+  page 10: rule x 283-288 pt, y 42-750 pt
+  page 11: rule x 293-276 pt, y 49-756 pt
+  page 12: rule x 279-292 pt, y 55-755 pt
+  page 13: rule x 280-283 pt, y 57-762 pt
+  page 14: rule x 285-281 pt, y 54-761 pt
+  page 15: rule x 283-279 pt, y 59-766 pt
+  page 16: rule x 288-291 pt, y 60-768 pt
+  page 17: rule x 288-278 pt, y 57-762 pt
+  page 18: rule x 282-292 pt, y 56-762 pt
+  page 19: rule x 273-273 pt, y 57-763 pt
+  page 20: rule x 298-297 pt, y 58-763 pt
+  page 21: rule x 280-275 pt, y 56-763 pt
+  page 22: rule x 292-296 pt, y 56-763 pt
+  page 23: rule x 277-269 pt, y 48-755 pt
+  page 24: rule x 289-296 pt, y 50-757 pt
+  page 25: rule x 279-284 pt, y 50-757 pt
+  page 26: rule x 287-282 pt, y 47-755 pt
+  page 27: rule x 280-285 pt, y 60-763 pt
+  page 28: rule x 292-286 pt, y 55-762 pt
+  page 29: rule x 279-274 pt, y 50-756 pt
+  page 30: rule x 292-296 pt, y 51-757 pt
+  page 31: rule x 275-278 pt, y 60-768 pt
+  page 32: rule x 297-293 pt, y 56-763 pt
+  page 33: rule x 273-265 pt, y 55-762 pt
+  page 34: rule x 295-300 pt, y 58-765 pt
+  page 35: rule x 274-264 pt, y 48-756 pt
+  page 36: rule x 297-304 pt, y 50-757 pt
+  page 37: rule x 277-263 pt, y 41-749 pt
+  page 38: rule x 288-299 pt, y 38-745 pt
+  page 39: rule x 272-265 pt, y 42-750 pt
+  page 40: rule x 295-300 pt, y 46-749 pt
+  page 41: rule x 276-269 pt, y 39-747 pt
+  numbers start 28.1 pt left of the text; ignored elsewhere in the gutter: p12 y74, p13 y272, p13 y303, p13 y335, p13 y366, p26 y101, p26 y395, p26 y431, p26 y491, p26 y537, p29 y263
+  number patches: 180, read by OCR: 176
+  not read, filled in between two read numbers: Q31, Q157
+  misread by OCR, checked by eye: Q54 (read as 4): patch reads 54, OCR gave 4; Q57 (read as 37): patch reads 57, OCR gave 37
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 341-582, height 140-1070, median height 270
+Image files        : 4.4 MB
+Split over columns : [11, 22, 31, 41, 78, 98, 107, 112, 121, 132, 137, 149, 156, 165, 173]
+No (1)-(4) in text : not checked on a scan; see the figure sheet
+
+Errors (0)
+Warnings (0)
+
+Result: OK

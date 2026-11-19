@@ -143,5 +143,10 @@
       3590,
       3612
     ]
+  },
+  "2019": {
+    "redact_fonts": [
+      "ArialUnicodeMS"
+    ]
   }
 }
