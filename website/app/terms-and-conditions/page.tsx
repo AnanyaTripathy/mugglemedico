@@ -149,10 +149,10 @@ const sections = [
         <p>
           <b>Email</b>:{" "}
           <a
-            href="mailto:support@mugglemmedico.com"
+            href="mailto:support@mugglemedico.com"
             className="font-medium text-blue-600 underline underline-offset-4"
           >
-            support@mugglemmedico.com
+            support@mugglemedico.com
           </a>
         </p>
         <p>
