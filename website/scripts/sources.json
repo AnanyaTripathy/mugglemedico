@@ -352,7 +352,11 @@
         21
       ],
       "columns": 2,
-      "key": "pending",
+      "key": {
+        "type": "table",
+        "pdf": "NEET 2020 Final Answer Key NTA.pdf",
+        "page": 4
+      },
       "checked": {
         "51": "patch reads 51, OCR gave 1",
         "52": "patch reads 52, OCR gave 2",

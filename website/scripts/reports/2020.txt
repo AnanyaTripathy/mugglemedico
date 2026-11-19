@@ -26,12 +26,11 @@ Parser: scanned_columns
   number patches: 180, read by OCR: 171
   not read, filled in between two read numbers: Q5, Q34, Q71, Q77, Q81
   misread by OCR, checked by eye: Q51 (read as 1): patch reads 51, OCR gave 1; Q52 (read as 2): patch reads 52, OCR gave 2; Q54 (read as 4): patch reads 54, OCR gave 4; Q55 (read as 5): patch reads 55, OCR gave 5
-  answer key: pending, no answers
 
 Questions expected : 180
 Questions found    : 180
 Missing numbers    : none
-Answers in key     : pending, no key yet
+Answers in key     : 180
 Answers not mapped : none
 Image size (px)    : width 283-491, height 151-924, median height 236
 Image files        : 5.1 MB
@@ -41,4 +40,4 @@ No (1)-(4) in text : not checked on a scan; see the figure sheet
 Errors (0)
 Warnings (0)
 
-Result: OK (held: answer key pending, not shown on the site)
+Result: OK

@@ -5,7 +5,7 @@
     "exam": "NEET",
     "title": "NEET 2020",
     "questionCount": 180,
-    "available": false
+    "available": true
   },
   {
     "id": "2019",

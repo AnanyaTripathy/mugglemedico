@@ -7,6 +7,9 @@ A key is described in a paper's options in scripts/sources.json:
 
     {"type": "table", "pdf": "key.pdf"}
         a separate PDF with "Que. No. / Ans." columns side by side
+
+    {"type": "table", "pdf": "key.pdf", "page": 4}
+        the same, but only that page (a key PDF with one page per booklet code)
 """
 
 from __future__ import annotations
@@ -40,7 +43,9 @@ def _table(spec: dict):
     path = SOURCE_DIR / spec["pdf"]
     if not path.exists():
         return answers, [f"key file not found: {spec['pdf']}"]
-    for page in pymupdf.open(path):
+    doc = pymupdf.open(path)
+    pages = [doc[spec["page"] - 1]] if "page" in spec else doc
+    for page in pages:
         rows = defaultdict(list)
         for x0, y0, _, y1, text, *_ in page.get_text("words"):
             center = (y0 + y1) / 2

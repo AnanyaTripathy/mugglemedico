@@ -13,7 +13,7 @@
       "image": "/papers/2020/q1.webp",
       "width": 487,
       "height": 189,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q2",
@@ -24,7 +24,7 @@
       "image": "/papers/2020/q2.webp",
       "width": 489,
       "height": 278,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q3",
@@ -35,7 +35,7 @@
       "image": "/papers/2020/q3.webp",
       "width": 489,
       "height": 187,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q4",
@@ -46,7 +46,7 @@
       "image": "/papers/2020/q4.webp",
       "width": 420,
       "height": 167,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q5",
@@ -57,7 +57,7 @@
       "image": "/papers/2020/q5.webp",
       "width": 491,
       "height": 445,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q6",
@@ -68,7 +68,7 @@
       "image": "/papers/2020/q6.webp",
       "width": 490,
       "height": 261,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q7",
@@ -79,7 +79,7 @@
       "image": "/papers/2020/q7.webp",
       "width": 489,
       "height": 261,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q8",
@@ -90,7 +90,7 @@
       "image": "/papers/2020/q8.webp",
       "width": 426,
       "height": 411,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q9",
@@ -101,7 +101,7 @@
       "image": "/papers/2020/q9.webp",
       "width": 488,
       "height": 324,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q10",
@@ -112,7 +112,7 @@
       "image": "/papers/2020/q10.webp",
       "width": 487,
       "height": 322,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q11",
@@ -123,7 +123,7 @@
       "image": "/papers/2020/q11.webp",
       "width": 456,
       "height": 250,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q12",
@@ -134,7 +134,7 @@
       "image": "/papers/2020/q12.webp",
       "width": 418,
       "height": 251,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q13",
@@ -145,7 +145,7 @@
       "image": "/papers/2020/q13.webp",
       "width": 487,
       "height": 319,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q14",
@@ -156,7 +156,7 @@
       "image": "/papers/2020/q14.webp",
       "width": 488,
       "height": 924,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q15",
@@ -167,7 +167,7 @@
       "image": "/papers/2020/q15.webp",
       "width": 486,
       "height": 352,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q16",
@@ -178,7 +178,7 @@
       "image": "/papers/2020/q16.webp",
       "width": 488,
       "height": 230,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q17",
@@ -189,7 +189,7 @@
       "image": "/papers/2020/q17.webp",
       "width": 453,
       "height": 208,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q18",
@@ -200,7 +200,7 @@
       "image": "/papers/2020/q18.webp",
       "width": 488,
       "height": 254,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q19",
@@ -211,7 +211,7 @@
       "image": "/papers/2020/q19.webp",
       "width": 488,
       "height": 230,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q20",
@@ -222,7 +222,7 @@
       "image": "/papers/2020/q20.webp",
       "width": 488,
       "height": 255,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q21",
@@ -233,7 +233,7 @@
       "image": "/papers/2020/q21.webp",
       "width": 486,
       "height": 771,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q22",
@@ -244,7 +244,7 @@
       "image": "/papers/2020/q22.webp",
       "width": 486,
       "height": 170,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q23",
@@ -255,7 +255,7 @@
       "image": "/papers/2020/q23.webp",
       "width": 485,
       "height": 172,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q24",
@@ -266,7 +266,7 @@
       "image": "/papers/2020/q24.webp",
       "width": 487,
       "height": 170,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q25",
@@ -277,7 +277,7 @@
       "image": "/papers/2020/q25.webp",
       "width": 490,
       "height": 775,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q26",
@@ -288,7 +288,7 @@
       "image": "/papers/2020/q26.webp",
       "width": 488,
       "height": 344,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q27",
@@ -299,7 +299,7 @@
       "image": "/papers/2020/q27.webp",
       "width": 366,
       "height": 151,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q28",
@@ -310,7 +310,7 @@
       "image": "/papers/2020/q28.webp",
       "width": 489,
       "height": 262,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q29",
@@ -321,7 +321,7 @@
       "image": "/papers/2020/q29.webp",
       "width": 486,
       "height": 212,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q30",
@@ -332,7 +332,7 @@
       "image": "/papers/2020/q30.webp",
       "width": 487,
       "height": 189,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q31",
@@ -343,7 +343,7 @@
       "image": "/papers/2020/q31.webp",
       "width": 487,
       "height": 192,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q32",
@@ -354,7 +354,7 @@
       "image": "/papers/2020/q32.webp",
       "width": 488,
       "height": 226,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q33",
@@ -365,7 +365,7 @@
       "image": "/papers/2020/q33.webp",
       "width": 465,
       "height": 167,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q34",
@@ -376,7 +376,7 @@
       "image": "/papers/2020/q34.webp",
       "width": 488,
       "height": 284,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q35",
@@ -387,7 +387,7 @@
       "image": "/papers/2020/q35.webp",
       "width": 490,
       "height": 403,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q36",
@@ -398,7 +398,7 @@
       "image": "/papers/2020/q36.webp",
       "width": 487,
       "height": 364,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q37",
@@ -409,7 +409,7 @@
       "image": "/papers/2020/q37.webp",
       "width": 488,
       "height": 197,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q38",
@@ -420,7 +420,7 @@
       "image": "/papers/2020/q38.webp",
       "width": 367,
       "height": 749,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q39",
@@ -431,7 +431,7 @@
       "image": "/papers/2020/q39.webp",
       "width": 488,
       "height": 206,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q40",
@@ -442,7 +442,7 @@
       "image": "/papers/2020/q40.webp",
       "width": 487,
       "height": 307,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q41",
@@ -453,7 +453,7 @@
       "image": "/papers/2020/q41.webp",
       "width": 488,
       "height": 213,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q42",
@@ -464,7 +464,7 @@
       "image": "/papers/2020/q42.webp",
       "width": 490,
       "height": 215,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q43",
@@ -475,7 +475,7 @@
       "image": "/papers/2020/q43.webp",
       "width": 488,
       "height": 192,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q44",
@@ -486,7 +486,7 @@
       "image": "/papers/2020/q44.webp",
       "width": 488,
       "height": 236,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q45",
@@ -497,7 +497,7 @@
       "image": "/papers/2020/q45.webp",
       "width": 488,
       "height": 203,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q46",
@@ -508,7 +508,7 @@
       "image": "/papers/2020/q46.webp",
       "width": 488,
       "height": 189,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q47",
@@ -519,7 +519,7 @@
       "image": "/papers/2020/q47.webp",
       "width": 490,
       "height": 201,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q48",
@@ -530,7 +530,7 @@
       "image": "/papers/2020/q48.webp",
       "width": 490,
       "height": 201,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q49",
@@ -541,7 +541,7 @@
       "image": "/papers/2020/q49.webp",
       "width": 487,
       "height": 521,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q50",
@@ -552,7 +552,7 @@
       "image": "/papers/2020/q50.webp",
       "width": 326,
       "height": 156,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q51",
@@ -563,7 +563,7 @@
       "image": "/papers/2020/q51.webp",
       "width": 488,
       "height": 201,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q52",
@@ -574,7 +574,7 @@
       "image": "/papers/2020/q52.webp",
       "width": 488,
       "height": 208,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q53",
@@ -585,7 +585,7 @@
       "image": "/papers/2020/q53.webp",
       "width": 488,
       "height": 298,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q54",
@@ -596,7 +596,7 @@
       "image": "/papers/2020/q54.webp",
       "width": 488,
       "height": 448,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q55",
@@ -607,7 +607,7 @@
       "image": "/papers/2020/q55.webp",
       "width": 488,
       "height": 253,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q56",
@@ -618,7 +618,7 @@
       "image": "/papers/2020/q56.webp",
       "width": 487,
       "height": 434,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q57",
@@ -629,7 +629,7 @@
       "image": "/papers/2020/q57.webp",
       "width": 488,
       "height": 175,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q58",
@@ -640,7 +640,7 @@
       "image": "/papers/2020/q58.webp",
       "width": 488,
       "height": 339,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q59",
@@ -651,7 +651,7 @@
       "image": "/papers/2020/q59.webp",
       "width": 488,
       "height": 379,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q60",
@@ -662,7 +662,7 @@
       "image": "/papers/2020/q60.webp",
       "width": 472,
       "height": 492,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q61",
@@ -673,7 +673,7 @@
       "image": "/papers/2020/q61.webp",
       "width": 488,
       "height": 220,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q62",
@@ -684,7 +684,7 @@
       "image": "/papers/2020/q62.webp",
       "width": 488,
       "height": 242,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q63",
@@ -695,7 +695,7 @@
       "image": "/papers/2020/q63.webp",
       "width": 489,
       "height": 265,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q64",
@@ -706,7 +706,7 @@
       "image": "/papers/2020/q64.webp",
       "width": 487,
       "height": 491,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q65",
@@ -717,7 +717,7 @@
       "image": "/papers/2020/q65.webp",
       "width": 443,
       "height": 153,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q66",
@@ -728,7 +728,7 @@
       "image": "/papers/2020/q66.webp",
       "width": 487,
       "height": 491,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q67",
@@ -739,7 +739,7 @@
       "image": "/papers/2020/q67.webp",
       "width": 431,
       "height": 154,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q68",
@@ -750,7 +750,7 @@
       "image": "/papers/2020/q68.webp",
       "width": 488,
       "height": 455,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q69",
@@ -761,7 +761,7 @@
       "image": "/papers/2020/q69.webp",
       "width": 489,
       "height": 184,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q70",
@@ -772,7 +772,7 @@
       "image": "/papers/2020/q70.webp",
       "width": 488,
       "height": 253,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q71",
@@ -783,7 +783,7 @@
       "image": "/papers/2020/q71.webp",
       "width": 488,
       "height": 185,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q72",
@@ -794,7 +794,7 @@
       "image": "/papers/2020/q72.webp",
       "width": 487,
       "height": 185,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q73",
@@ -805,7 +805,7 @@
       "image": "/papers/2020/q73.webp",
       "width": 484,
       "height": 174,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q74",
@@ -816,7 +816,7 @@
       "image": "/papers/2020/q74.webp",
       "width": 486,
       "height": 473,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q75",
@@ -827,7 +827,7 @@
       "image": "/papers/2020/q75.webp",
       "width": 488,
       "height": 197,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q76",
@@ -838,7 +838,7 @@
       "image": "/papers/2020/q76.webp",
       "width": 488,
       "height": 197,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q77",
@@ -849,7 +849,7 @@
       "image": "/papers/2020/q77.webp",
       "width": 489,
       "height": 197,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q78",
@@ -860,7 +860,7 @@
       "image": "/papers/2020/q78.webp",
       "width": 488,
       "height": 242,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q79",
@@ -871,7 +871,7 @@
       "image": "/papers/2020/q79.webp",
       "width": 480,
       "height": 204,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q80",
@@ -882,7 +882,7 @@
       "image": "/papers/2020/q80.webp",
       "width": 488,
       "height": 195,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q81",
@@ -893,7 +893,7 @@
       "image": "/papers/2020/q81.webp",
       "width": 488,
       "height": 218,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q82",
@@ -904,7 +904,7 @@
       "image": "/papers/2020/q82.webp",
       "width": 488,
       "height": 422,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q83",
@@ -915,7 +915,7 @@
       "image": "/papers/2020/q83.webp",
       "width": 488,
       "height": 358,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q84",
@@ -926,7 +926,7 @@
       "image": "/papers/2020/q84.webp",
       "width": 317,
       "height": 176,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q85",
@@ -937,7 +937,7 @@
       "image": "/papers/2020/q85.webp",
       "width": 488,
       "height": 221,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q86",
@@ -948,7 +948,7 @@
       "image": "/papers/2020/q86.webp",
       "width": 488,
       "height": 289,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q87",
@@ -959,7 +959,7 @@
       "image": "/papers/2020/q87.webp",
       "width": 487,
       "height": 198,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q88",
@@ -970,7 +970,7 @@
       "image": "/papers/2020/q88.webp",
       "width": 488,
       "height": 295,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q89",
@@ -981,7 +981,7 @@
       "image": "/papers/2020/q89.webp",
       "width": 489,
       "height": 324,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q90",
@@ -992,7 +992,7 @@
       "image": "/papers/2020/q90.webp",
       "width": 490,
       "height": 253,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q91",
@@ -1003,7 +1003,7 @@
       "image": "/papers/2020/q91.webp",
       "width": 489,
       "height": 391,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q92",
@@ -1014,7 +1014,7 @@
       "image": "/papers/2020/q92.webp",
       "width": 283,
       "height": 201,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q93",
@@ -1025,7 +1025,7 @@
       "image": "/papers/2020/q93.webp",
       "width": 488,
       "height": 224,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q94",
@@ -1036,7 +1036,7 @@
       "image": "/papers/2020/q94.webp",
       "width": 487,
       "height": 266,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q95",
@@ -1047,7 +1047,7 @@
       "image": "/papers/2020/q95.webp",
       "width": 487,
       "height": 224,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q96",
@@ -1058,7 +1058,7 @@
       "image": "/papers/2020/q96.webp",
       "width": 488,
       "height": 268,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q97",
@@ -1069,7 +1069,7 @@
       "image": "/papers/2020/q97.webp",
       "width": 488,
       "height": 179,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q98",
@@ -1080,7 +1080,7 @@
       "image": "/papers/2020/q98.webp",
       "width": 488,
       "height": 293,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q99",
@@ -1091,7 +1091,7 @@
       "image": "/papers/2020/q99.webp",
       "width": 488,
       "height": 496,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q100",
@@ -1102,7 +1102,7 @@
       "image": "/papers/2020/q100.webp",
       "width": 489,
       "height": 316,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q101",
@@ -1113,7 +1113,7 @@
       "image": "/papers/2020/q101.webp",
       "width": 485,
       "height": 429,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q102",
@@ -1124,7 +1124,7 @@
       "image": "/papers/2020/q102.webp",
       "width": 488,
       "height": 196,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q103",
@@ -1135,7 +1135,7 @@
       "image": "/papers/2020/q103.webp",
       "width": 489,
       "height": 198,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q104",
@@ -1146,7 +1146,7 @@
       "image": "/papers/2020/q104.webp",
       "width": 485,
       "height": 197,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q105",
@@ -1157,7 +1157,7 @@
       "image": "/papers/2020/q105.webp",
       "width": 486,
       "height": 220,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q106",
@@ -1168,7 +1168,7 @@
       "image": "/papers/2020/q106.webp",
       "width": 487,
       "height": 214,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q107",
@@ -1179,7 +1179,7 @@
       "image": "/papers/2020/q107.webp",
       "width": 487,
       "height": 305,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q108",
@@ -1190,7 +1190,7 @@
       "image": "/papers/2020/q108.webp",
       "width": 488,
       "height": 284,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q109",
@@ -1201,7 +1201,7 @@
       "image": "/papers/2020/q109.webp",
       "width": 485,
       "height": 193,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q110",
@@ -1212,7 +1212,7 @@
       "image": "/papers/2020/q110.webp",
       "width": 487,
       "height": 214,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q111",
@@ -1223,7 +1223,7 @@
       "image": "/papers/2020/q111.webp",
       "width": 485,
       "height": 522,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q112",
@@ -1234,7 +1234,7 @@
       "image": "/papers/2020/q112.webp",
       "width": 485,
       "height": 180,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q113",
@@ -1245,7 +1245,7 @@
       "image": "/papers/2020/q113.webp",
       "width": 486,
       "height": 178,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q114",
@@ -1256,7 +1256,7 @@
       "image": "/papers/2020/q114.webp",
       "width": 485,
       "height": 201,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q115",
@@ -1267,7 +1267,7 @@
       "image": "/papers/2020/q115.webp",
       "width": 485,
       "height": 200,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q116",
@@ -1278,7 +1278,7 @@
       "image": "/papers/2020/q116.webp",
       "width": 469,
       "height": 249,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q117",
@@ -1289,7 +1289,7 @@
       "image": "/papers/2020/q117.webp",
       "width": 487,
       "height": 208,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q118",
@@ -1300,7 +1300,7 @@
       "image": "/papers/2020/q118.webp",
       "width": 487,
       "height": 207,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q119",
@@ -1311,7 +1311,7 @@
       "image": "/papers/2020/q119.webp",
       "width": 487,
       "height": 573,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q120",
@@ -1322,7 +1322,7 @@
       "image": "/papers/2020/q120.webp",
       "width": 485,
       "height": 203,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q121",
@@ -1333,7 +1333,7 @@
       "image": "/papers/2020/q121.webp",
       "width": 486,
       "height": 201,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q122",
@@ -1344,7 +1344,7 @@
       "image": "/papers/2020/q122.webp",
       "width": 485,
       "height": 236,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q123",
@@ -1355,7 +1355,7 @@
       "image": "/papers/2020/q123.webp",
       "width": 486,
       "height": 204,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q124",
@@ -1366,7 +1366,7 @@
       "image": "/papers/2020/q124.webp",
       "width": 486,
       "height": 433,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q125",
@@ -1377,7 +1377,7 @@
       "image": "/papers/2020/q125.webp",
       "width": 488,
       "height": 245,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q126",
@@ -1388,7 +1388,7 @@
       "image": "/papers/2020/q126.webp",
       "width": 487,
       "height": 198,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q127",
@@ -1399,7 +1399,7 @@
       "image": "/papers/2020/q127.webp",
       "width": 487,
       "height": 199,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q128",
@@ -1410,7 +1410,7 @@
       "image": "/papers/2020/q128.webp",
       "width": 377,
       "height": 177,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q129",
@@ -1421,7 +1421,7 @@
       "image": "/papers/2020/q129.webp",
       "width": 487,
       "height": 200,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q130",
@@ -1432,7 +1432,7 @@
       "image": "/papers/2020/q130.webp",
       "width": 487,
       "height": 198,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q131",
@@ -1443,7 +1443,7 @@
       "image": "/papers/2020/q131.webp",
       "width": 486,
       "height": 233,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q132",
@@ -1454,7 +1454,7 @@
       "image": "/papers/2020/q132.webp",
       "width": 486,
       "height": 344,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q133",
@@ -1465,7 +1465,7 @@
       "image": "/papers/2020/q133.webp",
       "width": 486,
       "height": 209,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q134",
@@ -1476,7 +1476,7 @@
       "image": "/papers/2020/q134.webp",
       "width": 485,
       "height": 452,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q135",
@@ -1487,7 +1487,7 @@
       "image": "/papers/2020/q135.webp",
       "width": 455,
       "height": 364,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q136",
@@ -1498,7 +1498,7 @@
       "image": "/papers/2020/q136.webp",
       "width": 487,
       "height": 227,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q137",
@@ -1509,7 +1509,7 @@
       "image": "/papers/2020/q137.webp",
       "width": 487,
       "height": 228,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q138",
@@ -1520,7 +1520,7 @@
       "image": "/papers/2020/q138.webp",
       "width": 487,
       "height": 452,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q139",
@@ -1531,7 +1531,7 @@
       "image": "/papers/2020/q139.webp",
       "width": 488,
       "height": 202,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q140",
@@ -1542,7 +1542,7 @@
       "image": "/papers/2020/q140.webp",
       "width": 486,
       "height": 300,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q141",
@@ -1553,7 +1553,7 @@
       "image": "/papers/2020/q141.webp",
       "width": 486,
       "height": 300,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q142",
@@ -1564,7 +1564,7 @@
       "image": "/papers/2020/q142.webp",
       "width": 486,
       "height": 357,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q143",
@@ -1575,7 +1575,7 @@
       "image": "/papers/2020/q143.webp",
       "width": 486,
       "height": 157,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q144",
@@ -1586,7 +1586,7 @@
       "image": "/papers/2020/q144.webp",
       "width": 487,
       "height": 216,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q145",
@@ -1597,7 +1597,7 @@
       "image": "/papers/2020/q145.webp",
       "width": 488,
       "height": 258,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q146",
@@ -1608,7 +1608,7 @@
       "image": "/papers/2020/q146.webp",
       "width": 487,
       "height": 211,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q147",
@@ -1619,7 +1619,7 @@
       "image": "/papers/2020/q147.webp",
       "width": 487,
       "height": 620,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q148",
@@ -1630,7 +1630,7 @@
       "image": "/papers/2020/q148.webp",
       "width": 485,
       "height": 278,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q149",
@@ -1641,7 +1641,7 @@
       "image": "/papers/2020/q149.webp",
       "width": 486,
       "height": 277,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q150",
@@ -1652,7 +1652,7 @@
       "image": "/papers/2020/q150.webp",
       "width": 486,
       "height": 351,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q151",
@@ -1663,7 +1663,7 @@
       "image": "/papers/2020/q151.webp",
       "width": 485,
       "height": 362,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q152",
@@ -1674,7 +1674,7 @@
       "image": "/papers/2020/q152.webp",
       "width": 487,
       "height": 184,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q153",
@@ -1685,7 +1685,7 @@
       "image": "/papers/2020/q153.webp",
       "width": 488,
       "height": 273,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q154",
@@ -1696,7 +1696,7 @@
       "image": "/papers/2020/q154.webp",
       "width": 487,
       "height": 317,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q155",
@@ -1707,7 +1707,7 @@
       "image": "/papers/2020/q155.webp",
       "width": 487,
       "height": 228,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q156",
@@ -1718,7 +1718,7 @@
       "image": "/papers/2020/q156.webp",
       "width": 488,
       "height": 269,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q157",
@@ -1729,7 +1729,7 @@
       "image": "/papers/2020/q157.webp",
       "width": 486,
       "height": 354,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q158",
@@ -1740,7 +1740,7 @@
       "image": "/papers/2020/q158.webp",
       "width": 488,
       "height": 225,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q159",
@@ -1751,7 +1751,7 @@
       "image": "/papers/2020/q159.webp",
       "width": 486,
       "height": 202,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q160",
@@ -1762,7 +1762,7 @@
       "image": "/papers/2020/q160.webp",
       "width": 488,
       "height": 268,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q161",
@@ -1773,7 +1773,7 @@
       "image": "/papers/2020/q161.webp",
       "width": 486,
       "height": 226,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q162",
@@ -1784,7 +1784,7 @@
       "image": "/papers/2020/q162.webp",
       "width": 487,
       "height": 251,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q163",
@@ -1795,7 +1795,7 @@
       "image": "/papers/2020/q163.webp",
       "width": 488,
       "height": 296,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q164",
@@ -1806,7 +1806,7 @@
       "image": "/papers/2020/q164.webp",
       "width": 482,
       "height": 185,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q165",
@@ -1817,7 +1817,7 @@
       "image": "/papers/2020/q165.webp",
       "width": 487,
       "height": 230,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q166",
@@ -1828,7 +1828,7 @@
       "image": "/papers/2020/q166.webp",
       "width": 489,
       "height": 253,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q167",
@@ -1839,7 +1839,7 @@
       "image": "/papers/2020/q167.webp",
       "width": 488,
       "height": 258,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q168",
@@ -1850,7 +1850,7 @@
       "image": "/papers/2020/q168.webp",
       "width": 486,
       "height": 281,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q169",
@@ -1861,7 +1861,7 @@
       "image": "/papers/2020/q169.webp",
       "width": 486,
       "height": 193,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q170",
@@ -1872,7 +1872,7 @@
       "image": "/papers/2020/q170.webp",
       "width": 289,
       "height": 168,
-      "correct": null
+      "correct": 1
     },
     {
       "id": "2020-q171",
@@ -1883,7 +1883,7 @@
       "image": "/papers/2020/q171.webp",
       "width": 488,
       "height": 353,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q172",
@@ -1894,7 +1894,7 @@
       "image": "/papers/2020/q172.webp",
       "width": 488,
       "height": 290,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q173",
@@ -1905,7 +1905,7 @@
       "image": "/papers/2020/q173.webp",
       "width": 487,
       "height": 225,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q174",
@@ -1916,7 +1916,7 @@
       "image": "/papers/2020/q174.webp",
       "width": 487,
       "height": 268,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q175",
@@ -1927,7 +1927,7 @@
       "image": "/papers/2020/q175.webp",
       "width": 487,
       "height": 183,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q176",
@@ -1938,7 +1938,7 @@
       "image": "/papers/2020/q176.webp",
       "width": 487,
       "height": 267,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q177",
@@ -1949,7 +1949,7 @@
       "image": "/papers/2020/q177.webp",
       "width": 463,
       "height": 608,
-      "correct": null
+      "correct": 2
     },
     {
       "id": "2020-q178",
@@ -1960,7 +1960,7 @@
       "image": "/papers/2020/q178.webp",
       "width": 485,
       "height": 288,
-      "correct": null
+      "correct": 3
     },
     {
       "id": "2020-q179",
@@ -1971,7 +1971,7 @@
       "image": "/papers/2020/q179.webp",
       "width": 486,
       "height": 153,
-      "correct": null
+      "correct": 4
     },
     {
       "id": "2020-q180",
@@ -1982,7 +1982,7 @@
       "image": "/papers/2020/q180.webp",
       "width": 488,
       "height": 232,
-      "correct": null
+      "correct": 3
     }
   ],
   "missing": []
