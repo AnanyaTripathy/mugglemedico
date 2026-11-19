@@ -24,7 +24,7 @@ from pathlib import Path
 import pymupdf
 from PIL import Image
 
-from parsers import numbered_inline, qdot_keytable
+from parsers import numbered_inline, qdot_keytable, scanned_columns
 from parsers.base import PageRaster, ParsedQuestion, ParseResult, Piece
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,6 +39,7 @@ REPORT_DIR = SCRIPTS / "reports"
 PARSERS = {
     qdot_keytable.NAME: qdot_keytable,
     numbered_inline.NAME: numbered_inline,
+    scanned_columns.NAME: scanned_columns,
 }
 
 SCALE = 2.0  # output pixels per PDF point
@@ -54,7 +55,7 @@ DEFAULT_OPTION_MARKS = ["(1)", "(2)", "(3)", "(4)"]
 # branded spelling
 BRANDING = re.compile(
     r"(?i:career\s*point|cp\s*tower|aakash|mycollegebag|a-?zshiksha|"
-    r"examrace|careerguide|indiapmt|thebestbiology|best\s+publication|"
+    r"examrace|careerguide|indiapmt|bestbiology|best\s+publication|"
     r"www\.|\.com\b|\.co\.in|\.ac\.in)|"
     r"RESONANCE|Resonance\s+Edu|ALLEN|Allen\s+Career|AMITY|Amity\s+Institute"
 )
@@ -222,6 +223,19 @@ def write_sheet(paper_id: str, title: str, numbers: list[int], total: int):
     (SHEET_DIR / f"{paper_id}.html").write_text(page, encoding="utf-8")
 
 
+def parser_options(source: dict) -> dict:
+    """The paper's options plus the number of questions it should have."""
+    return {**source.get("options", {}), "total": source["questions"]}
+
+
+def open_paper(pdf_path: Path, parser, source: dict) -> pymupdf.Document:
+    """Open the PDF; a parser may first fix the pages (turn scans upright)."""
+    doc = pymupdf.open(pdf_path)
+    if hasattr(parser, "prepare"):
+        doc = parser.prepare(doc, parser_options(source))
+    return doc
+
+
 def parse_paper(paper_id: str, source: dict):
     """Open a paper (the cleaned copy when it has a watermark) and find its
     questions, with hand fixes applied. Returns (doc, raster, result), or
@@ -232,9 +246,9 @@ def parse_paper(paper_id: str, source: dict):
     parser = PARSERS.get(source["parser"])
     if not pdf_path.exists() or parser is None:
         return None, None, None
-    doc = pymupdf.open(pdf_path)
+    doc = open_paper(pdf_path, parser, source)
     raster = PageRaster(doc, SCALE)
-    result = parser.parse(doc, raster, source.get("options", {}))
+    result = parser.parse(doc, raster, parser_options(source))
     overrides = load_json(SCRIPTS / "overrides.json", {}).get(paper_id, {})
     apply_overrides(result, overrides)
     return doc, raster, result
@@ -260,6 +274,9 @@ def process(paper_id: str, source: dict, args) -> bool:
     parser = PARSERS.get(source["parser"])
     overrides = load_json(SCRIPTS / "overrides.json", {}).get(paper_id, {})
     # questions the key says have no valid answer; shown with the reason
+    # no answer key yet: the paper is cut but stays hidden from the site
+    key_pending = options.get("key") == "pending"
+    scanned = source["parser"] == scanned_columns.NAME
     dropped = {
         int(key): fix.get("reason", "")
         for key, fix in overrides.items()
@@ -290,9 +307,9 @@ def process(paper_id: str, source: dict, args) -> bool:
     elif not ranges and not args.draft:
         errors.append("no subject ranges in scripts/subjects.json")
     else:
-        doc = pymupdf.open(pdf_path)
+        doc = open_paper(pdf_path, parser, source)
         raster = PageRaster(doc, SCALE)
-        result = parser.parse(doc, raster, options)
+        result = parser.parse(doc, raster, parser_options(source))
         applied = apply_overrides(result, overrides)
         errors.extend(result.errors)
         warnings.extend(result.warnings)
@@ -351,7 +368,8 @@ def process(paper_id: str, source: dict, args) -> bool:
                         f"Q{number}: page {page + 1} had no watermark removed"
                     )
 
-        text = question_text(doc, question)
+        # a scan has no text layer; read the finished crop for the checks
+        text = scanned_columns.ocr_text(image) if scanned else question_text(doc, question)
         brand = BRANDING.search(text)
         if brand:
             errors.append(f"Q{number}: branding text '{brand.group(0)}' in crop")
@@ -362,7 +380,9 @@ def process(paper_id: str, source: dict, args) -> bool:
                 f"'{solution.group(0).strip()}' in crop"
             )
         squeezed = re.sub(r"\s+", "", text)
-        if not all(re.sub(r"\s+", "", mark) in squeezed for mark in option_marks):
+        if scanned:
+            pass  # OCR of "(1)" is too unreliable for this check
+        elif not all(re.sub(r"\s+", "", mark) in squeezed for mark in option_marks):
             no_options.append(number)
 
         subject = subject_for(number, ranges)
@@ -371,7 +391,9 @@ def process(paper_id: str, source: dict, args) -> bool:
 
         correct = result.answers.get(number)
         gap = known_gaps.get(f"answer:{number}")
-        if number not in result.answers:
+        if key_pending:
+            pass
+        elif number not in result.answers:
             errors.append(f"Q{number}: no answer in the key")
         elif correct is None and not gap and number not in dropped:
             errors.append(f"Q{number}: answer in the key is not usable")
@@ -410,8 +432,12 @@ def process(paper_id: str, source: dict, args) -> bool:
     log(f"Missing numbers    : {missing or 'none'}")
     for number in accepted:
         log(f"  Q{number} accepted as a known gap: {known_gaps[str(number)]}")
-    log(f"Answers in key     : {len(result.answers)}")
-    unmapped = [q["number"] for q in questions if q["number"] not in result.answers]
+    log(f"Answers in key     : {'pending, no key yet' if key_pending else len(result.answers)}")
+    unmapped = [
+        q["number"]
+        for q in questions
+        if q["number"] not in result.answers and not key_pending
+    ]
     log(f"Answers not mapped : {unmapped or 'none'}")
     if questions:
         heights = sorted(q["height"] for q in questions)
@@ -424,7 +450,10 @@ def process(paper_id: str, source: dict, args) -> bool:
     if total_bytes:
         log(f"Image files        : {total_bytes / 1024 / 1024:.1f} MB")
     log(f"Split over columns : {multi_part or 'none'}")
-    log(f"No (1)-(4) in text : {no_options or 'none'}  (check these by eye)")
+    if scanned:
+        log("No (1)-(4) in text : not checked on a scan; see the figure sheet")
+    else:
+        log(f"No (1)-(4) in text : {no_options or 'none'}  (check these by eye)")
     log()
     log(f"Errors ({len(errors)})")
     for error in errors:
@@ -433,7 +462,8 @@ def process(paper_id: str, source: dict, args) -> bool:
     for warning in warnings:
         log(f"  - {warning}")
     log()
-    log(f"Result: {'OK' if ok else 'FAILED'}{' (draft)' if args.draft else ''}")
+    held = " (held: answer key pending, not shown on the site)" if key_pending else ""
+    log(f"Result: {'OK' if ok else 'FAILED'}{held}{' (draft)' if args.draft else ''}")
 
     report = "\n".join(lines) + "\n"
     print(report)
@@ -478,7 +508,7 @@ def process(paper_id: str, source: dict, args) -> bool:
             "title": source["title"],
             "questionCount": len(questions),
             # a paper that failed a check is never shown on the site
-            "available": ok,
+            "available": ok and not key_pending,
         }
     )
     index.sort(key=lambda entry: (-entry["year"], entry["id"]))
