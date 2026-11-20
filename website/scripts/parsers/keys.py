@@ -56,13 +56,33 @@ def _table(spec: dict):
             else:
                 rows[center].append((x0, text))
         for _, cells in sorted(rows.items()):
-            values = [text for _, text in sorted(cells)]
+            values = []
+            for _, text in sorted(cells):
+                # "2, 3" (more than one answer accepted) comes as two words
+                if values and values[-1].endswith(","):
+                    values[-1] += text
+                else:
+                    values.append(text)
             # a data row is only numbers: question, answer, question, answer...
+            # an answer may also be several options ("2,3") or "Drop"
             if len(values) < 2 or len(values) % 2 or not all(
-                re.fullmatch(r"\d{1,3}", value) for value in values
+                re.fullmatch(r"\d{1,3}", value) for value in values[0::2]
+            ) or not all(
+                re.fullmatch(r"\d{1,3}|[1-4](?:,[1-4])+|Drop", value)
+                for value in values[1::2]
             ):
                 continue
             for number, option in zip(values[0::2], values[1::2]):
+                if option == "Drop":
+                    # needs a reason in overrides.json to be accepted
+                    problems.append(f"Q{int(number)}: dropped in the key")
+                    answers[int(number)] = None
+                    continue
+                if "," in option:
+                    if int(number) in answers:
+                        problems.append(f"key lists Q{number} twice")
+                    answers[int(number)] = sorted({int(v) for v in option.split(",")})
+                    continue
                 if int(option) not in (1, 2, 3, 4):
                     problems.append(f"key: Q{number} has answer '{option}'")
                     answers[int(number)] = None
