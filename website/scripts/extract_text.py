@@ -1052,6 +1052,7 @@ def process(paper_id: str) -> int:
         print(f"{paper_id}: could not read the paper")
         return 1
     marks = option_marks(source)
+    drop_lines = set(source.get("drop_lines", []))
     raster = PageRaster(doc, SCALE)
     TRUSTED_FONTS.clear()
     TRUSTED_FONTS.update(
@@ -1071,6 +1072,13 @@ def process(paper_id: str) -> int:
         if not question.pieces:
             continue
         entry = extract_question(doc, raster, paper_id, question, marks)
+        if drop_lines and entry.get("stem"):
+            # labels the publisher prints before the options ("Options:")
+            entry["stem"] = [
+                part
+                for part in entry["stem"]
+                if not (part["t"] == "text" and part["v"].strip() in drop_lines)
+            ]
         entry = keep_reviews(old.get(str(question.number)), entry)
         if paper_id in NEVER_AUTO_APPROVE and not entry.get("manual") and entry.get("status") != "image":
             # bilingual papers: every question goes to review
