@@ -53,6 +53,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2022` | http://127.0.0.1:4320/?paper=2022 | [ ] | Code Q6, 200 questions. Physics and chemistry print (1)-(4), biology prints (a)-(d); the site shows 1-4 for all. Answers from the PDF's inline key. Q34 bonus in the key. Q121 prints a fifth option (e) and the key gives (e): held without an answer. |
 | `2023` | http://127.0.0.1:4320/?paper=2023 | [ ] | 200 questions. Options labelled (a)-(d). Answers from the PDF's inline key. Q30: key says none of the options is correct. |
 | `2023-manipur` | http://127.0.0.1:4320/?paper=2023-manipur | [ ] | Manipur paper, code A1, 200 questions. Answers from the PDF's inline key. Q31 (key prints "2*") held without an answer until checked. |
+| `2024` | http://127.0.0.1:4320/?paper=2024 | [ ] | Code R3, 200 questions. Options labelled (a)-(d). Answers from the PDF's inline key; none unclear. Many figures are photos of the printed booklet and keep its faint blue background and serial-number print. |
 
 ## How many are left
 

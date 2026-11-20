@@ -1,0 +1,24 @@
+Paper 2024: NEET 2024
+Source: NEET UG 2024 Question Paper with Solutions_ FREE PDF Download.pdf
+Watermark: 162 item(s) removed
+Override: Q51 box page 23 (the answer line touches the last option picture; cut above it)
+Parser: numbered_inline
+  columns start at x = 72 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 496-926, height 180-859, median height 319
+Image files        : 3.5 MB
+Split over columns : [4, 14, 16, 32, 37, 39, 41, 43, 48, 50, 55, 60, 64, 73, 75, 78, 80, 83, 91, 96, 98, 103, 112, 122, 133, 144, 150, 158, 166, 168, 179, 181, 183, 186, 191, 193, 197]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (3)
+  - Q120: no blank gap above it on page 50
+  - Q123: no blank gap above it on page 51
+  - Q154: no blank gap above it on page 62
+
+Result: OK

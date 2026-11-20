@@ -142,5 +142,17 @@
       "answer": null,
       "reason": "The answer key marks its answer (2) with a star and no explanation; held until checked."
     }
+  },
+  "2024": {
+    "51": {
+      "box": [
+        23,
+        68,
+        171,
+        571.3,
+        461.5
+      ],
+      "reason": "the answer line touches the last option picture; cut above it"
+    }
   }
 }
