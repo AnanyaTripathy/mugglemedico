@@ -1053,6 +1053,7 @@ def process(paper_id: str) -> int:
         return 1
     marks = option_marks(source)
     drop_lines = set(source.get("drop_lines", []))
+    other_marks = source.get("other_option_marks")
     raster = PageRaster(doc, SCALE)
     TRUSTED_FONTS.clear()
     TRUSTED_FONTS.update(
@@ -1071,7 +1072,16 @@ def process(paper_id: str) -> int:
     for question in sorted(result.questions, key=lambda q: q.number):
         if not question.pieces:
             continue
-        entry = extract_question(doc, raster, paper_id, question, marks)
+        question_marks = marks
+        if other_marks:
+            # papers that label options (1)-(4) in some subjects and (a)-(d)
+            # in others: use the set this question prints
+            squeezed = re.sub(r"\s+", "", cp.question_text(doc, question))
+            if not all(m.replace(" ", "") in squeezed for m in marks) and all(
+                m.replace(" ", "") in squeezed for m in other_marks
+            ):
+                question_marks = other_marks
+        entry = extract_question(doc, raster, paper_id, question, question_marks)
         if drop_lines and entry.get("stem"):
             # labels the publisher prints before the options ("Options:")
             entry["stem"] = [
