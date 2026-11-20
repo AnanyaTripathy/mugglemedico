@@ -1,0 +1,24 @@
+Paper 2019-odisha: NEET 2019 — Odisha
+Source: NEET 2019 oddisa.pdf
+Watermark: 648 item(s) removed
+Override: Q40 answer None (The answer key marks its answer (4) as doubtful; held until checked.)
+Override: Q65 answer None (The answer key marks its answer (2) with a star and no explanation; held until checked.)
+Parser: numbered_inline
+  columns start at x = 38, 307 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 415-532, height 108-738, median height 249
+Image files        : 2.1 MB
+Split over columns : [10, 18, 57, 86, 100, 110, 131, 134, 156, 179]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (2)
+  - Q33: no blank gap above it on page 7
+  - Q156: no blank gap above it on page 30
+
+Result: OK

@@ -148,5 +148,15 @@
     "redact_fonts": [
       "ArialUnicodeMS"
     ]
+  },
+  "2019-odisha": {
+    "colors": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.1
+      ]
+    ]
   }
 }

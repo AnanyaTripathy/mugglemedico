@@ -110,5 +110,15 @@
       "answer": null,
       "reason": "Marked bonus or 'no answer' in the source key, so there is no answer to pick"
     }
+  },
+  "2019-odisha": {
+    "40": {
+      "answer": null,
+      "reason": "The answer key marks its answer (4) as doubtful; held until checked."
+    },
+    "65": {
+      "answer": null,
+      "reason": "The answer key marks its answer (2) with a star and no explanation; held until checked."
+    }
   }
 }
