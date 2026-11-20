@@ -13,6 +13,9 @@ What to remove is listed per paper in scripts/watermarks.json:
     "redact_fonts"  font name prefixes; text in these fonts is cut out (stamps
               drawn as text in a symbol font)
     "unmarked_pages"  pages that have no watermark in the original
+    "rebuild"  for pages that are one flat picture: keep only that picture,
+              turn tinted ink white and paint over matching lines (see
+              rebuild_pages); the painted-over text is kept in <id>.json
 
 The cleaned PDF goes to scripts/.cache/clean/<id>.pdf with a <id>.json next
 to it that records how many things were removed on each page. crop_paper.py
@@ -171,6 +174,106 @@ def redact_fonts(target: Path, prefixes: tuple[str, ...]) -> list[int]:
     return removed
 
 
+def rebuild_pages(src: Path, target: Path, spec: dict) -> tuple[list[int], list[dict]]:
+    """For papers whose pages are one flat picture each: write new pages that
+    hold only the largest picture of each page (adverts, logos and footers
+    placed around it are left out), with tinted ink turned white (a coloured
+    watermark or logo) and printed lines matching spec["blank_lines"] painted
+    over (answers printed under each question).
+
+    spec: {"tint": 18, "blank_lines": "^Ans\\\\b"}
+        tint         a pixel whose red is this much above its blue is tint
+        blank_lines  regex for the OCR text of a line to paint over
+
+    Returns removals per page and the lines that were painted over, with
+    their text, so they can be checked against the answer key."""
+    import re
+    import subprocess
+    import tempfile
+
+    import numpy as np
+    from PIL import Image
+
+    tint = spec.get("tint", 18)
+    pattern = re.compile(spec["blank_lines"]) if spec.get("blank_lines") else None
+    doc = pymupdf.open(src)
+    out = pymupdf.open()
+    removed, blanked = [], []
+    for index, page in enumerate(doc):
+        infos = page.get_image_info(xrefs=True)
+        new = out.new_page(width=page.rect.width, height=page.rect.height)
+        if not infos:
+            removed.append(0)
+            continue
+        main = max(infos, key=lambda i: pymupdf.Rect(i["bbox"]).get_area())
+        pix = pymupdf.Pixmap(doc, main["xref"])
+        if pix.n - pix.alpha != 3:
+            pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
+        image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+        rgb = np.array(image).astype(int)
+        mask = (rgb[:, :, 0] - rgb[:, :, 2]) > tint
+        rgb[mask] = 255
+        count = int(mask.any())
+        image = Image.fromarray(rgb.astype(np.uint8))
+        if pattern is not None:
+            # each half of the page on its own: tesseract keeps the lines of
+            # two columns apart better that way
+            reach = int(image.width * spec.get("reach", 0.25))
+            halves = [(0, image.width // 2), (image.width // 2, image.width)]
+            found = []
+            for left_edge, right_edge in halves:
+                part = image.crop((left_edge, 0, right_edge, image.height))
+                # a block of text (6) and loose words (11) each miss a few
+                for psm in ("6", "11"):
+                    with tempfile.TemporaryDirectory() as tmp:
+                        path = Path(tmp) / "half.png"
+                        part.save(path)
+                        tsv = subprocess.run(
+                            ["tesseract", str(path), "-", "--psm", psm, "tsv"],
+                            capture_output=True,
+                        ).stdout.decode("utf-8", "replace")
+                    for row in tsv.splitlines()[1:]:
+                        cells = row.split("\t")
+                        if len(cells) < 12 or not pattern.search(cells[11]):
+                            continue
+                        left, top, width, height = map(int, cells[6:10])
+                        x = left_edge + left
+                        if any(abs(x - f[0]) < 30 and abs(top - f[1]) < 15 for f in found):
+                            continue
+                        found.append((x, top, height, right_edge))
+            box_scale = pymupdf.Rect(main["bbox"]).width / image.width
+            for x0, top, height, right_edge in sorted(found, key=lambda f: (f[0] > image.width // 2, f[1])):
+                # the whole answer: the word and the option(s) after it
+                band = (max(0, x0 - 6), max(0, top - 6), min(right_edge, x0 + reach), top + height + 6)
+                crop = image.crop(band)
+                with tempfile.TemporaryDirectory() as tmp:
+                    path = Path(tmp) / "band.png"
+                    crop.save(path)
+                    text = subprocess.run(
+                        ["tesseract", str(path), "-", "--psm", "7"],
+                        capture_output=True,
+                    ).stdout.decode("utf-8", "replace").strip()
+                rgb = np.array(image)
+                rgb[band[1] : band[3], band[0] : band[2]] = 255
+                image = Image.fromarray(rgb)
+                count += 1
+                blanked.append(
+                    {
+                        "page": index + 1,
+                        "x": round(main["bbox"][0] + band[0] * box_scale, 1),
+                        "y": round(main["bbox"][1] + band[1] * box_scale, 1),
+                        "text": text,
+                    }
+                )
+        buffer = Path(tempfile.mkstemp(suffix=".png")[1])
+        image.save(buffer)
+        new.insert_image(pymupdf.Rect(main["bbox"]), filename=str(buffer))
+        buffer.unlink()
+        removed.append(count)
+    out.save(target)
+    return removed, blanked
+
+
 def process(paper_id: str, source: dict, rules: dict) -> bool:
     src = SOURCE_DIR / source["pdf"]
     if not src.exists():
@@ -179,8 +282,16 @@ def process(paper_id: str, source: dict, rules: dict) -> bool:
     CLEAN_DIR.mkdir(parents=True, exist_ok=True)
     target = CLEAN_DIR / f"{paper_id}.pdf"
 
+    blanked = []
+    if rules.get("rebuild"):
+        rebuilt, blanked = rebuild_pages(src, target, rules["rebuild"])
+        src = target.with_suffix(".rebuilt.pdf")
+        target.replace(src)
     forms, images = rules.get("forms", []), rules.get("images", [])
     by_object = strip_objects(src, target, forms, images)
+    if rules.get("rebuild"):
+        src.unlink()
+        by_object = [a + b for a, b in zip(by_object, rebuilt)]
 
     colours = {tuple(value) for value in rules.get("colors", [])}
     fonts = set(rules.get("fonts", []))
@@ -201,6 +312,7 @@ def process(paper_id: str, source: dict, rules: dict) -> bool:
                 "source": source["pdf"],
                 "removed": removed,
                 "unmarked": rules.get("unmarked_pages", []),
+                **({"blanked": blanked} if rules.get("rebuild") else {}),
             }
         )
         + "\n",
