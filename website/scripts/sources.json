@@ -455,5 +455,40 @@
       "(c)",
       "(d)"
     ]
+  },
+  "2023": {
+    "pdf": "NEET 2023 Question Paper with Solutions - Boost Your Prep!.pdf",
+    "exam": "NEET",
+    "year": 2023,
+    "title": "NEET 2023",
+    "parser": "numbered_inline",
+    "questions": 200,
+    "options": {
+      "marker": "^Question\\s*(\\d{1,3})\\s*:",
+      "end": "^(?:Answer|Solution)\\s*:",
+      "answer": [
+        "Answer\\s*:\\s*[\\[(]\\s*{opt}\\s*[\\])]"
+      ],
+      "no_answer": "None of the options",
+      "region": [
+        0.0,
+        0.94
+      ]
+    },
+    "option_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "drop_lines": [
+      "Options:"
+    ],
+    "option_marks": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ]
   }
 }

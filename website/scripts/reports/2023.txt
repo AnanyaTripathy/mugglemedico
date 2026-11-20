@@ -1,0 +1,25 @@
+Paper 2023: NEET 2023
+Source: NEET 2023 Question Paper with Solutions - Boost Your Prep!.pdf
+Watermark: 131 item(s) removed
+Override: Q30 answer None (The answer key says none of the options is correct.)
+Parser: numbered_inline
+  columns start at x = 72 pt
+  Q30: marked as having no valid answer
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 360-957, height 180-1216, median height 263
+Image files        : 2.9 MB
+Split over columns : [12, 20, 22, 23, 34, 42, 45, 46, 53, 56, 61, 63, 71, 73, 78, 83, 86, 87, 89, 93, 96, 110, 116, 121, 125, 131, 136, 140, 144, 148, 152, 156, 159, 163, 167, 172, 176, 180, 195]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (3)
+  - Q10: no blank gap above it on page 5
+  - Q127: no blank gap above it on page 60
+  - Q182: no blank gap above it on page 73
+
+Result: OK

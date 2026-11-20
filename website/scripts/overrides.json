@@ -130,5 +130,11 @@
       "answer": null,
       "reason": "This copy prints a fifth option (e) and the answer key gives (e); held until checked."
     }
+  },
+  "2023": {
+    "30": {
+      "answer": null,
+      "reason": "The answer key says none of the options is correct."
+    }
   }
 }
