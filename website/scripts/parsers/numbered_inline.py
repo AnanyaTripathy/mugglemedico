@@ -53,6 +53,9 @@ DEFAULTS = {
     # number of text columns when it cannot be found from the numbers alone;
     # None to find it
     "columns": None,
+    # points; lines this close are one printed row (a question number set
+    # lower than the text beside it)
+    "row_tolerance": 3,
 }
 
 COLUMN_GAP = 40
@@ -233,7 +236,7 @@ def _cut_before(
     return fallback, row <= floor
 
 
-def _reading_order(lines):
+def _reading_order(lines, tolerance: float = ROW_TOLERANCE):
     """Sort lines top to bottom, and left to right within one printed row.
 
     Returns (rect, text, row) items. Words on one row can have different
@@ -249,7 +252,7 @@ def _reading_order(lines):
                 abs(rect.y1 - first.y1),
                 abs((rect.y0 + rect.y1) / 2 - (first.y0 + first.y1) / 2),
             )
-            if close <= ROW_TOLERANCE:
+            if close <= tolerance:
                 rows[-1][1].append((rect, text))
                 continue
         rows.append([rect, [(rect, text)]])
@@ -396,7 +399,8 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
             ceiling = min(len(rows), raster.to_px(bottom))
 
             in_column = _reading_order(
-                [(rect, text) for rect, text in lines if x0 - 2 <= rect.x0 < x1]
+                [(rect, text) for rect, text in lines if x0 - 2 <= rect.x0 < x1],
+                opts["row_tolerance"],
             )
             column_lines = [(rect, text) for rect, text, _ in in_column]
             row_tops: dict[int, float] = {}
