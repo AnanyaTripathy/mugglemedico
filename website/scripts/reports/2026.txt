@@ -1,0 +1,23 @@
+Paper 2026: NEET 2026
+Source: NEET_2026_Answer_Key_Solution_Code_11_Download.pdf.pdf
+Watermark: 144 item(s) removed
+Override: Q43 answer None (The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked.)
+Parser: numbered_inline
+  columns start at x = 48 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 459-1043, height 96-1029, median height 243
+Image files        : 2.2 MB
+Split over columns : [65]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (2)
+  - Q37: no blank gap above it on page 18
+  - Q45: no blank gap above it on page 22
+
+Result: OK

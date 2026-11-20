@@ -584,5 +584,22 @@
     "drop_lines": [
       "Options:"
     ]
+  },
+  "2026": {
+    "pdf": "NEET_2026_Answer_Key_Solution_Code_11_Download.pdf.pdf",
+    "exam": "NEET",
+    "year": 2026,
+    "title": "NEET 2026",
+    "parser": "numbered_inline",
+    "questions": 180,
+    "options": {
+      "pages": [
+        2,
+        73
+      ],
+      "marker": "^(\\d{1,3})\\.(?:\\s|$|(?=[A-Z]))",
+      "columns": 1,
+      "row_tolerance": 6.5
+    }
   }
 }

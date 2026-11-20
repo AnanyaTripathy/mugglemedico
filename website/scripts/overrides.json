@@ -154,5 +154,11 @@
       ],
       "reason": "the answer line touches the last option picture; cut above it"
     }
+  },
+  "2026": {
+    "43": {
+      "answer": null,
+      "reason": "The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked."
+    }
   }
 }
