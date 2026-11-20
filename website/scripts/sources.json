@@ -394,5 +394,38 @@
       ],
       "marker": "^(\\d{1,3})\\.(?:\\s|$|(?=[A-Z]))"
     }
+  },
+  "2021": {
+    "pdf": "NEET 2021 Question Paper Code 01 with Solutions (Free PDF Here!).pdf",
+    "exam": "NEET",
+    "year": 2021,
+    "title": "NEET 2021",
+    "parser": "numbered_inline",
+    "questions": 200,
+    "options": {
+      "end": "^(?:Answer|Solution)\\s*:",
+      "answer": [
+        "Answer\\s*:\\s*[\\[(]\\s*{opt}\\s*[\\])]"
+      ],
+      "region": [
+        0.0,
+        0.94
+      ]
+    },
+    "option_labels": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "option_marks": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "drop_lines": [
+      "Options:"
+    ]
   }
 }

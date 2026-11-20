@@ -1,0 +1,22 @@
+Paper 2021: NEET 2021
+Source: NEET 2021 Question Paper Code 01 with Solutions (Free PDF Here!).pdf
+Watermark: 142 item(s) removed
+Parser: numbered_inline
+  columns start at x = 72 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 308-923, height 181-1152, median height 244
+Image files        : 2.3 MB
+Split over columns : [16, 18, 20, 22, 31, 36, 38, 46, 48, 57, 60, 63, 68, 70, 72, 77, 80, 87, 88, 89, 91, 94, 97, 112, 124, 128, 135, 139, 145, 152, 156, 161, 166, 175, 184, 188, 192, 199]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (2)
+  - Q45: no blank gap above it on page 21
+  - Q163: no blank gap above it on page 62
+
+Result: OK
