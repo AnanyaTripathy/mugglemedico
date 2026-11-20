@@ -427,5 +427,33 @@
     "drop_lines": [
       "Options:"
     ]
+  },
+  "2022": {
+    "pdf": "NEET 2022 Question Paper Solutions with Comprehensive Answers.pdf",
+    "exam": "NEET",
+    "year": 2022,
+    "title": "NEET 2022",
+    "parser": "numbered_inline",
+    "questions": 200,
+    "options": {
+      "marker": "^Question\\s*(\\d{1,3})\\s*:",
+      "end": "^(?:Answer|Solution)\\s*:",
+      "answer": [
+        "Answer\\s*:\\s*[\\[(]\\s*{opt}\\s*[\\])]"
+      ],
+      "region": [
+        0.0,
+        0.94
+      ]
+    },
+    "drop_lines": [
+      "Options:"
+    ],
+    "other_option_marks": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ]
   }
 }

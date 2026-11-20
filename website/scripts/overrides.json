@@ -120,5 +120,15 @@
       "answer": null,
       "reason": "The answer key marks its answer (2) with a star and no explanation; held until checked."
     }
+  },
+  "2022": {
+    "34": {
+      "answer": null,
+      "reason": "Marked as bonus in the answer key."
+    },
+    "121": {
+      "answer": null,
+      "reason": "This copy prints a fifth option (e) and the answer key gives (e); held until checked."
+    }
   }
 }

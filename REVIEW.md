@@ -50,6 +50,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2020` | http://127.0.0.1:4320/?paper=2020 | [ ] | Scanned, booklet H1: text read by OCR, nothing pre-approved; check every line against the crop. Answers from NTA final key (H1 column), none dropped or multi-answer. Kept as full image (match tables, structures in options): Q5, Q8, Q14, Q21, Q25, Q38, Q49, Q56, Q60, Q64, Q66, Q68, Q74, Q82, Q84, Q91, Q99, Q101, Q111, Q119, Q124, Q134, Q135, Q142, Q147, Q148, Q150, Q157, Q160, Q172, Q177, Q178. |
 | `2020-re` | http://127.0.0.1:4320/?paper=2020-re | [ ] | Re-NEET, booklet W2. Answers from the PDF's inline key; none unclear. |
 | `2021` | http://127.0.0.1:4320/?paper=2021 | [ ] | Code O1, 200 questions (Section B included). Options labelled (a)-(d). Answers from the PDF's inline key; none unclear. |
+| `2022` | http://127.0.0.1:4320/?paper=2022 | [ ] | Code Q6, 200 questions. Physics and chemistry print (1)-(4), biology prints (a)-(d); the site shows 1-4 for all. Answers from the PDF's inline key. Q34 bonus in the key. Q121 prints a fifth option (e) and the key gives (e): held without an answer. |
 
 ## How many are left
 
