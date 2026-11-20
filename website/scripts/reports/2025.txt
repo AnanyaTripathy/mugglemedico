@@ -1,0 +1,20 @@
+Paper 2025: NEET 2025
+Source: NEET UG 2025 Question Paper with Solutions_ FREE PDF Download.pdf
+Watermark: 150 item(s) removed
+Parser: numbered_inline
+  columns start at x = 71 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 372-947, height 179-994, median height 318
+Image files        : 2.8 MB
+Split over columns : [8, 11, 14, 15, 20, 25, 27, 36, 49, 52, 63, 72, 80, 93, 100, 104, 107, 124, 131, 137, 144, 147, 164, 166, 173, 176, 178]
+No (1)-(4) in text : [147, 165]  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK

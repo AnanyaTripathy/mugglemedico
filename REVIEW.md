@@ -55,6 +55,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2023-manipur` | http://127.0.0.1:4320/?paper=2023-manipur | [ ] | Manipur paper, code A1, 200 questions. Answers from the PDF's inline key. Q31 (key prints "2*") held without an answer until checked. |
 | `2024` | http://127.0.0.1:4320/?paper=2024 | [ ] | Code R3, 200 questions. Options labelled (a)-(d). Answers from the PDF's inline key; none unclear. Many figures are photos of the printed booklet and keep its faint blue background and serial-number print. |
 | `2024-re` | http://127.0.0.1:4320/?paper=2024-re | [ ] | Re-NEET, code C1, 200 questions. Answers from the PDF's inline key; none unclear. |
+| `2025` | http://127.0.0.1:4320/?paper=2025 | [ ] | 180 questions. Options labelled (a)-(d). Answers from the PDF's inline key; none unclear. Q147 and Q165 mix (a)-(d) and (3)/(4) labels in the source; check the option text. |
 
 ## How many are left
 
