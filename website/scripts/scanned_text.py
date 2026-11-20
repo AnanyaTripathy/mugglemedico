@@ -59,7 +59,8 @@ LABEL_REACH = 1.5  # of the size; lines this close to a figure, off the text edg
 SCRIPT_RISE = 0.18  # of the size; digits sitting this far off the line are scripts
 CAP_SHARE = 0.72  # cap / ascender height of the paper's font as a share of its size
 MARKER_X = 4  # points; option markers start this close to the text edge
-MARKER_INDENT = 20  # points; option text starts this far right of its marker
+MARKER_INDENT_DEFAULT = 20  # points; option text starts this far right of its marker
+MARKER_INDENT = MARKER_INDENT_DEFAULT  # set per paper by process()
 MARKER_INDENT_MAX = 36  # points; and not further
 MARKER_WIDTH = 16  # points; widest a marker such as (4) can be
 NOISE = re.compile(r"^[—–\-|_~'‘’.,=»«]+$")
@@ -588,6 +589,9 @@ def extract_question(doc, raster: PageRaster, paper_id: str, question: ParsedQue
 
 
 def process(paper_id: str, source: dict) -> int:
+    global MARKER_INDENT
+    # papers that set option text close to its marker ("(1) 0.60 cm")
+    MARKER_INDENT = source.get("marker_indent", MARKER_INDENT_DEFAULT)
     doc, raster, result = cp.parse_paper(paper_id, source)
     if doc is None:
         print(f"{paper_id}: could not read the paper")

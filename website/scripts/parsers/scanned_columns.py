@@ -26,6 +26,9 @@ Options in scripts/sources.json:
     "checked"  {"54": "why"}: numbers OCR misread whose patch was checked by
                eye (see scripts/.cache/scanned/<pdf>/overlays); listed in the
                report, never accepted without an entry here
+    "text_left" {"4:2": 334}: where the text starts (points) in column 2 of
+               page 4, for a column where a tall figure or indented options
+               outvote the text edge
 """
 
 from __future__ import annotations
@@ -54,6 +57,7 @@ DEFAULTS = {
     "columns": 1,
     "key": None,
     "checked": {},
+    "text_left": {},
 }
 
 DPI = 300
@@ -422,6 +426,10 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
         for number, (left, right) in enumerate(sides):
             column = Column(index, number, img, left, right, top, bottom, shift)
             if column.find_text_left():
+                forced = opts["text_left"].get(f"{index + 1}:{number + 1}")
+                if forced is not None:
+                    column.text_left = forced * PT
+                    column.forced_left = column.text_left
                 column.find_numbers()
             columns.append(column)
 
@@ -629,6 +637,8 @@ def upright_column(doc, column: Column, angle: float, cache: dict):
     upright = Column(column.page, column.index, img, left, right, int(top), int(bottom), lambda y: 0)
     if not upright.find_text_left():
         return None, f"{where}: no text found on the upright page"
+    if getattr(column, "forced_left", None) is not None:
+        upright.text_left = column.forced_left
     upright.find_numbers()
     blobs = list(upright.numbers)
 
