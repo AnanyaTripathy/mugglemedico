@@ -8,6 +8,14 @@
     "available": true
   },
   {
+    "id": "2020-re",
+    "year": 2020,
+    "exam": "NEET",
+    "title": "NEET 2020 — Re-NEET",
+    "questionCount": 180,
+    "available": true
+  },
+  {
     "id": "2019",
     "year": 2019,
     "exam": "NEET",

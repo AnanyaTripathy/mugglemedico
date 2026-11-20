@@ -48,6 +48,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2019` | http://127.0.0.1:4320/?paper=2019 | [ ] | Scanned: text read by OCR, nothing pre-approved; check every line against the crop. Q117, Q138, Q177 kept as full image. |
 | `2019-odisha` | http://127.0.0.1:4320/?paper=2019-odisha | [ ] | Booklet H1. Answers from the PDF's inline key. Q40 (key prints "4 #") and Q65 (key prints "2*") held with no answer until checked. |
 | `2020` | http://127.0.0.1:4320/?paper=2020 | [ ] | Scanned, booklet H1: text read by OCR, nothing pre-approved; check every line against the crop. Answers from NTA final key (H1 column), none dropped or multi-answer. Kept as full image (match tables, structures in options): Q5, Q8, Q14, Q21, Q25, Q38, Q49, Q56, Q60, Q64, Q66, Q68, Q74, Q82, Q84, Q91, Q99, Q101, Q111, Q119, Q124, Q134, Q135, Q142, Q147, Q148, Q150, Q157, Q160, Q172, Q177, Q178. |
+| `2020-re` | http://127.0.0.1:4320/?paper=2020-re | [ ] | Re-NEET, booklet W2. Answers from the PDF's inline key; none unclear. |
 
 ## How many are left
 

@@ -1,0 +1,20 @@
+Paper 2020-re: NEET 2020 — Re-NEET
+Source: RE NEET 2020.pdf
+Watermark: 378 item(s) removed
+Parser: numbered_inline
+  columns start at x = 47, 315 pt
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 357-532, height 107-1043, median height 257
+Image files        : 1.9 MB
+Split over columns : [87, 140, 177]
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (0)
+
+Result: OK
