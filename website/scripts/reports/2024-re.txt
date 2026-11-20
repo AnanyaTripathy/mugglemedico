@@ -1,0 +1,26 @@
+Paper 2024-re: NEET 2024 — Re-NEET
+Source: RE-NEET 2024.pdf
+Watermark: 100 item(s) removed
+Parser: numbered_inline
+  columns start at x = 48 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 417-1036, height 110-828, median height 271
+Image files        : 2.3 MB
+Split over columns : none
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (6)
+  - Q80: no blank gap above it on page 18
+  - Q99: no blank gap above it on page 22
+  - Q119: no blank gap above it on page 27
+  - Q159: no blank gap above it on page 39
+  - Q169: no blank gap above it on page 42
+  - Q180: no blank gap above it on page 45
+
+Result: OK
