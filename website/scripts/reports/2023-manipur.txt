@@ -1,0 +1,25 @@
+Paper 2023-manipur: NEET 2023 — Manipur
+Source: RE-NEET 2023.pdf
+Watermark: 92 item(s) removed
+Override: Q31 answer None (The answer key marks its answer (2) with a star and no explanation; held until checked.)
+Parser: numbered_inline
+  columns start at x = 48 pt
+
+Questions expected : 200
+Questions found    : 200
+Missing numbers    : none
+Answers in key     : 200
+Answers not mapped : none
+Image size (px)    : width 327-1036, height 99-796, median height 235
+Image files        : 2.3 MB
+Split over columns : none
+No (1)-(4) in text : none  (check these by eye)
+
+Errors (0)
+Warnings (4)
+  - Q38: no blank gap above it on page 9
+  - Q53: no blank gap above it on page 12
+  - Q121: no blank gap above it on page 28
+  - Q197: no blank gap above it on page 46
+
+Result: OK

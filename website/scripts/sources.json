@@ -490,5 +490,21 @@
       "(c)",
       "(d)"
     ]
+  },
+  "2023-manipur": {
+    "pdf": "RE-NEET 2023.pdf",
+    "exam": "NEET",
+    "year": 2023,
+    "title": "NEET 2023 — Manipur",
+    "parser": "numbered_inline",
+    "questions": 200,
+    "options": {
+      "pages": [
+        2,
+        47
+      ],
+      "marker": "^(\\d{1,3})(?:\\.(?:\\s|$|(?=[A-Z]))|\\s*$)",
+      "columns": 1
+    }
   }
 }

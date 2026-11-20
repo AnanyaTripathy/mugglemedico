@@ -136,5 +136,11 @@
       "answer": null,
       "reason": "The answer key says none of the options is correct."
     }
+  },
+  "2023-manipur": {
+    "31": {
+      "answer": null,
+      "reason": "The answer key marks its answer (2) with a star and no explanation; held until checked."
+    }
   }
 }

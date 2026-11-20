@@ -8,6 +8,14 @@
     "available": true
   },
   {
+    "id": "2023-manipur",
+    "year": 2023,
+    "exam": "NEET",
+    "title": "NEET 2023 — Manipur",
+    "questionCount": 200,
+    "available": true
+  },
+  {
     "id": "2022",
     "year": 2022,
     "exam": "NEET",
