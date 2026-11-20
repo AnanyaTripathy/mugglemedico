@@ -50,6 +50,9 @@ DEFAULTS = {
     # points at the top of every page that belong to the header, when the
     # header is a picture and cannot be found from text
     "header": 0,
+    # number of text columns when it cannot be found from the numbers alone;
+    # None to find it
+    "columns": None,
 }
 
 COLUMN_GAP = 40
@@ -323,6 +326,9 @@ def parse(doc: pymupdf.Document, raster: PageRaster, options: dict) -> ParseResu
             if marker.match(text):
                 candidates.append(rect.x0)
     lefts = _column_lefts(candidates)
+    if opts["columns"]:
+        # numbers inside formulas can look like a second column
+        lefts = lefts[: opts["columns"]]
     if not lefts:
         result.errors.append("no question numbers found")
         return result
