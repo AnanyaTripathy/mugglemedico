@@ -57,6 +57,7 @@ Stop the server with `Ctrl + C`, then build and push the preview again.
 | `2024-re` | http://127.0.0.1:4320/?paper=2024-re | [ ] | Re-NEET, code C1, 200 questions. Answers from the PDF's inline key; none unclear. |
 | `2025` | http://127.0.0.1:4320/?paper=2025 | [ ] | 180 questions. Options labelled (a)-(d). Answers from the PDF's inline key; none unclear. Q147 and Q165 mix (a)-(d) and (3)/(4) labels in the source; check the option text. |
 | `2026` | http://127.0.0.1:4320/?paper=2026 | [ ] | Code 11, 180 questions. Answers from the PDF's inline key. Q43 (key prints "2*" and says the wording is off) held without an answer. Q58: key gives "3 or 4", both accepted. |
+| `2026-re` | http://127.0.0.1:4320/?paper=2026-re | [ ] | Re-NEET, booklet 50. Image-only PDF: pages rebuilt without the watermark, adverts and printed answers; text read by OCR, nothing pre-approved; check every line against the crop. Answers from NTA's provisional key (booklet 50); all 180 match the answers printed in the PDF. Q26 dropped in the key; Q38 accepts 2 or 3. |
 
 ## How many are left
 
@@ -65,7 +66,3 @@ Run this in the `website` folder to see how many questions are still left in eac
 ```
 python3 -c "import json,glob,os;[print(f'{os.path.basename(f)[:-5]:14} left: {sum(1 for q in json.load(open(f))[\"questions\"].values() if q[\"status\"]!=\"image\" and not q.get(\"reviewed\"))}') for f in sorted(glob.glob('data/text/*.json'))]"
 ```
-
-## Coming later
-
-- 2021 to 2026 after Ananya sends the papers

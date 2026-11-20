@@ -601,5 +601,29 @@
       "columns": 1,
       "row_tolerance": 6.5
     }
+  },
+  "2026-re": {
+    "pdf": "ReNEET 2026 Question Paper PDF, Answer Key & Analysis – 21 June.pdf",
+    "exam": "NEET",
+    "year": 2026,
+    "title": "NEET 2026 — Re-NEET",
+    "parser": "scanned_columns",
+    "questions": 180,
+    "options": {
+      "pages": [
+        1,
+        29
+      ],
+      "columns": 2,
+      "key": {
+        "type": "table",
+        "pdf": "20260625208933797.pdf",
+        "page": 1
+      },
+      "text_left": {
+        "4:2": 334
+      }
+    },
+    "marker_indent": 14
   }
 }

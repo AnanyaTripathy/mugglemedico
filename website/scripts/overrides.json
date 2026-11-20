@@ -160,5 +160,11 @@
       "answer": null,
       "reason": "The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked."
     }
+  },
+  "2026-re": {
+    "26": {
+      "answer": null,
+      "reason": "Dropped in NTA's provisional answer key."
+    }
   }
 }

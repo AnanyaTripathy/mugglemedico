@@ -1,0 +1,54 @@
+Paper 2026-re: NEET 2026 — Re-NEET
+Source: ReNEET 2026 Question Paper PDF, Answer Key & Analysis – 21 June.pdf
+Watermark: 362 item(s) removed
+Override: Q26 answer None (Dropped in NTA's provisional answer key.)
+Crop check (OCR of top and bottom): 180 ok, 0 failed
+Parser: scanned_columns
+  page 1: rule x 299-299 pt, y 134-760 pt
+  page 2: rule x 297-297 pt, y 48-745 pt
+  page 3: rule x 297-297 pt, y 51-744 pt
+  page 4: rule x 297-297 pt, y 52-499 pt
+  page 5: rule x 298-298 pt, y 53-746 pt
+  page 6: rule x 297-297 pt, y 55-752 pt
+  page 7: rule x 297-297 pt, y 52-749 pt
+  page 8: rule x 296-296 pt, y 55-752 pt
+  page 9: rule x 297-297 pt, y 57-741 pt
+  page 10: rule x 297-297 pt, y 138-744 pt
+  page 11: rule x 297-297 pt, y 54-752 pt
+  page 12: rule x 297-297 pt, y 54-514 pt
+  page 13: rule x 298-298 pt, y 56-739 pt
+  page 14: rule x 300-300 pt, y 55-752 pt
+  page 15: rule x 297-297 pt, y 55-741 pt
+  page 16: rule x 297-297 pt, y 55-745 pt
+  page 17: rule x 297-297 pt, y 56-742 pt
+  page 18: rule x 297-297 pt, y 138-758 pt
+  page 19: rule x 297-297 pt, y 56-763 pt
+  page 20: rule x 297-297 pt, y 55-761 pt
+  page 21: rule x 297-297 pt, y 55-752 pt
+  page 22: rule x 297-297 pt, y 57-752 pt
+  page 23: rule x 297-297 pt, y 56-532 pt
+  page 24: rule x 298-298 pt, y 55-745 pt
+  page 25: rule x 297-297 pt, y 54-762 pt
+  page 26: rule x 297-297 pt, y 55-752 pt
+  page 27: rule x 297-297 pt, y 54-752 pt
+  page 28: rule x 297-297 pt, y 54-750 pt
+  page 29: rule x 297-297 pt, y 57-754 pt
+  numbers start 27.8 pt left of the text; ignored elsewhere in the gutter: p7 y195
+  number patches: 180, read by OCR: 180
+  not read, filled in between two read numbers: none
+  misread by OCR, checked by eye: none
+
+Questions expected : 180
+Questions found    : 180
+Missing numbers    : none
+Answers in key     : 180
+Answers not mapped : none
+Image size (px)    : width 381-590, height 113-1094, median height 318
+Image files        : 5.7 MB
+Split over columns : [32, 36, 62, 70, 77, 82, 119]
+No (1)-(4) in text : not checked on a scan; see the figure sheet
+
+Errors (0)
+Warnings (0)
+
+Result: OK
