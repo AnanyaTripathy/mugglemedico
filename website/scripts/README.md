@@ -11,6 +11,14 @@ scripts/.venv/bin/pip install -r scripts/requirements.txt
 
 Put the source PDFs in `source-papers/` (not committed).
 
+## Source PDFs
+
+The source PDFs are kept in the MuggleMedico Google Drive folder, not in git.
+To rebuild a paper, copy its PDF from there into `source-papers/` (in the
+`website` folder) under the file name given in `sources.json`. The question
+images in `public/papers/` are committed, so building the site does not need
+the PDFs.
+
 ## Run
 
 From the `website` folder:
@@ -23,7 +31,7 @@ scripts/.venv/bin/python scripts/crop_paper.py 2000 --dry-run   # check only
 
 Output:
 
-- `public/papers/<id>/q<n>.webp` question images at 2x (not committed)
+- `public/papers/<id>/q<n>.webp` question images at 2x (committed)
 - `data/papers/<id>.json` questions with subject, image size and correct option
 - `data/papers/index.json` list of papers; `available` is true only if the paper passed
 - `scripts/reports/<id>.txt` what was found and every error or warning
