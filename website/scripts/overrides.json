@@ -179,6 +179,10 @@
     "43": {
       "answer": 2,
       "reason": "NTA provisional answer key (code 11, 3 May 2026) gives 2; the 3 May exam was replaced by a re-exam and has no final key"
+    },
+    "14": {
+      "answer": 4,
+      "reason": "NTA provisional answer key (code 11, 3 May 2026) gives 2, but 5.580 kg / (9.0 cm)^3 = 7.654 x 10^3 kg m^-3, which is 7.7 to 2 significant figures, option 4"
     }
   },
   "2026-re": {

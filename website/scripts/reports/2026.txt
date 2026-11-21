@@ -2,6 +2,7 @@ Paper 2026: NEET 2026
 Source: NEET_2026_Answer_Key_Solution_Code_11_Download.pdf.pdf
 Watermark: 144 item(s) removed
 Override: Q43 answer 2 (NTA provisional answer key (code 11, 3 May 2026) gives 2; the 3 May exam was replaced by a re-exam and has no final key)
+Override: Q14 answer 4 (NTA provisional answer key (code 11, 3 May 2026) gives 2, but 5.580 kg / (9.0 cm)^3 = 7.654 x 10^3 kg m^-3, which is 7.7 to 2 significant figures, option 4)
 Parser: numbered_inline
   columns start at x = 48 pt
 
