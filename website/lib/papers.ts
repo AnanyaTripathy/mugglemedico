@@ -3,6 +3,8 @@ import path from "node:path"
 
 import { getQuestionContent } from "@/lib/question-text"
 import type {
+  ContentPart,
+  CorrectOption,
   Paper,
   PaperAnswerKey,
   PaperFile,
@@ -84,4 +86,53 @@ export function getStats(papers: PaperIndexEntry[]) {
   const years = new Set(papers.map((paper) => paper.year)).size
   const questions = papers.reduce((sum, paper) => sum + paper.questionCount, 0)
   return { years, questions }
+}
+
+export interface SampleQuestion {
+  paperTitle: string
+  number: number
+  total: number
+  labels: string[]
+  correct: CorrectOption
+  stem: ContentPart[]
+  options: ContentPart[][]
+}
+
+/**
+ * One question from a paper, as text, for showing outside the practice page.
+ * Throws when the question is missing or only available as an image, so the
+ * build stops instead of showing something that does not match the paper.
+ */
+export function getSampleQuestion(
+  paperId: string,
+  number: number
+): SampleQuestion {
+  const paper = getPaper(paperId)
+  const question = paper?.questions.find((item) => item.number === number)
+  if (!paper || !question?.content || question.correct === null) {
+    throw new Error(`Question ${number} of ${paperId} is not available as text`)
+  }
+
+  // the printed stem starts with "Question N:", which the card shows itself
+  const [first, ...rest] = question.content.stem
+  const stem =
+    first?.t === "text"
+      ? [
+          {
+            ...first,
+            html: first.html.replace(/^Question\s+\d+\s*[:.]\s*/, ""),
+          },
+          ...rest,
+        ]
+      : question.content.stem
+
+  return {
+    paperTitle: paper.title,
+    number: question.number,
+    total: paper.questions.length,
+    labels: paper.optionLabels,
+    correct: question.correct,
+    stem,
+    options: question.content.options,
+  }
 }

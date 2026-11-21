@@ -1,8 +1,10 @@
 import { HeroCard } from "@/components/custom/hero-card"
+import type { SampleQuestion } from "@/lib/papers"
 
 interface HeroProps {
   years: number
   questions: number
+  sample: SampleQuestion
 }
 
 // "5400+" style: rounded down to the nearest hundred
@@ -10,7 +12,7 @@ function formatQuestions(total: number) {
   return total >= 100 ? `${Math.floor(total / 100) * 100}+` : String(total)
 }
 
-export function Hero({ years, questions }: HeroProps) {
+export function Hero({ years, questions, sample }: HeroProps) {
   const stats = [
     { value: String(years), label: "Years of papers" },
     { value: formatQuestions(questions), label: "Questions" },
@@ -84,7 +86,7 @@ export function Hero({ years, questions }: HeroProps) {
         </div>
       </div>
       <div className="relative flex animate-fade-up items-center justify-center [animation-delay:0.1s] motion-reduce:animate-none max-[900px]:justify-start">
-        <HeroCard />
+        <HeroCard sample={sample} />
       </div>
     </div>
   )
