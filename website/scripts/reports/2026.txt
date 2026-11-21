@@ -1,7 +1,7 @@
 Paper 2026: NEET 2026
 Source: NEET_2026_Answer_Key_Solution_Code_11_Download.pdf.pdf
 Watermark: 144 item(s) removed
-Override: Q43 answer None (The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked.)
+Override: Q43 answer 2 (NTA provisional answer key (code 11, 3 May 2026) gives 2; the 3 May exam was replaced by a re-exam and has no final key)
 Parser: numbered_inline
   columns start at x = 48 pt
 

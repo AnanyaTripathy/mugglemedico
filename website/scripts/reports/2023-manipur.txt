@@ -1,7 +1,7 @@
 Paper 2023-manipur: NEET 2023 — Manipur
 Source: RE-NEET 2023.pdf
 Watermark: 92 item(s) removed
-Override: Q31 answer None (The answer key marks its answer (2) with a star and no explanation; held until checked.)
+Override: Q31 answer 2 (NTA final answer key (code A1, 6 June 2023) gives 2)
 Parser: numbered_inline
   columns start at x = 48 pt
 

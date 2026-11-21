@@ -11559,6 +11559,42 @@
             423.13,
             666.7
           ]
+        },
+        {
+          "t": "text",
+          "v": "(a) In roots, xylem and phloem in a vascular bundle are arranged in an alternate manner along the different radii.",
+          "r": true,
+          "why": []
+        },
+        {
+          "t": "text",
+          "v": "(b) Conjoint closed vascular bundles do not possess cambium",
+          "r": true,
+          "why": []
+        },
+        {
+          "t": "text",
+          "v": "(c) In open vascular bundles, cambium is present in between xylem and phloem",
+          "r": true,
+          "why": []
+        },
+        {
+          "t": "text",
+          "v": "(d) The vascular bundles of dicotyledonous stem possess endarch protoxylem",
+          "r": true,
+          "why": []
+        },
+        {
+          "t": "text",
+          "v": "(e) In monocotyledonous root, usually there are more than six xylem bundles present",
+          "r": true,
+          "why": []
+        },
+        {
+          "t": "text",
+          "v": "Choose the correct answer from the options given below:",
+          "r": true,
+          "why": []
         }
       ],
       "figure": null,
@@ -11566,117 +11602,38 @@
         [
           {
             "t": "text",
-            "v": "In roots, xylem and phloem in a vascular bundle are arranged in an alternate manner along",
+            "v": "(a), (b) and (d) only",
             "r": true,
-            "why": [],
-            "box": [
-              46,
-              87.64,
-              664.08,
-              524.12,
-              680.24
-            ]
-          },
-          {
-            "t": "text",
-            "v": "the different radii.",
-            "r": true,
-            "why": [],
-            "box": [
-              46,
-              71.2,
-              677.88,
-              159.8,
-              694.04
-            ]
+            "why": []
           }
         ],
         [
           {
             "t": "text",
-            "v": "Conjoint closed vascular bundles do not possess cambium",
+            "v": "(b), (c), (d) and (e) only",
             "r": true,
-            "why": [],
-            "box": [
-              46,
-              88.24,
-              691.68,
-              368.7,
-              707.84
-            ]
+            "why": []
           }
         ],
         [
           {
             "t": "text",
-            "v": "In open vascular bundles, cambium is present in between xylem and phloem",
+            "v": "(a), (b), (c) and (d) only",
             "r": true,
-            "why": [],
-            "box": [
-              46,
-              87.58,
-              705.48,
-              455.7,
-              721.64
-            ]
+            "why": []
           }
         ],
         [
           {
             "t": "text",
-            "v": "The vascular bundles of dicotyledonous stem possess endarch protoxylem",
+            "v": "(a), (c), (d) and (e) only",
             "r": true,
-            "why": [],
-            "box": [
-              46,
-              88.24,
-              719.28,
-              445.08,
-              735.44
-            ]
-          },
-          {
-            "t": "text",
-            "v": "(e) In monocotyledonous root, usually there are more than six xylem bundles present",
-            "r": true,
-            "why": [],
-            "box": [
-              46,
-              71.2,
-              733.08,
-              480.42,
-              749.24
-            ]
-          },
-          {
-            "t": "text",
-            "v": "Choose the correct answer from the options given below:",
-            "r": true,
-            "why": [],
-            "box": [
-              46,
-              71.2,
-              746.88,
-              347.34,
-              763.04
-            ]
-          },
-          {
-            "t": "text",
-            "v": "Options:",
-            "r": true,
-            "why": [],
-            "box": [
-              47,
-              71.2,
-              70.55,
-              117.54,
-              87.16
-            ]
+            "why": []
           }
         ]
       ],
-      "reviewed": true
+      "reviewed": true,
+      "manual": true
     },
     "122": {
       "status": "text",

@@ -123,12 +123,32 @@
   },
   "2022": {
     "34": {
-      "answer": null,
-      "reason": "Marked as bonus in the answer key."
+      "answer": 4,
+      "reason": "NTA final answer key (set Q6) gives 4; the source key marked it bonus"
     },
     "121": {
+      "answer": 2,
+      "boxes": [
+        [
+          47,
+          68,
+          654,
+          555.6,
+          816
+        ],
+        [
+          48,
+          68,
+          71.5,
+          555.6,
+          141.6
+        ]
+      ],
+      "reason": "NTA final answer key (set Q6) gives 2; this copy adds a fifth option (e) that NTA's key does not have, so the crop ends after option (d)"
+    },
+    "91": {
       "answer": null,
-      "reason": "This copy prints a fifth option (e) and the answer key gives (e); held until checked."
+      "reason": "NTA final answer key (set Q6) gives 5 for a four-option question, so there is no valid answer"
     }
   },
   "2023": {
@@ -139,8 +159,8 @@
   },
   "2023-manipur": {
     "31": {
-      "answer": null,
-      "reason": "The answer key marks its answer (2) with a star and no explanation; held until checked."
+      "answer": 2,
+      "reason": "NTA final answer key (code A1, 6 June 2023) gives 2"
     }
   },
   "2024": {
@@ -157,8 +177,8 @@
   },
   "2026": {
     "43": {
-      "answer": null,
-      "reason": "The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked."
+      "answer": 2,
+      "reason": "NTA provisional answer key (code 11, 3 May 2026) gives 2; the 3 May exam was replaced by a re-exam and has no final key"
     }
   },
   "2026-re": {

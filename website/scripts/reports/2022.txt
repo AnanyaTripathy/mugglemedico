@@ -1,8 +1,10 @@
 Paper 2022: NEET 2022
 Source: NEET 2022 Question Paper Solutions with Comprehensive Answers.pdf
 Watermark: 148 item(s) removed
-Override: Q34 answer None (Marked as bonus in the answer key.)
-Override: Q121 answer None (This copy prints a fifth option (e) and the answer key gives (e); held until checked.)
+Override: Q34 answer 4 (NTA final answer key (set Q6) gives 4; the source key marked it bonus)
+Override: Q121 answer 2 (NTA final answer key (set Q6) gives 2; this copy adds a fifth option (e) that NTA's key does not have, so the crop ends after option (d))
+Override: Q121 box page 47, 48 (NTA final answer key (set Q6) gives 2; this copy adds a fifth option (e) that NTA's key does not have, so the crop ends after option (d))
+Override: Q91 answer None (NTA final answer key (set Q6) gives 5 for a four-option question, so there is no valid answer)
 Parser: numbered_inline
   columns start at x = 72 pt
   Q34: marked as having no valid answer

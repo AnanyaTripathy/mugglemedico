@@ -475,8 +475,7 @@
       "image": "/papers/2026/q43.webp",
       "width": 978,
       "height": 206,
-      "correct": null,
-      "note": "The answer key marks its answer (2) with a star and says the option wording is not quite right; held until checked."
+      "correct": 2
     },
     {
       "id": "2026-q44",

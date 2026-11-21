@@ -343,8 +343,7 @@
       "image": "/papers/2023-manipur/q31.webp",
       "width": 682,
       "height": 318,
-      "correct": null,
-      "note": "The answer key marks its answer (2) with a star and no explanation; held until checked."
+      "correct": 2
     },
     {
       "id": "2023-manipur-q32",

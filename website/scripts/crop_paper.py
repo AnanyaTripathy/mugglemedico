@@ -90,6 +90,7 @@ def apply_overrides(result: ParseResult, overrides: dict) -> list[str]:
 
     "answer"  the option to use when the PDF prints none (with "reason")
     "box"     [page, x0, y0, x1, y1] in PDF points, replaces the crop
+    "boxes"   a list of boxes, for a question that runs over two pages
     """
     applied = []
     by_number = {question.number: question for question in result.questions}
@@ -103,15 +104,19 @@ def apply_overrides(result: ParseResult, overrides: dict) -> list[str]:
                 e for e in result.errors if not e.startswith(f"Q{number}: ")
             ]
             applied.append(f"Q{number} answer {fix['answer']} ({reason})")
-        if "box" in fix:
-            page, x0, y0, x1, y1 = fix["box"]
+        if "box" in fix or "boxes" in fix:
+            boxes = fix["boxes"] if "boxes" in fix else [fix["box"]]
             question = by_number.get(number)
             if question is None:
                 question = ParsedQuestion(number)
                 result.questions.append(question)
                 result.questions.sort(key=lambda q: q.number)
-            question.pieces = [Piece(page - 1, pymupdf.Rect(x0, y0, x1, y1))]
-            applied.append(f"Q{number} box page {page} ({reason})")
+            question.pieces = [
+                Piece(page - 1, pymupdf.Rect(x0, y0, x1, y1))
+                for page, x0, y0, x1, y1 in boxes
+            ]
+            pages = ", ".join(str(box[0]) for box in boxes)
+            applied.append(f"Q{number} box page {pages} ({reason})")
     return applied
 
 
